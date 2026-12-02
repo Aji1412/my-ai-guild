@@ -11,7 +11,7 @@
 | Divisi | Folder | Status | Deliverable Aktif |
 | :--- | :--- | :--- | :--- |
 | Game Jam | `01-game-jam/` | Ready | `GDD_1PAGE.md` template |
-| Web & UI/UX | `02-web-uiux/` | Ready | `PRD_HACKATHON.md` template |
+| Web & UI/UX | `02-web-uiux/` | Active | `PRD_HACKATHON.md`, `guild-hq-ui/index.html` |
 | Animasi Blender | `03-animasi-blender/` | Ready | `export_sound_handoff.py`, `master_mux_audio.sh` |
 | XR Spatial | `04-xr-spatial/` | Ready | `XR_SPEC.md` template |
 | Shared Assets | `shared/` | Ready | `brand_tokens.json` |
@@ -28,6 +28,7 @@
 - [x] Template kontrak divisi (`GDD_1PAGE.md`, `PRD_HACKATHON.md`, `XR_SPEC.md`)
 - [x] Shared design tokens (`shared/brand_tokens.json`)
 - [x] Skrip handoff Blender -> DAW (`export_sound_handoff.py`, `master_mux_audio.sh`)
+- [x] Tampilan HTML interaktif AI Agent Guild Hall (`02-web-uiux/guild-hq-ui/index.html` + `assets/guild-hall.jpg`)
 
 ## Next Actions
 1. Pilih proyek/lomba pertama dan buat subfolder proyek di divisi terkait.
