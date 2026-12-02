@@ -1,72 +1,41 @@
-# my-ai-guild — Markas Guild Pusat (Control Plane)
+# Fairy Tail — Markas Guild Pusat (Control Plane)
 
 Control Plane ringan lintas **Lokal (PC/Laptop/Hermes)** dan **Cloud (Antigravity/HP)**.
-Murni menyimpan **otak, skill, SOP, template, script, dan dashboard 3D** — **dilarang** menyimpan aset proyek berat (`.blend`, `.unity`, `.mp4`, `.wav`, `node_modules/`).
+Murni menyimpan **otak, skill, SOP, template, jadwal lomba, script, dan dashboard 3D** — **dilarang** menyimpan aset proyek berat (`.blend`, `.unity`, `.mp4`, `.wav`, `node_modules/`).
 
 ## Guild vs Dungeon
 | Konsep | Lokasi | Isi |
 | :--- | :--- | :--- |
-| **Markas Guild (`my-ai-guild`)** | Repo ini (Control Plane ringan) | `AGENTS.md`, `STATE.md`, `skills/`, `templates/`, `scripts/`, `shared/`, `dashboard/` |
-| **Dungeon (Proyek Nyata)** | Repo/folder proyek terpisah di lokal atau GitHub | Kode aplikasi, file `.blend`, proyek Unity/WebXR, render video, proyek DAW |
+| **Markas Fairy Tail** | Repo ini (`Aji1412/my-ai-guild`) | `AGENTS.md`, `STATE.md`, `skills/`, `templates/`, `schedule/`, `scripts/`, `shared/`, `dashboard/` |
+| **Dungeon (Proyek Nyata)** | Repo/folder proyek terpisah di lokal atau GitHub | Kode aplikasi, file `.blend`, proyek Unity/Java/WebXR, render video, proyek DAW |
 
-Pemetaan Hunter -> Dungeon disimpan di [`registry.json`](registry.json).
-
-## Cara Pakai
-
-### 1. Lokal (PC / Laptop / Hermes Agent)
-Clone repo ini lalu hubungkan `skills/` & `.agents/rules/` ke workspace lokal via symlink atau **Local Permissions**:
-```bash
-git clone https://github.com/Aji1412/my-ai-guild.git ~/my-ai-guild
-# Opsional symlink global skills:
-ln -s ~/my-ai-guild/skills ~/.agents/skills-guild
-```
-- Buka `dashboard/guild-hall-3d.html` langsung di browser (100% offline, **0 token saat idle**).
-- Saat bekerja di Dungeon lokal, arahkan agent membaca `~/my-ai-guild/AGENTS.md` + `STATE.md`.
-
-### 2. Cloud (Antigravity Web / Mobile HP)
-- Hubungkan repo `Aji1412/my-ai-guild` + repo Dungeon target di Project Resources.
-- Skill di `skills/` sudah tersinkronisasi global (`save_skill`), siap dipanggil langsung dari HP.
-- Lihat panduan lengkap di [`MOBILE_CONTROL_GUIDE.md`](MOBILE_CONTROL_GUIDE.md).
+## Roster Anggota Fairy Tail (6 Spesialis)
+| Anggota | Peran Utama | Skill |
+| :--- | :--- | :--- |
+| **Malkov** | Ketua Guild — Analisis, SOP Routing, PRD, Penjelasan **ASD-STE100** | `skills/malkov/` |
+| **Erza** | Designer UI/UX Anti-Slop (siap ekspansi skill UI/UX Bos) | `skills/erza/` |
+| **Jellal** | Programmer — Website, Backend, Java, Game, Unity, XR, Agentic AI | `skills/jellal/` |
+| **Wendy** | Storyteller — Penulis cerita, lore, beat emosional, prompt video AI | `skills/wendy/` |
+| **Gray** | 3D Blender — Modeling/retopo, NPR AgX, 24fps, DAW Handoff | `skills/gray/` |
+| **Juvia** | Asisten Pribadi — Auto-update lomba, **Reminder H-1**, jadwal harian | `skills/juvia/` |
 
 ## Kontrak Misi 3 Baris (Copy-Paste ke Agent)
-Gunakan format ini setiap memulai sesi agar routing presisi dan hemat token:
-
 ```text
 [MISI]     <Tujuan konkret dalam 1 kalimat>
-[HUNTER]   <guild-master | hunter-blender | hunter-game-xr | hunter-web-uiux | hunter-agentic-ai>
+[HUNTER]   <malkov | erza | jellal | wendy | gray | juvia>
 [TARGET]   <Repo/folder Dungeon + file/output spesifik>
-[DILARANG] <Batas scope / aset yang tidak boleh disentuh, mis. jangan ganti audio manual DAW>
+[DILARANG] <Batas scope / aset yang tidak boleh disentuh>
 ```
 
-## Struktur Direktori
-```text
-my-ai-guild/
-├── README.md
-├── AGENTS.md
-├── STATE.md
-├── MOBILE_CONTROL_GUIDE.md
-├── registry.json
-├── .gitignore
-├── .agents/rules/ponytail-caveman.md
-├── shared/
-│   ├── brand_tokens.json
-│   └── lore_hub.md
-├── templates/
-│   ├── PRD_TEMPLATE.md
-│   ├── GDD_1PAGE.md
-│   ├── XR_SPEC.md
-│   └── SHOT_LIST_TEMPLATE.csv
-├── scripts/blender/
-│   ├── export_sound_handoff.py
-│   └── master_mux_audio.sh
-├── skills/
-│   ├── guild-master/
-│   ├── hunter-blender/
-│   ├── hunter-game-xr/
-│   ├── hunter-web-uiux/
-│   ├── hunter-agentic-ai/
-│   ├── ponytail/
-│   └── caveman/
-└── dashboard/
-    └── guild-hall-3d.html
-```
+## Quick Start (Lokal & Cloud)
+- **Dashboard 3D (0 Token Idle):** buka `dashboard/guild-hall-3d.html` di browser.
+- **Cek Reminder Lomba H-1 (Juvia, 0 Token):**
+  ```bash
+  python3 scripts/juvia/check_reminders.py --days 1 --export-ics schedule/fairy_tail_events.ics
+  ```
+- **Blender 3D Guild Hall & DAW Handoff (Gray):**
+  ```bash
+  blender -b -P scripts/blender/build_guild_hall_scene.py -- --out ~/dungeons/blender-shorts/guild_hall.blend
+  blender -b shot.blend -P scripts/blender/export_sound_handoff.py -- --out ./handoff --playblast
+  ```
+- **Panduan Kontrol HP:** lihat [`MOBILE_CONTROL_GUIDE.md`](MOBILE_CONTROL_GUIDE.md).

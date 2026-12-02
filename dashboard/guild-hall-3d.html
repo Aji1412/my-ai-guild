@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>my-ai-guild — Hand-Painted 3D Fantasy Guild Hall</title>
+  <title>Fairy Tail — Hand-Painted 3D Guild Hall</title>
   <style>
     :root {
       --bg: #0f0b09;
@@ -346,10 +346,10 @@
         </div>
         <div>
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-            <h1>The Lion's Guild · my-ai-guild HQ</h1>
-            <span class="pill"><span class="dot"></span>0 Token Idle · Hand-Painted 3D Hall</span>
+            <h1>Fairy Tail · Markas Guild HQ</h1>
+            <span class="pill"><span class="dot"></span>0 Token Idle · 6 Anggota Aktif</span>
           </div>
-          <p>Control Plane + Blender 3D Cutaway Pipeline (`scripts/blender/build_guild_hall_scene.py`)</p>
+          <p>Malkov · Erza · Jellal · Wendy · Gray · Juvia · Control Plane &amp; Blender 3D Pipeline</p>
         </div>
       </div>
 
@@ -503,10 +503,11 @@
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;">
               <select id="newMode">
                 <option value="all">Semua Mode</option>
-                <option value="blender">Mode Blender</option>
-                <option value="game-xr">Mode Game-XR</option>
-                <option value="web-uiux">Mode Web-UIUX</option>
-                <option value="agentic-ai">Mode Agentic AI</option>
+                <option value="design">Mode Erza (UI/UX)</option>
+                <option value="code">Mode Jellal (Code/Unity)</option>
+                <option value="story">Mode Wendy (Story/Video)</option>
+                <option value="blender">Mode Gray (Blender 3D)</option>
+                <option value="assistant">Mode Juvia (Lomba/H-1)</option>
               </select>
               <input id="newMcp" type="text" placeholder="MCP (github)" value="github" />
             </div>
@@ -519,68 +520,80 @@
 
   <script>
     const MODES = [
-      { id: 'all', label: 'Semua', tokens: 1800, mcps: ['github'] },
-      { id: 'blender', label: 'Mode Blender', tokens: 950, mcps: ['blender-mcp', 'filesystem'] },
-      { id: 'game-xr', label: 'Mode Game-XR', tokens: 1050, mcps: ['unity-mcp', 'github'] },
-      { id: 'web-uiux', label: 'Mode Web-UIUX', tokens: 900, mcps: ['playwright', 'github'] },
-      { id: 'agentic-ai', label: 'Mode Agentic AI', tokens: 1100, mcps: ['github', 'custom-mcp'] }
+      { id: 'all', label: 'Semua', tokens: 1850, mcps: ['github'] },
+      { id: 'design', label: 'Erza · UI/UX', tokens: 850, mcps: ['playwright', 'github'] },
+      { id: 'code', label: 'Jellal · Code', tokens: 1050, mcps: ['unity-mcp', 'github'] },
+      { id: 'story', label: 'Wendy · Story', tokens: 800, mcps: ['github'] },
+      { id: 'blender', label: 'Gray · 3D', tokens: 950, mcps: ['blender-mcp', 'filesystem'] },
+      { id: 'assistant', label: 'Juvia · H-1', tokens: 780, mcps: ['gcalendar', 'github'] }
     ];
 
     let hunters = [
       {
-        id: 'guild-master', name: 'Guild Master', role: 'Analysis, PRD & 1-to-1 Routing',
-        skill: 'guild-master', mode: 'all', color: '#f59e0b',
+        id: 'malkov', name: 'Malkov', role: 'Ketua Guild · Analisis, PRD & ASD-STE100',
+        skill: 'malkov', mode: 'all', color: '#f59e0b',
         zone: 'Carved Lion Bar & Quest Board',
-        home: { x: 24, y: 48 }, war: { x: 47, y: 47 }, pos: { x: 24, y: 48 }, paused: false,
-        folder: '~/my-ai-guild (Control Plane)', mcps: ['github'],
-        refs: ['prd-framework.md', 'task-breakdown-routing.md'],
-        linesActive: ['Pantau Quest Board', 'Routing 1-ke-1 OK', 'Cek STATE.md'],
+        home: { x: 24, y: 47 }, war: { x: 47, y: 46 }, pos: { x: 24, y: 47 }, paused: false,
+        folder: '~/fairy-tail-guild (Control Plane)', mcps: ['github'],
+        refs: ['routing-sop.md', 'asd-ste100.md', 'prd-framework.md'],
+        linesActive: ['SOP Routing 1-ke-1', 'Jawab ASD-STE100', 'Cek STATE.md'],
         linesStandby: ['Standby · 0 tok'],
         svg: `<svg viewBox="0 0 36 36" width="34" height="34"><circle cx="18" cy="18" r="16" fill="#451a03"/><path d="M9 28c1.5-6 4.5-8 9-8s7.5 2 9 8" fill="#b45309"/><circle cx="18" cy="14" r="5" fill="#fde68a"/><path d="M11 12l7-6 7 6-2.5 2h-9z" fill="#dc2626" stroke="#fbbf24" stroke-width="1.2"/></svg>`
       },
       {
-        id: 'hunter-blender', name: 'Hunter Blender', role: '3D MCP, 24fps AgX & DAW Handoff',
-        skill: 'hunter-blender', mode: 'blender', color: '#fb923c',
+        id: 'erza', name: 'Erza', role: 'Designer UI/UX · Taste Anti-Slop',
+        skill: 'erza', mode: 'design', color: '#ef4444',
+        zone: 'Central Crystal War Table',
+        home: { x: 56, y: 54 }, war: { x: 56, y: 53 }, pos: { x: 56, y: 54 }, paused: false,
+        folder: '~/dungeons/web-uiux', mcps: ['playwright', 'github'],
+        refs: ['anti-slop-taste.md', 'ux-double-diamond.md'],
+        linesActive: ['Anti-slop WCAG AA', '4 UI states siap', 'Sync brand_tokens'],
+        linesStandby: ['Design idle · 0 tok'],
+        svg: `<svg viewBox="0 0 36 36" width="34" height="34"><circle cx="18" cy="18" r="16" fill="#450a0a"/><path d="M9 28c1.5-6 4.5-8 9-8s7.5 2 9 8" fill="#94a3b8"/><circle cx="18" cy="14" r="5" fill="#fee2e2"/><path d="M12 13c1-5 11-5 12 0-2-2-10-2-12 0z" fill="#dc2626"/></svg>`
+      },
+      {
+        id: 'jellal', name: 'Jellal', role: 'Programmer · Web, Backend, Java, Unity & XR',
+        skill: 'jellal', mode: 'code', color: '#38bdf8',
+        zone: 'Crimson Banner Mezzanine',
+        home: { x: 45, y: 29 }, war: { x: 54, y: 40 }, pos: { x: 45, y: 29 }, paused: false,
+        folder: '~/dungeons/code-game', mcps: ['unity-mcp', 'github', 'custom-mcp'],
+        refs: ['web-backend-java.md', 'game-unity-xr.md', 'agentic-mcp.md'],
+        linesActive: ['Java & Unity C# OK', '90 FPS XR comfort', 'Backend clean diff'],
+        linesStandby: ['Code idle · 0 tok'],
+        svg: `<svg viewBox="0 0 36 36" width="34" height="34"><circle cx="18" cy="18" r="16" fill="#0c4a6e"/><path d="M9 28c1.5-6 4.5-8 9-8s7.5 2 9 8" fill="#1e3a8a"/><circle cx="18" cy="14" r="5" fill="#e0f2fe"/><path d="M12 11c2-4 10-4 12 0z" fill="#38bdf8"/><path d="M20 13l2 2" stroke="#ef4444" stroke-width="1.3"/></svg>`
+      },
+      {
+        id: 'wendy', name: 'Wendy', role: 'Storyteller · Cerita, Lore & Prompt Video AI',
+        skill: 'wendy', mode: 'story', color: '#a78bfa',
+        zone: 'Cozy Velvet Lounge',
+        home: { x: 82, y: 72 }, war: { x: 63, y: 56 }, pos: { x: 82, y: 72 }, paused: false,
+        folder: '~/dungeons/story-video', mcps: ['github'],
+        refs: ['story-beats-lore.md', 'video-ai-prompts.md'],
+        linesActive: ['Tulis emotional beat', 'Prompt video AI siap', 'Update lore_hub.md'],
+        linesStandby: ['Story idle · 0 tok'],
+        svg: `<svg viewBox="0 0 36 36" width="34" height="34"><circle cx="18" cy="18" r="16" fill="#2e1065"/><path d="M9 28c1.5-6 4.5-8 9-8s7.5 2 9 8" fill="#6d28d9"/><circle cx="18" cy="14" r="5" fill="#f5f3ff"/><path d="M12 12c2-4 10-4 12 0z" fill="#60a5fa"/></svg>`
+      },
+      {
+        id: 'gray', name: 'Gray', role: '3D Blender · NPR AgX, 24fps & DAW Handoff',
+        skill: 'gray', mode: 'blender', color: '#22d3ee',
         zone: 'Roaring Hearth Studio',
         home: { x: 74, y: 36 }, war: { x: 63, y: 44 }, pos: { x: 74, y: 36 }, paused: false,
         folder: '~/dungeons/blender-shorts', mcps: ['blender-mcp', 'filesystem'],
-        refs: ['modeling-retopo.md', 'npr-shader-lighting.md', 'animation-camera.md', 'sound-handoff.md'],
-        linesActive: ['24fps AgX terkunci', 'Export Reaper CSV', 'Shader NPR siap'],
-        linesStandby: ['Hearth idle · 0 tok'],
-        svg: `<svg viewBox="0 0 36 36" width="34" height="34"><circle cx="18" cy="18" r="16" fill="#431407"/><path d="M9 28c1.5-6 4.5-8 9-8s7.5 2 9 8" fill="#c2410c"/><circle cx="18" cy="14" r="5" fill="#ffedd5"/><rect x="12" y="10" width="12" height="3.5" rx="1.5" fill="#fb923c"/></svg>`
+        refs: ['modeling-npr-agx.md', 'animation-daw-handoff.md'],
+        linesActive: ['Ice-Make 3D Mesh!', '24fps AgX terkunci', 'Export Reaper CSV'],
+        linesStandby: ['Blender idle · 0 tok'],
+        svg: `<svg viewBox="0 0 36 36" width="34" height="34"><circle cx="18" cy="18" r="16" fill="#083344"/><path d="M9 28c1.5-6 4.5-8 9-8s7.5 2 9 8" fill="#1e293b"/><circle cx="18" cy="14" r="5" fill="#cffafe"/><path d="M12 12l3-4 3 2 3-2 3 4z" fill="#0f172a"/></svg>`
       },
       {
-        id: 'hunter-game-xr', name: 'Hunter Game-XR', role: 'Game Jam, Unity C# & OpenXR/WebXR',
-        skill: 'hunter-game-xr', mode: 'game-xr', color: '#fb7185',
-        zone: 'Crimson Banner Mezzanine',
-        home: { x: 45, y: 29 }, war: { x: 54, y: 40 }, pos: { x: 45, y: 29 }, paused: false,
-        folder: '~/dungeons/game-xr', mcps: ['unity-mcp', 'github'],
-        refs: ['gamejam-rapid-loop.md', 'unity-architecture.md', 'xr-spatial-comfort.md', 'spatial-audio-map.md'],
-        linesActive: ['90 FPS comfort OK', 'Greybox core loop', 'Mono HRTF + FOA'],
-        linesStandby: ['Arena idle · 0 tok'],
-        svg: `<svg viewBox="0 0 36 36" width="34" height="34"><circle cx="18" cy="18" r="16" fill="#4c0519"/><path d="M9 28c1.5-6 4.5-8 9-8s7.5 2 9 8" fill="#be123c"/><rect x="12.5" y="9.5" width="11" height="9" rx="3" fill="#e2e8f0"/><path d="M14 14h8" stroke="#0f172a" stroke-width="2.2"/></svg>`
-      },
-      {
-        id: 'hunter-web-uiux', name: 'Hunter Web-UIUX', role: 'Double Diamond, WCAG AA & MVP',
-        skill: 'hunter-web-uiux', mode: 'web-uiux', color: '#22d3ee',
-        zone: 'Central Crystal War Table',
-        home: { x: 57, y: 55 }, war: { x: 57, y: 54 }, pos: { x: 57, y: 55 }, paused: false,
-        folder: '~/dungeons/web-uiux', mcps: ['playwright', 'github'],
-        refs: ['ux-research-double-diamond.md', 'design-tokens-wcag.md', 'hackathon-to-prod.md'],
-        linesActive: ['Sync brand_tokens', '4 UI states siap', 'WCAG AA >= 4.5:1'],
-        linesStandby: ['Desk idle · 0 tok'],
-        svg: `<svg viewBox="0 0 36 36" width="34" height="34"><circle cx="18" cy="18" r="16" fill="#083344"/><path d="M9 28c1.5-6 4.5-8 9-8s7.5 2 9 8" fill="#0e7490"/><circle cx="18" cy="14" r="5" fill="#cffafe"/><circle cx="16" cy="14" r="1.1" fill="#083344"/><circle cx="20" cy="14" r="1.1" fill="#083344"/></svg>`
-      },
-      {
-        id: 'hunter-agentic-ai', name: 'Hunter Agentic AI', role: 'Agent Loops, Custom MCP & Embodied AI',
-        skill: 'hunter-agentic-ai', mode: 'agentic-ai', color: '#c084fc',
-        zone: 'Cozy Velvet Lounge',
-        home: { x: 83, y: 72 }, war: { x: 63, y: 57 }, pos: { x: 83, y: 72 }, paused: false,
-        folder: '~/dungeons/agentic-ai', mcps: ['github', 'custom-mcp'],
-        refs: ['agent-loop-patterns.md', 'mcp-and-tools.md'],
-        linesActive: ['Deterministic first', 'Bounded loop <= 8', 'Async XR AI'],
-        linesStandby: ['Lounge idle · 0 tok'],
-        svg: `<svg viewBox="0 0 36 36" width="34" height="34"><circle cx="18" cy="18" r="16" fill="#2e1065"/><path d="M9 28c1.5-6 4.5-8 9-8s7.5 2 9 8" fill="#7e22ce"/><circle cx="18" cy="14" r="5" fill="#f3e8ff"/><rect x="12" y="12" width="12" height="4" rx="2" fill="#22d3ee"/></svg>`
+        id: 'juvia', name: 'Juvia', role: 'Asisten Pribadi · Auto-Lomba & Reminder H-1',
+        skill: 'juvia', mode: 'assistant', color: '#60a5fa',
+        zone: 'Quest Desk & Calendar',
+        home: { x: 38, y: 66 }, war: { x: 47, y: 56 }, pos: { x: 38, y: 66 }, paused: false,
+        folder: '~/fairy-tail-guild/schedule', mcps: ['gcalendar', 'github'],
+        refs: ['calendar-integration.md', 'competition-playbook.md'],
+        linesActive: ['Cek reminder H-1!', 'Auto-update lomba', 'Sync jadwal harian'],
+        linesStandby: ['Pantau kalender · 0 tok'],
+        svg: `<svg viewBox="0 0 36 36" width="34" height="34"><circle cx="18" cy="18" r="16" fill="#172554"/><path d="M9 28c1.5-6 4.5-8 9-8s7.5 2 9 8" fill="#2563eb"/><circle cx="18" cy="14" r="5" fill="#dbeafe"/><path d="M11 13c2-5 12-5 14 0z" fill="#3b82f6"/></svg>`
       }
     ];
 
@@ -591,7 +604,7 @@
 
     let activeMode = 'all';
     let activeTheme = 'torchlight';
-    let selectedId = 'guild-master';
+    let selectedId = 'malkov';
     let gathered = false;
     let placeMode = false;
     let tickStep = 0;
@@ -599,7 +612,7 @@
     function isHunterActive(h) {
       if (h.paused) return false;
       if (activeMode === 'all') return true;
-      return h.mode === activeMode || h.id === 'guild-master';
+      return h.mode === activeMode || h.id === 'malkov';
     }
 
     function renderModeBar() {
@@ -732,7 +745,7 @@
           </div>
           <div style="display:flex;gap:4px;flex-shrink:0;">
             <button type="button" data-toggle="${h.id}">${h.paused ? 'Resume' : 'Pause'}</button>
-            ${h.id !== 'guild-master' ? `<button type="button" class="danger" data-del="${h.id}">Hapus</button>` : ''}
+            ${h.id !== 'malkov' ? `<button type="button" class="danger" data-del="${h.id}">Hapus</button>` : ''}
           </div>
         </div>
       `).join('');

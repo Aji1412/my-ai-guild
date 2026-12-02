@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fairy Tail Guild//Juvia Reminder//ID
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:comp-sample-01@fairy-tail-guild
+DTSTAMP:20261202T180439
+DTSTART:20261210T225900
+DTEND:20261210T235900
+SUMMARY:[Fairy Tail] Deadline: Contoh: Game Jam 48 Jam (Lead: jellal)
+DESCRIPTION:Kunci GDD_1PAGE.md (10% waktu) | Greybox core loop & Juice | Build WebGL T-2 jam sebelum deadline
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Reminder H-1 Juvia: Contoh: Game Jam 48 Jam
+END:VALARM
+END:VEVENT
+END:VCALENDAR

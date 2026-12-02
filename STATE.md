@@ -1,37 +1,36 @@
-# STATE.md — Guild Active Memory
+# STATE.md — Fairy Tail Active Memory
 
 > Memori ringkas lintas sesi (Lokal & Cloud). Update setiap akhir sesi.
 
 ## Status
-- **Last Updated:** 2026-12-01
+- **Guild Name:** Fairy Tail (Control Plane repo: `Aji1412/my-ai-guild`)
+- **Last Updated:** 2026-12-02
 - **Branch:** `main`
-- **Architecture:** Control Plane Ringan + Progressive Disclosure Skills (v2.0)
+- **Architecture:** Control Plane v3.0 — 6-Member Fairy Tail Roster + Progressive Disclosure
 
-## Roster Hunter Aktif
-| Hunter | Skill | Status | Mode MCP |
+## Roster Fairy Tail Aktif
+| Anggota | Skill | Peran | Status |
 | :--- | :--- | :--- | :--- |
-| Guild Master | `guild-master` | Ready | Minimal (GitHub) |
-| Hunter Blender | `hunter-blender` | Ready | Blender MCP + CLI |
-| Hunter Game-XR | `hunter-game-xr` | Ready | Unity / WebXR |
-| Hunter Web-UIUX | `hunter-web-uiux` | Ready | Browser / Playwright |
-| Hunter Agentic AI | `hunter-agentic-ai` | Ready | Custom MCP / Tools |
+| **Malkov** | `malkov` | Ketua Guild (Analisis, SOP Routing, PRD, ASD-STE100) | Ready |
+| **Erza** | `erza` | Designer UI/UX Anti-Slop (siap ekspansi skill UI/UX Bos) | Ready |
+| **Jellal** | `jellal` | Programmer (Web, Backend, Java, Game, Unity, XR, MCP) | Ready |
+| **Wendy** | `wendy` | Storyteller & Prompt Video AI | Ready |
+| **Gray** | `gray` | 3D Blender (24fps AgX, NPR, DAW Handoff) | Ready |
+| **Juvia** | `juvia` | Asisten Pribadi (Auto-Update Lomba, Reminder H-1, Harian) | Ready |
 
 ## Locked Decisions
-1. **Control Plane Only:** Repo `my-ai-guild` bebas file berat (`.blend`, `.mp4`, `.wav`, `node_modules`).
-2. **Progressive Disclosure:** Semua `SKILL.md` < 80 baris; detail teknis berada di `skills/<nama>/references/*.md`.
-3. **Disiplin Default:** `ponytail` + `caveman` aktif selalu (`trigger: always_on`), auto-normal untuk PRD, naskah, UX case study, pitch deck, dan security warning.
-4. **Manual Sound Craft:** Audio final animasi & Spatial Audio XR dikerjakan manual oleh Bos di DAW (`48kHz / 24-bit WAV`).
-5. **Dashboard 0 Token:** `dashboard/guild-hall-3d.html` berjalan 100% lokal di browser (0 token saat idle).
+1. **Control Plane Only:** Repo Fairy Tail bebas file proyek berat (`.blend`, `.mp4`, `.wav`, `node_modules`).
+2. **Disiplin Default:** `ponytail` + `caveman` aktif selalu (`always_on`), auto-normal untuk PRD, cerita Wendy, UX case study, pitch deck, & ASD-STE100 Malkov.
+3. **Manual Sound Craft:** Audio final animasi & Spatial Audio XR dikerjakan manual Bos di DAW (`48kHz / 24-bit WAV`).
+4. **Auto-Reminder Lomba:** Juvia mengelola `schedule/competitions.json` + `scripts/juvia/check_reminders.py` (0 token lokal + siap sync Google Calendar).
 
 ## Completed
-- [x] Migrasi ke arsitektur Control Plane (`README.md`, `.gitignore`, `AGENTS.md`, `STATE.md`, `registry.json`, `MOBILE_CONTROL_GUIDE.md`)
-- [x] 5 Modular Skills + `references/` + `ponytail` & `caveman` tersinkronisasi global
-- [x] Pembersihan 5 skill lama yang tumpang tindih
-- [x] Template terpusat (`templates/`) & shared SSOT (`shared/brand_tokens.json`, `shared/lore_hub.md`)
-- [x] Script Blender DAW handoff (`scripts/blender/export_sound_handoff.py`, `master_mux_audio.sh`) + 3D Guild Hall builder (`scripts/blender/build_guild_hall_scene.py`)
-- [x] Dashboard Hand-Painted 3D Isometric Fantasy Guild Hall (`dashboard/guild-hall-3d.html` + `dashboard/assets/guild-hall-bg.jpg`)
+- [x] Rebrand penuh ke **Fairy Tail** (`README.md`, `AGENTS.md`, `STATE.md`, `registry.json`, `MOBILE_CONTROL_GUIDE.md`)
+- [x] 6 Skill Fairy Tail (`malkov`, `erza`, `jellal`, `wendy`, `gray`, `juvia`) tersinkronisasi global + pembersihan skill lama
+- [x] Sistem Asisten Pribadi Juvia (`schedule/competitions.json`, `templates/COMPETITION_TRACKER.md`, `scripts/juvia/check_reminders.py`)
+- [x] Dashboard Hand-Painted 3D Fairy Tail Guild Hall (`dashboard/guild-hall-3d.html`)
 
 ## Next Actions
-1. Isi path repo Dungeon aktif di `registry.json`.
-2. Kirim "Kontrak Misi 3 Baris" pertama dari PC atau HP (via Antigravity Cloud / Hermes).
-3. Buka `dashboard/guild-hall-3d.html` untuk memilih Mode Hemat Token & generate kontrak misi.
+1. Tambah daftar lomba aktif Bos ke `schedule/competitions.json` via **Juvia**.
+2. Opsional: hubungkan plugin Google Calendar agar Juvia bisa auto-sync reminder H-1 langsung ke kalender HP.
+3. Input skill tambahan UI/UX khusus ke `skills/erza/references/` sesuai taste anti-slop Bos.

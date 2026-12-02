@@ -1,0 +1,33 @@
+{
+  "owner": "Bos",
+  "assistant": "juvia",
+  "defaultReminderDaysBefore": [3, 1, 0],
+  "competitions": [
+    {
+      "id": "comp-sample-01",
+      "title": "Contoh: Game Jam 48 Jam",
+      "category": "game-jam",
+      "leadMember": "jellal",
+      "deadline": "2026-12-10T23:59:00",
+      "status": "registered",
+      "checklist": [
+        "Kunci GDD_1PAGE.md (10% waktu)",
+        "Greybox core loop & Juice",
+        "Build WebGL T-2 jam sebelum deadline"
+      ],
+      "notes": "Ganti atau tambah data lomba nyata lewat Juvia."
+    }
+  ],
+  "dailyRoutines": [
+    {
+      "id": "daily-01",
+      "time": "08:00",
+      "task": "Briefing pagi + cek lomba H-1 bersama Juvia"
+    },
+    {
+      "id": "daily-02",
+      "time": "21:30",
+      "task": "Sync STATE.md & persiapan tugas besok"
+    }
+  ]
+}
