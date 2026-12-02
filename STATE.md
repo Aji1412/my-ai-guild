@@ -27,7 +27,8 @@
 ## Completed
 - [x] Rebrand penuh ke **Fairy Tail** (`README.md`, `AGENTS.md`, `STATE.md`, `registry.json`, `MOBILE_CONTROL_GUIDE.md`)
 - [x] 6 Skill Fairy Tail (`malkov`, `erza`, `jellal`, `wendy`, `gray`, `juvia`) tersinkronisasi global + pembersihan skill lama
-- [x] Sistem Asisten Pribadi Juvia (`schedule/competitions.json`, `templates/COMPETITION_TRACKER.md`, `scripts/juvia/check_reminders.py`)
+- [x] Sistem Asisten Pribadi Juvia (`schedule/competitions.json`, `templates/COMPETITION_TRACKER.md`, `scripts/juvia/check_reminders.py`, `scripts/juvia/parse_doc.py`)
+- [x] Proteksi keamanan anti-bocor secret (`.gitleaks.toml`, `scripts/security/secret_scan.sh`) & stack referensi AI Dungeon di `skills/jellal/references/agentic-mcp.md`
 - [x] Dashboard Hand-Painted 3D Fairy Tail Guild Hall (`dashboard/guild-hall-3d.html`)
 
 ## Next Actions

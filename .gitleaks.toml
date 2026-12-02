@@ -1,0 +1,14 @@
+title = "Fairy Tail Control Plane — Gitleaks Secret Protection"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Ignore example placeholders and sample documentation strings"
+regexes = [
+  '''sk-local-dev''',
+  '''<.*?>'''
+]
+paths = [
+  '''dashboard/assets/.*'''
+]
