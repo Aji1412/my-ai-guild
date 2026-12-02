@@ -1,0 +1,19 @@
+# Control Plane Hygiene — No heavy project binaries or build artifacts
+__pycache__/
+*.py[cod]
+node_modules/
+.env
+.env.*
+*.blend
+*.blend1
+*.blend2
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.aiff
+*.psd
+*.fbx
+*.unitypackage
+.DS_Store
+Thumbs.db

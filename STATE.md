@@ -1,36 +1,37 @@
 # STATE.md — Guild Active Memory
 
-> Update file ini setiap akhir sesi agar konteks lintas sesi tetap ringkas dan akurat.
+> Memori ringkas lintas sesi (Lokal & Cloud). Update setiap akhir sesi.
 
-## Status Umum
+## Status
 - **Last Updated:** 2026-12-01
-- **Active Branch:** `main`
-- **Active Division:** Guild Setup (All Divisions Ready)
+- **Branch:** `main`
+- **Architecture:** Control Plane Ringan + Progressive Disclosure Skills (v2.0)
 
-## Division Readiness
-| Divisi | Folder | Status | Deliverable Aktif |
+## Roster Hunter Aktif
+| Hunter | Skill | Status | Mode MCP |
 | :--- | :--- | :--- | :--- |
-| Game Jam | `01-game-jam/` | Ready | `GDD_1PAGE.md` template |
-| Web & UI/UX | `02-web-uiux/` | Active | `PRD_HACKATHON.md`, `guild-hq-ui/index.html` |
-| Animasi Blender | `03-animasi-blender/` | Ready | `export_sound_handoff.py`, `master_mux_audio.sh` |
-| XR Spatial | `04-xr-spatial/` | Ready | `XR_SPEC.md` template |
-| Shared Assets | `shared/` | Ready | `brand_tokens.json` |
+| Guild Master | `guild-master` | Ready | Minimal (GitHub) |
+| Hunter Blender | `hunter-blender` | Ready | Blender MCP + CLI |
+| Hunter Game-XR | `hunter-game-xr` | Ready | Unity / WebXR |
+| Hunter Web-UIUX | `hunter-web-uiux` | Ready | Browser / Playwright |
+| Hunter Agentic AI | `hunter-agentic-ai` | Ready | Custom MCP / Tools |
 
 ## Locked Decisions
-1. **Coding & Response Policy:** `ponytail` (YAGNI, minimal diff) + `caveman` (ringkas, auto-normal untuk kreatif/pitch/warning) via `.agents/rules/ponytail-caveman.md`.
-2. **Audio Craft:** Sound Engineering dikerjakan manual di DAW (`48kHz / 24-bit WAV`). Pipeline hanya menghasilkan cue sheet, Reaper markers, burn-in proxy, dan skrip muxing lossless.
-3. **Blender Pipeline:** Default `24 fps`, Color Management `AgX`, prefix marker `[FOLEY]`, `[SFX]`, `[AMB]`, `[BGM]`, `[VO]`.
-4. **Design Tokens:** Sumber kebenaran tunggal di `shared/brand_tokens.json` dengan kontras minimum WCAG AA.
+1. **Control Plane Only:** Repo `my-ai-guild` bebas file berat (`.blend`, `.mp4`, `.wav`, `node_modules`).
+2. **Progressive Disclosure:** Semua `SKILL.md` < 80 baris; detail teknis berada di `skills/<nama>/references/*.md`.
+3. **Disiplin Default:** `ponytail` + `caveman` aktif selalu (`trigger: always_on`), auto-normal untuk PRD, naskah, UX case study, pitch deck, dan security warning.
+4. **Manual Sound Craft:** Audio final animasi & Spatial Audio XR dikerjakan manual oleh Bos di DAW (`48kHz / 24-bit WAV`).
+5. **Dashboard 0 Token:** `dashboard/guild-hall-3d.html` berjalan 100% lokal di browser (0 token saat idle).
 
 ## Completed
-- [x] Inisialisasi struktur Markas Guild `my-ai-guild`
-- [x] Dokumen orkestrasi (`README.md`, `AGENTS.md`, `STATE.md`, `.agents/rules/ponytail-caveman.md`)
-- [x] Template kontrak divisi (`GDD_1PAGE.md`, `PRD_HACKATHON.md`, `XR_SPEC.md`)
-- [x] Shared design tokens (`shared/brand_tokens.json`)
-- [x] Skrip handoff Blender -> DAW (`export_sound_handoff.py`, `master_mux_audio.sh`)
-- [x] Tampilan HTML interaktif AI Agent Guild Hall (`02-web-uiux/guild-hq-ui/index.html` + `assets/guild-hall.jpg`)
+- [x] Migrasi ke arsitektur Control Plane (`README.md`, `.gitignore`, `AGENTS.md`, `STATE.md`, `registry.json`, `MOBILE_CONTROL_GUIDE.md`)
+- [x] 5 Modular Skills + `references/` + `ponytail` & `caveman` tersinkronisasi global
+- [x] Pembersihan 5 skill lama yang tumpang tindih
+- [x] Template terpusat (`templates/`) & shared SSOT (`shared/brand_tokens.json`, `shared/lore_hub.md`)
+- [x] Script Blender DAW handoff (`scripts/blender/export_sound_handoff.py`, `master_mux_audio.sh`)
+- [x] Dashboard 3D Isometric Fantasy Dungeon (`dashboard/guild-hall-3d.html`)
 
 ## Next Actions
-1. Pilih proyek/lomba pertama dan buat subfolder proyek di divisi terkait.
-2. Duplikasi template kontrak (`GDD_1PAGE.md` / `PRD_HACKATHON.md` / `XR_SPEC.md`) ke folder proyek aktif.
-3. Uji `export_sound_handoff.py` pada file `.blend` pertama dengan timeline markers.
+1. Isi path repo Dungeon aktif di `registry.json`.
+2. Kirim "Kontrak Misi 3 Baris" pertama dari PC atau HP (via Antigravity Cloud / Hermes).
+3. Buka `dashboard/guild-hall-3d.html` untuk memilih Mode Hemat Token & generate kontrak misi.

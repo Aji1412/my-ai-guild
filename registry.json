@@ -1,0 +1,89 @@
+{
+  "version": "2.0.0",
+  "controlPlane": {
+    "repo": "Aji1412/my-ai-guild",
+    "localPath": "~/my-ai-guild",
+    "tokenPolicy": "progressive-disclosure + ponytail + caveman"
+  },
+  "modes": {
+    "all": {
+      "label": "Semua Hunter (Full Guild)",
+      "estimatedBootTokens": 1800,
+      "activeMcps": ["github"]
+    },
+    "blender": {
+      "label": "Mode Blender 3D",
+      "estimatedBootTokens": 950,
+      "activeMcps": ["blender-mcp", "filesystem"]
+    },
+    "game-xr": {
+      "label": "Mode Game & XR",
+      "estimatedBootTokens": 1050,
+      "activeMcps": ["unity-mcp", "github"]
+    },
+    "web-uiux": {
+      "label": "Mode Web & UI/UX",
+      "estimatedBootTokens": 900,
+      "activeMcps": ["playwright", "github"]
+    },
+    "agentic-ai": {
+      "label": "Mode Agentic AI",
+      "estimatedBootTokens": 1100,
+      "activeMcps": ["github", "custom-mcp"]
+    }
+  },
+  "hunters": [
+    {
+      "id": "guild-master",
+      "name": "Guild Master",
+      "skill": "guild-master",
+      "mode": "all",
+      "dungeons": [
+        { "name": "Control Plane", "local": "~/my-ai-guild", "cloud": "Aji1412/my-ai-guild" }
+      ],
+      "mcps": ["github"]
+    },
+    {
+      "id": "hunter-blender",
+      "name": "Hunter Blender",
+      "skill": "hunter-blender",
+      "mode": "blender",
+      "dungeons": [
+        { "name": "Short Film / Portfolio 3D", "local": "~/dungeons/blender-shorts", "cloud": "Aji1412/dungeon-blender-shorts" }
+      ],
+      "mcps": ["blender-mcp", "filesystem"],
+      "manualBoundary": "DAW Mastering 48kHz/24-bit WAV"
+    },
+    {
+      "id": "hunter-game-xr",
+      "name": "Hunter Game-XR",
+      "skill": "hunter-game-xr",
+      "mode": "game-xr",
+      "dungeons": [
+        { "name": "Game Jam & XR Prototypes", "local": "~/dungeons/game-xr", "cloud": "Aji1412/dungeon-game-xr" }
+      ],
+      "mcps": ["unity-mcp", "github"],
+      "manualBoundary": "Spatial Audio Mono 3D + Ambisonics WAV"
+    },
+    {
+      "id": "hunter-web-uiux",
+      "name": "Hunter Web-UIUX",
+      "skill": "hunter-web-uiux",
+      "mode": "web-uiux",
+      "dungeons": [
+        { "name": "Hackathon & UI/UX Apps", "local": "~/dungeons/web-uiux", "cloud": "Aji1412/dungeon-web-uiux" }
+      ],
+      "mcps": ["playwright", "github"]
+    },
+    {
+      "id": "hunter-agentic-ai",
+      "name": "Hunter Agentic AI",
+      "skill": "hunter-agentic-ai",
+      "mode": "agentic-ai",
+      "dungeons": [
+        { "name": "Agentic Tools & Custom MCP", "local": "~/dungeons/agentic-ai", "cloud": "Aji1412/dungeon-agentic-ai" }
+      ],
+      "mcps": ["github", "custom-mcp"]
+    }
+  ]
+}

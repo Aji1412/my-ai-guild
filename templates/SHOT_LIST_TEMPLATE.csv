@@ -1,0 +1,4 @@
+shot_id,scene,frame_start,frame_end,duration_sec_24fps,camera_lens_mm,camera_move,action_beat,lighting_mood,audio_markers_hint,status
+SH010,SC01_Intro,1,96,4.00,35,Slow dolly-in,Establishing Guild Hall entrance,Warm amber key + cool rim,[AMB] room_tone_hall; [FOLEY] footsteps_stone,planned
+SH020,SC01_Intro,97,168,3.00,50,Static subtle handheld,Protagonist inspects glowing crystal,High-contrast golden bounce,[SFX] crystal_hum; [BGM] motif_enter,planned
+SH030,SC02_Action,169,264,4.00,24,Whip pan to track,Portal ignites behind hero,Cyan arcane rim light,[SFX] portal_whoosh; [VO] line_01,planned

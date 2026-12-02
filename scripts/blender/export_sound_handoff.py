@@ -2,13 +2,13 @@
 """Export Blender timeline markers and optional burn-in playblast proxy for manual DAW Sound Engineering.
 
 Usage (Blender CLI):
-    blender -b scene.blend -P 03-animasi-blender/scripts/export_sound_handoff.py -- \
-        --out ./handoff --expected-fps 24 [--markers-only]
+    blender -b scene.blend -P scripts/blender/export_sound_handoff.py -- \
+        --out ./handoff --expected-fps 24 [--playblast]
 
 Outputs:
-    - audio_cue_sheet.csv       (frame, SMPTE timecode, seconds, category, name)
-    - reaper_markers.csv        (Reaper-compatible marker import CSV)
-    - playblast_burnin_proxy.mp4 (viewport render with frame + SMPTE burn-in, unless --markers-only)
+    - audio_cue_sheet.csv        (index, frame, SMPTE timecode, seconds, category, label, raw_name)
+    - reaper_markers.csv         (Reaper-compatible marker import CSV with category colors)
+    - playblast_burnin_proxy.mp4 (viewport render with frame + SMPTE burn-in when --playblast is set)
 """
 
 from __future__ import annotations
@@ -23,7 +23,7 @@ from pathlib import Path
 try:
     import bpy
 except ImportError as exc:
-    raise SystemExit("Error: run this script inside Blender (e.g. `blender -b file.blend -P export_sound_handoff.py`).") from exc
+    raise SystemExit("Error: run inside Blender (`blender -b file.blend -P export_sound_handoff.py -- ...`).") from exc
 
 CATEGORY_PATTERN = re.compile(r"^\s*\[(FOLEY|SFX|AMB|BGM|VO)\]\s*(.*)$", re.IGNORECASE)
 CATEGORY_COLORS = {
@@ -38,10 +38,10 @@ CATEGORY_COLORS = {
 
 def parse_args() -> argparse.Namespace:
     argv = sys.argv[sys.argv.index("--") + 1 :] if "--" in sys.argv else []
-    parser = argparse.ArgumentParser(description="Export Blender audio cue sheet, Reaper markers, and burn-in proxy.")
+    parser = argparse.ArgumentParser(description="Export Blender SMPTE cue sheet, Reaper markers, and burn-in proxy.")
     parser.add_argument("--out", default="//sound_handoff", help="Output directory (supports Blender // relative path).")
-    parser.add_argument("--expected-fps", type=float, default=24.0, help="Expected locked project FPS (default: 24).")
-    parser.add_argument("--markers-only", action="store_true", help="Skip viewport playblast MP4 render.")
+    parser.add_argument("--expected-fps", type=float, default=24.0, help="Expected locked FPS (default: 24).")
+    parser.add_argument("--playblast", action="store_true", help="Also render burn-in frame + SMPTE MP4 proxy.")
     return parser.parse_args(argv)
 
 
@@ -98,7 +98,6 @@ def render_burnin_proxy(scene: bpy.types.Scene, out_dir: Path) -> None:
     render = scene.render
     proxy_path = out_dir / "playblast_burnin_proxy.mp4"
 
-    # Snapshot render settings so the .blend file remains clean.
     prev = {
         "filepath": render.filepath,
         "file_format": render.image_settings.file_format,
@@ -154,7 +153,7 @@ def main() -> None:
     os.makedirs(out_dir, exist_ok=True)
 
     export_markers(scene, out_dir)
-    if not args.markers_only:
+    if args.playblast:
         render_burnin_proxy(scene, out_dir)
 
 
