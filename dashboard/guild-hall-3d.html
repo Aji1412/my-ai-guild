@@ -3,37 +3,40 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>my-ai-guild — 3D Fantasy Dungeon Guild Hall (0-Token)</title>
+  <title>my-ai-guild — Hand-Painted 3D Fantasy Guild Hall</title>
   <style>
     :root {
-      --bg: #090b12;
-      --panel: #111622;
-      --panel-2: #171e2e;
-      --border: #263147;
-      --text: #f1f5f9;
-      --muted: #94a3b8;
+      --bg: #0f0b09;
+      --panel: #191310;
+      --panel-2: #241b16;
+      --border: #4a3525;
+      --border-gold: rgba(245, 158, 11, 0.45);
+      --text: #fef3c7;
+      --text-body: #f5ebe0;
+      --muted: #b8a391;
       --accent: #f59e0b;
-      --accent-soft: rgba(245, 158, 11, 0.16);
+      --crimson: #b91c1c;
       --cyan: #22d3ee;
       --emerald: #34d399;
       --rose: #fb7185;
-      --radius: 12px;
+      --radius: 14px;
       --font: Inter, system-ui, -apple-system, sans-serif;
+      --serif: Georgia, "Times New Roman", serif;
       --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
       padding: 0;
-      background: var(--bg);
-      color: var(--text);
+      background: radial-gradient(circle at top, #211610 0%, var(--bg) 60%);
+      color: var(--text-body);
       font-family: var(--font);
       font-size: 13px;
       line-height: 1.45;
       -webkit-font-smoothing: antialiased;
     }
     .app {
-      max-width: 1400px;
+      max-width: 1440px;
       margin: 0 auto;
       padding: 12px;
       display: flex;
@@ -41,286 +44,293 @@
       gap: 12px;
     }
     .card {
-      background: var(--panel);
+      background: linear-gradient(180deg, #1f1713 0%, var(--panel) 100%);
       border: 1px solid var(--border);
       border-radius: var(--radius);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
     }
     .topbar {
-      padding: 12px 14px;
+      padding: 12px 16px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
+      border-color: var(--border-gold);
     }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      min-width: 0;
-    }
+    .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
     .crest {
-      width: 38px;
-      height: 38px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, #451a03, #78350f);
-      border: 1px solid rgba(251, 191, 36, 0.55);
-      display: grid;
-      place-items: center;
-      flex-shrink: 0;
+      width: 42px; height: 42px; border-radius: 11px;
+      background: linear-gradient(135deg, #7f1d1d, #451a03);
+      border: 1.5px solid #f59e0b;
+      display: grid; place-items: center; flex-shrink: 0;
+      box-shadow: 0 0 18px rgba(245, 158, 11, 0.28);
     }
     .brand h1 {
-      margin: 0;
-      font-size: 15px;
-      font-weight: 700;
-      letter-spacing: -0.01em;
+      margin: 0; font-family: var(--serif); font-size: 17px; font-weight: 700;
+      color: var(--text); letter-spacing: 0.01em;
     }
-    .brand p {
-      margin: 2px 0 0;
-      font-size: 12px;
-      color: var(--muted);
-    }
+    .brand p { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
     .pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 3px 9px;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 600;
-      border: 1px solid rgba(52, 211, 153, 0.35);
-      background: rgba(52, 211, 153, 0.12);
-      color: var(--emerald);
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 600;
+      border: 1px solid rgba(52, 211, 153, 0.4);
+      background: rgba(16, 185, 129, 0.14); color: var(--emerald);
       white-space: nowrap;
     }
-    .pill .dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--emerald);
-    }
-    .mode-bar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 6px;
-    }
+    .pill .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--emerald); }
+    .mode-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
     button {
-      font-family: inherit;
-      font-size: 12px;
-      color: var(--text);
-      background: var(--panel-2);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 6px 10px;
-      cursor: pointer;
+      font-family: inherit; font-size: 12px; color: var(--text-body);
+      background: var(--panel-2); border: 1px solid var(--border);
+      border-radius: 8px; padding: 6px 11px; cursor: pointer;
       transition: background 150ms ease, border-color 150ms ease, transform 120ms ease;
     }
-    button:hover { border-color: #475569; background: #1e293b; }
-    button:focus-visible { outline: 2px solid var(--cyan); outline-offset: 1px; }
+    button:hover { border-color: #b45309; background: #2f231c; }
+    button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
     button.active, button.primary {
-      background: #d97706;
-      border-color: #f59e0b;
-      color: #fff;
-      font-weight: 600;
+      background: linear-gradient(180deg, #d97706, #b45309);
+      border-color: #fbbf24; color: #fff; font-weight: 600;
+      box-shadow: 0 2px 10px rgba(217, 119, 6, 0.35);
     }
-    button.active:hover, button.primary:hover { background: #b45309; }
-    button.danger {
-      border-color: rgba(251, 113, 133, 0.45);
-      color: var(--rose);
-    }
+    button.active:hover, button.primary:hover { filter: brightness(1.08); }
+    button.danger { border-color: rgba(251, 113, 133, 0.45); color: var(--rose); }
     button.danger:hover { background: rgba(251, 113, 133, 0.14); }
+
     .grid {
       display: grid;
-      grid-template-columns: minmax(0, 1.55fr) minmax(320px, 1fr);
-      gap: 12px;
-      align-items: start;
+      grid-template-columns: minmax(0, 1.62fr) minmax(320px, 1fr);
+      gap: 12px; align-items: start;
     }
-    @media (max-width: 980px) {
-      .grid { grid-template-columns: 1fr; }
-    }
+    @media (max-width: 1020px) { .grid { grid-template-columns: 1fr; } }
+
     .stage-card { overflow: hidden; display: flex; flex-direction: column; }
     .stage-toolbar {
-      padding: 10px 12px;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
+      padding: 10px 14px; border-bottom: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
     }
-    .toolbar-group {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 6px;
-    }
+    .toolbar-group { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+
+    /* Interactive Hand-Painted Isometric Tavern Stage */
     .stage-wrap {
       position: relative;
       width: 100%;
-      aspect-ratio: 16 / 10;
-      min-height: 320px;
-      background: #070910;
+      aspect-ratio: 4 / 3;
+      background: #120d0a;
       overflow: hidden;
+      user-select: none;
     }
-    canvas#guildCanvas {
-      width: 100%;
-      height: 100%;
-      display: block;
+    .stage-bg {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+      transition: filter 450ms ease;
+    }
+    .stage-wrap.theme-torchlight .stage-bg { filter: saturate(1.08) contrast(1.03) brightness(0.98); }
+    .stage-wrap.theme-arcane .stage-bg { filter: hue-rotate(178deg) saturate(0.95) brightness(0.88) contrast(1.08); }
+    .stage-wrap.theme-obsidian .stage-bg { filter: hue-rotate(248deg) saturate(0.82) brightness(0.76) contrast(1.14); }
+
+    canvas#fxCanvas {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      pointer-events: none; z-index: 5;
+    }
+
+    @keyframes glowPulse {
+      0%, 100% { opacity: 0.42; transform: translate(-50%, -50%) scale(1); }
+      50% { opacity: 0.78; transform: translate(-50%, -50%) scale(1.08); }
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translate(-50%, -50%) translateY(0px); }
+      50% { transform: translate(-50%, -50%) translateY(-4px); }
+    }
+    @keyframes portalSpin {
+      0% { transform: translate(-50%, -50%) rotate(0deg); }
+      100% { transform: translate(-50%, -50%) rotate(360deg); }
+    }
+
+    .ambient-glow {
+      position: absolute; border-radius: 50%; filter: blur(22px);
+      pointer-events: none; z-index: 4;
+      animation: glowPulse 3.2s ease-in-out infinite;
+    }
+    .portal-ring {
+      position: absolute; left: 19%; top: 76%;
+      width: 12%; aspect-ratio: 1;
+      border-radius: 50%;
+      border: 2px dashed rgba(251, 191, 36, 0.75);
+      box-shadow: 0 0 28px rgba(245, 158, 11, 0.55), inset 0 0 18px rgba(251, 191, 36, 0.4);
+      pointer-events: none; z-index: 6;
+      animation: portalSpin 14s linear infinite;
+    }
+    .stage-wrap.theme-arcane .portal-ring {
+      border-color: rgba(34, 211, 238, 0.85);
+      box-shadow: 0 0 28px rgba(34, 211, 238, 0.65), inset 0 0 18px rgba(34, 211, 238, 0.45);
+    }
+    .stage-wrap.theme-obsidian .portal-ring {
+      border-color: rgba(192, 132, 252, 0.85);
+      box-shadow: 0 0 28px rgba(168, 85, 247, 0.65), inset 0 0 18px rgba(192, 132, 252, 0.45);
+    }
+    .portal-label {
+      position: absolute; left: 19%; top: 85%;
+      transform: translate(-50%, -50%);
+      z-index: 7; pointer-events: none;
+      background: rgba(15, 11, 9, 0.86);
+      border: 1px solid rgba(251, 191, 36, 0.55);
+      color: #fde68a; font-size: 10.5px; font-weight: 700;
+      padding: 2px 7px; border-radius: 999px; white-space: nowrap;
+    }
+
+    /* Interactive Entities Layer */
+    .entities-layer { position: absolute; inset: 0; z-index: 15; }
+
+    .hunter-node {
+      position: absolute;
+      transform: translate(-50%, -50%);
+      transition: left 1100ms cubic-bezier(0.22, 1, 0.36, 1), top 1100ms cubic-bezier(0.22, 1, 0.36, 1);
+      display: flex; flex-direction: column; align-items: center;
+      background: transparent; border: 0; padding: 0;
+      cursor: pointer; z-index: 20;
+    }
+    .hunter-node.is-active { animation: floatSlow 3s ease-in-out infinite; }
+    .hunter-node.is-selected { z-index: 30; }
+    .hunter-node.is-standby { opacity: 0.68; filter: grayscale(0.45); }
+
+    .bubble {
+      margin-bottom: 3px;
+      padding: 2px 8px;
+      border-radius: 7px;
+      font-size: 11px; font-weight: 600;
+      background: rgba(15, 11, 9, 0.9);
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      color: #fef3c7; white-space: nowrap;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    }
+    .hunter-node.is-selected .bubble {
+      border-color: #fbbf24;
+      background: #27170d;
+      color: #fde68a;
+    }
+    .avatar-ring {
+      width: 44px; height: 44px; border-radius: 50%;
+      background: #140e0b; padding: 3px;
+      border: 2.5px solid var(--h-color, #f59e0b);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.65);
+      display: grid; place-items: center;
+      position: relative;
+      transition: transform 160ms ease;
+    }
+    .hunter-node:hover .avatar-ring,
+    .hunter-node.is-selected .avatar-ring { transform: scale(1.12); }
+    .status-dot {
+      position: absolute; right: -2px; bottom: -2px;
+      width: 11px; height: 11px; border-radius: 50%;
+      border: 2px solid #140e0b;
+    }
+    .nameplate {
+      margin-top: 3px; padding: 1px 7px; border-radius: 5px;
+      background: rgba(15, 11, 9, 0.9);
+      border: 1px solid rgba(180, 130, 80, 0.45);
+      color: #fff; font-size: 10.5px; font-weight: 700; white-space: nowrap;
+    }
+
+    /* Boss Manual DAW Sound Altar Booth */
+    .daw-altar {
+      position: absolute; left: 46%; top: 86%;
+      transform: translate(-50%, -50%);
+      z-index: 22;
+      background: rgba(18, 13, 10, 0.92);
+      border: 1.5px solid rgba(245, 158, 11, 0.7);
+      border-radius: 10px;
+      padding: 5px 10px;
+      display: flex; align-items: center; gap: 8px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.65);
       cursor: pointer;
     }
-    .hud-overlay {
-      position: absolute;
-      left: 10px;
-      right: 10px;
-      bottom: 10px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
+    .daw-bars { display: flex; align-items: flex-end; gap: 2.5px; height: 18px; }
+    .daw-bar {
+      width: 3px; border-radius: 2px;
+      background: linear-gradient(to top, #f59e0b, #22d3ee);
+      animation: eqBounce 0.9s ease-in-out infinite alternate;
+    }
+    @keyframes eqBounce {
+      0% { height: 4px; }
+      100% { height: 18px; }
+    }
+
+    /* Decorative Placed Props */
+    .prop-node {
+      position: absolute; transform: translate(-50%, -50%);
+      z-index: 16; pointer-events: none;
+      filter: drop-shadow(0 4px 10px rgba(0,0,0,0.7));
+    }
+
+    .hud-bottom {
+      position: absolute; left: 10px; right: 10px; top: 10px;
+      z-index: 25; display: flex; flex-wrap: wrap;
+      align-items: center; justify-content: space-between; gap: 6px;
       pointer-events: none;
     }
     .hud-chip {
       pointer-events: auto;
-      background: rgba(9, 11, 18, 0.84);
-      backdrop-filter: blur(6px);
-      border: 1px solid rgba(148, 163, 184, 0.28);
-      border-radius: 8px;
-      padding: 5px 10px;
-      font-size: 12px;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
+      background: rgba(15, 11, 9, 0.84); backdrop-filter: blur(6px);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 8px; padding: 4px 10px;
+      font-size: 12px; display: inline-flex; align-items: center; gap: 7px;
     }
-    .mono { font-family: var(--mono); }
-    .muted { color: var(--muted); }
-    .tabs {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      border-bottom: 1px solid var(--border);
-    }
+
+    /* Right Panel */
+    .tabs { display: grid; grid-template-columns: repeat(3, 1fr); border-bottom: 1px solid var(--border); }
     .tab-btn {
-      border: 0;
-      border-radius: 0;
-      border-bottom: 2px solid transparent;
-      background: transparent;
-      padding: 10px 8px;
-      font-weight: 600;
-      color: var(--muted);
+      border: 0; border-radius: 0; border-bottom: 2px solid transparent;
+      background: transparent; padding: 11px 8px; font-weight: 600; color: var(--muted);
     }
-    .tab-btn.active {
-      background: transparent;
-      color: var(--text);
-      border-bottom-color: var(--accent);
-    }
-    .panel-body {
-      padding: 12px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
+    .tab-btn.active { background: transparent; color: var(--text); border-bottom-color: var(--accent); box-shadow: none; }
+    .panel-body { padding: 13px; display: flex; flex-direction: column; gap: 10px; }
     .hidden { display: none !important; }
     .box {
-      background: var(--bg);
+      background: rgba(13, 9, 7, 0.72);
       border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 10px;
+      border-radius: 10px; padding: 10px;
     }
-    .row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 5px;
-      margin-top: 6px;
-    }
+    .row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .mono { font-family: var(--mono); }
+    .muted { color: var(--muted); }
+    .tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
     .tag {
-      font-size: 12px;
-      font-family: var(--mono);
-      padding: 2px 7px;
-      border-radius: 6px;
-      background: var(--panel-2);
-      border: 1px solid var(--border);
-      color: #cbd5e1;
+      font-size: 11.5px; font-family: var(--mono);
+      padding: 2px 7px; border-radius: 6px;
+      background: var(--panel-2); border: 1px solid var(--border); color: #e7d7c5;
     }
-    .tag.accent {
-      background: var(--accent-soft);
-      border-color: rgba(245, 158, 11, 0.4);
-      color: #fcd34d;
+    .tag.accent { background: rgba(245, 158, 11, 0.16); border-color: rgba(245, 158, 11, 0.45); color: #fde68a; }
+    .tag.cyan { background: rgba(34, 211, 238, 0.12); border-color: rgba(34, 211, 238, 0.35); color: var(--cyan); }
+    .stats-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .stat-cell { background: rgba(13, 9, 7, 0.72); border: 1px solid var(--border); border-radius: 8px; padding: 8px; }
+    .stat-val { font-size: 14px; font-weight: 700; font-family: var(--mono); color: var(--text); }
+    .stat-lbl { font-size: 11.5px; color: var(--muted); }
+
+    label.field { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--muted); }
+    input, select {
+      width: 100%; font-family: inherit; font-size: 12px; color: var(--text-body);
+      background: var(--panel-2); border: 1px solid var(--border);
+      border-radius: 8px; padding: 7px 9px;
     }
-    .tag.cyan {
-      background: rgba(34, 211, 238, 0.12);
-      border-color: rgba(34, 211, 238, 0.35);
-      color: var(--cyan);
-    }
-    label.field {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-      font-size: 12px;
-      color: var(--muted);
-    }
-    input, select, textarea {
-      width: 100%;
-      font-family: inherit;
-      font-size: 12px;
-      color: var(--text);
-      background: var(--panel-2);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 7px 9px;
-    }
-    input:focus, select:focus, textarea:focus {
-      outline: 2px solid var(--accent);
-      outline-offset: 1px;
-    }
+    input:focus, select:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
     pre.contract {
-      margin: 0;
-      padding: 10px;
-      background: #06080f;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      font-family: var(--mono);
-      font-size: 12px;
-      white-space: pre-wrap;
-      word-break: break-word;
-      color: #e2e8f0;
+      margin: 0; padding: 10px; background: #0b0806;
+      border: 1px solid var(--border); border-radius: 8px;
+      font-family: var(--mono); font-size: 12px;
+      white-space: pre-wrap; word-break: break-word; color: #fde68a;
     }
     .roster-item {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      padding: 8px;
-      border-radius: 8px;
-      background: var(--bg);
-      border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 8px; border-radius: 8px;
+      background: rgba(13, 9, 7, 0.72); border: 1px solid var(--border);
     }
     .roster-item.selected { border-color: var(--accent); }
-    .swatch {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      flex-shrink: 0;
+    .swatch { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .ambient-glow, .portal-ring, .hunter-node.is-active, .daw-bar { animation: none !important; }
+      .hunter-node { transition: none !important; }
     }
-    .stats-strip {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-    }
-    .stat-cell {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 8px;
-    }
-    .stat-val { font-size: 14px; font-weight: 700; font-family: var(--mono); }
-    .stat-lbl { font-size: 12px; color: var(--muted); }
   </style>
 </head>
 <body>
@@ -329,30 +339,29 @@
     <header class="card topbar">
       <div class="brand">
         <div class="crest" aria-hidden="true">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fcd34d" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fde68a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
             <path d="M12 2L4 5v6c0 5.5 3.4 9.7 8 11 4.6-1.3 8-5.5 8-11V5l-8-3z"/>
             <path d="M12 7v10M8.5 11.5L12 8l3.5 3.5"/>
           </svg>
         </div>
         <div>
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-            <h1>my-ai-guild · 3D Fantasy Dungeon Hall</h1>
-            <span class="pill"><span class="dot"></span>0 Token Idle · Local Browser</span>
+            <h1>The Lion's Guild · my-ai-guild HQ</h1>
+            <span class="pill"><span class="dot"></span>0 Token Idle · Hand-Painted 3D Hall</span>
           </div>
-          <p>Control Plane Ringan · Progressive Disclosure · Manual DAW Sound Booth</p>
+          <p>Control Plane + Blender 3D Cutaway Pipeline (`scripts/blender/build_guild_hall_scene.py`)</p>
         </div>
       </div>
 
       <div class="mode-bar" id="modeSwitcher" aria-label="Mode Switcher Hemat Token"></div>
     </header>
 
-    <!-- Main Split -->
     <div class="grid">
-      <!-- Left: 3D Isometric Dungeon Canvas -->
+      <!-- Left: Hand-Painted Isometric Guild Hall Stage -->
       <section class="card stage-card">
         <div class="stage-toolbar">
           <div class="toolbar-group">
-            <span class="muted" style="font-size:12px;">Cahaya:</span>
+            <span class="muted" style="font-size:12px;">Pencahayaan:</span>
             <button type="button" data-theme="torchlight" class="theme-btn active">Torchlight</button>
             <button type="button" data-theme="arcane" class="theme-btn">Arcane Cyan</button>
             <button type="button" data-theme="obsidian" class="theme-btn">Obsidian</button>
@@ -361,26 +370,63 @@
             <button type="button" id="btnAddTorch">+ Obor</button>
             <button type="button" id="btnAddCrystal">+ Kristal</button>
             <button type="button" id="btnPlaceMode">Pindah Properti: OFF</button>
+            <button type="button" id="btnGatherWar">Kumpul War Table</button>
           </div>
         </div>
 
-        <div class="stage-wrap">
-          <canvas id="guildCanvas" aria-label="Interactive 3D Isometric Fantasy Dungeon Guild Hall"></canvas>
-          <div class="hud-overlay">
+        <div id="guildStage" class="stage-wrap theme-torchlight">
+          <img
+            src="./assets/guild-hall-bg.jpg"
+            alt="Hand-painted isometric fantasy Guild Hall tavern interior with carved wooden bar, quest board, central crystal war table, roaring stone fireplace, and velvet lounge"
+            class="stage-bg"
+          />
+
+          <!-- Dynamic Ambient Candlelight & Hearth Glows -->
+          <div class="ambient-glow" style="left:56%;top:45%;width:18%;height:20%;background:radial-gradient(circle,rgba(251,191,36,0.55) 0%,transparent 70%);"></div>
+          <div class="ambient-glow" style="left:73%;top:29%;width:16%;height:18%;background:radial-gradient(circle,rgba(249,115,22,0.55) 0%,transparent 70%);animation-delay:1.1s;"></div>
+          <div class="ambient-glow" style="left:34%;top:31%;width:15%;height:16%;background:radial-gradient(circle,rgba(251,191,36,0.42) 0%,transparent 70%);animation-delay:0.6s;"></div>
+
+          <!-- Dungeon Gate Portal at Red Carpet Entrance -->
+          <div class="portal-ring" aria-hidden="true"></div>
+          <div class="portal-label">DUNGEON GATE PORTAL</div>
+
+          <!-- Lightweight Ember / Arcane Particle Canvas -->
+          <canvas id="fxCanvas" aria-hidden="true"></canvas>
+
+          <!-- Top HUD Chips -->
+          <div class="hud-bottom">
             <div class="hud-chip">
               <span class="muted">Mode:</span>
-              <strong id="hudModeLabel">Semua Hunter</strong>
+              <strong id="hudModeLabel" style="color:#fde68a;">Semua</strong>
               <span class="muted">·</span>
-              <span class="mono" id="hudTokenEst" style="color:#fcd34d;">~1,800 tok/boot</span>
+              <span class="mono" id="hudTokenEst" style="color:#fbbf24;">~1,800 tok/boot</span>
             </div>
-            <div class="hud-chip mono" id="hudMcpList" style="color:#22d3ee;">
-              MCP: github
-            </div>
+            <div class="hud-chip mono" id="hudMcpList" style="color:#22d3ee;">MCP: github</div>
           </div>
+
+          <!-- Living Hunter Sprites + Placed Props -->
+          <div id="propsLayer" class="entities-layer" style="pointer-events:none;"></div>
+          <div id="huntersLayer" class="entities-layer"></div>
+
+          <!-- Dedicated Boss Manual DAW Sound Altar Booth -->
+          <button type="button" id="dawAltarBtn" class="daw-altar" title="Klik untuk detail Manual Sound Engineering DAW">
+            <div class="daw-bars" aria-hidden="true">
+              <span class="daw-bar" style="animation-delay:0.0s"></span>
+              <span class="daw-bar" style="animation-delay:0.15s"></span>
+              <span class="daw-bar" style="animation-delay:0.32s"></span>
+              <span class="daw-bar" style="animation-delay:0.08s"></span>
+              <span class="daw-bar" style="animation-delay:0.44s"></span>
+              <span class="daw-bar" style="animation-delay:0.22s"></span>
+            </div>
+            <div style="text-align:left;">
+              <div style="font-size:11px;font-weight:700;color:#fde68a;line-height:1.1;">Altar Sound DAW (Bos)</div>
+              <div class="mono" style="font-size:10px;color:#cbd5e1;">48kHz/24-bit · MANUAL ONLY</div>
+            </div>
+          </button>
         </div>
       </section>
 
-      <!-- Right: Inspector + Roster Manager + Mission Contract -->
+      <!-- Right: Inspector + 3-Line Mission Contract + Roster -->
       <aside class="card">
         <div class="tabs" role="tablist">
           <button type="button" class="tab-btn active" data-tab="inspector" role="tab" aria-selected="true">Inspector</button>
@@ -388,15 +434,15 @@
           <button type="button" class="tab-btn" data-tab="roster" role="tab" aria-selected="false">Roster</button>
         </div>
 
-        <!-- TAB 1: Hunter / Booth Inspector -->
+        <!-- TAB 1: Inspector -->
         <div id="tab-inspector" class="panel-body">
           <div class="stats-strip">
             <div class="stat-cell">
-              <div class="stat-val" id="statActive">5</div>
-              <div class="stat-lbl">Aktif</div>
+              <div class="stat-val" id="statActive">5/5</div>
+              <div class="stat-lbl">Hunter Aktif</div>
             </div>
             <div class="stat-cell">
-              <div class="stat-val" id="statTokens">1.8k</div>
+              <div class="stat-val" id="statTokens" style="color:#fbbf24;">1.80k</div>
               <div class="stat-lbl">Est. Boot</div>
             </div>
             <div class="stat-cell">
@@ -409,38 +455,38 @@
 
           <div class="box">
             <div class="row">
-              <strong>Altar Sound Engineering Manual (Bos)</strong>
-              <span class="tag accent">DAW ONLY</span>
+              <strong style="color:#fde68a;">3D Blender Cutaway Pipeline</strong>
+              <span class="tag accent">24fps AgX</span>
             </div>
-            <p class="muted" style="margin:6px 0 0;">
-              Dilarang mengganti audio final dengan AI. Pipeline menghasilkan <span class="mono">audio_cue_sheet.csv</span>,
-              <span class="mono">reaper_markers.csv</span>, &amp; peta stem Spatial Audio (<span class="mono">48kHz / 24-bit WAV</span>).
+            <p class="muted" style="margin:6px 0 0;font-size:12px;">
+              Generate scene 3D markas ini di Blender lokal dengan:
             </p>
+            <pre class="contract" style="margin-top:6px;font-size:11px;">blender -b -P scripts/blender/build_guild_hall_scene.py -- --out ~/dungeons/guild_hall.blend</pre>
           </div>
         </div>
 
-        <!-- TAB 2: 3-Line Mission Contract Generator -->
+        <!-- TAB 2: Kontrak Misi 3 Baris -->
         <div id="tab-contract" class="panel-body hidden">
           <label class="field">
-            [HUNTER] Pilih Spesialis (1-ke-1)
+            [HUNTER] Pilih 1 Spesialis (Anti-Bentrok)
             <select id="cHunter"></select>
           </label>
           <label class="field">
             [MISI] Tujuan Konkret (1 Kalimat)
-            <input id="cMisi" type="text" value="Export SMPTE cue sheet & Reaper markers shot pembuka 24fps" />
+            <input id="cMisi" type="text" value="Bangun scene 3D Guild Hall 24fps AgX & export Reaper markers" />
           </label>
           <label class="field">
             [TARGET] Repo/Folder Dungeon + Output
-            <input id="cTarget" type="text" value="~/dungeons/blender-shorts/SC01_Intro.blend -> ./handoff/" />
+            <input id="cTarget" type="text" value="~/dungeons/blender-shorts/guild_hall.blend -> ./handoff/" />
           </label>
           <label class="field">
             [DILARANG] Batas Scope / Guardrail
-            <input id="cDilarang" type="text" value="Jangan ubah FPS 24 dan jangan generate audio final AI" />
+            <input id="cDilarang" type="text" value="Jangan simpan .blend di my-ai-guild & jangan ganti audio manual DAW" />
           </label>
           <pre id="contractPreview" class="contract"></pre>
           <div class="row">
             <button type="button" id="btnCopyContract" class="primary" style="flex:1;">Copy Kontrak Misi 3 Baris</button>
-            <button type="button" id="btnDispatchSim">Simulasikan Dispatch</button>
+            <button type="button" id="btnDispatchSim">Kirim ke Portal</button>
           </div>
           <div id="copyFeedback" class="muted" style="font-size:12px;min-height:16px;"></div>
         </div>
@@ -449,10 +495,10 @@
         <div id="tab-roster" class="panel-body hidden">
           <div id="rosterList" style="display:flex;flex-direction:column;gap:6px;max-height:260px;overflow-y:auto;"></div>
           <form id="addHunterForm" class="box" style="display:flex;flex-direction:column;gap:8px;">
-            <strong style="font-size:12px;">Tambah / Edit Hunter Simulasi</strong>
+            <strong style="font-size:12px;color:#fde68a;">Tambah Hunter Simulasi ke Hall</strong>
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;">
-              <input id="newName" type="text" placeholder="Nama Hunter (mis. Hunter Audio)" required />
-              <input id="newSkill" type="text" placeholder="Skill ID (mis. hunter-qa)" required />
+              <input id="newName" type="text" placeholder="Nama Hunter" required />
+              <input id="newSkill" type="text" placeholder="Skill ID (hunter-qa)" required />
             </div>
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;">
               <select id="newMode">
@@ -462,9 +508,9 @@
                 <option value="web-uiux">Mode Web-UIUX</option>
                 <option value="agentic-ai">Mode Agentic AI</option>
               </select>
-              <input id="newMcp" type="text" placeholder="MCP (mis. github)" value="github" />
+              <input id="newMcp" type="text" placeholder="MCP (github)" value="github" />
             </div>
-            <button type="submit" class="primary">+ Tambah ke Dungeon Hall</button>
+            <button type="submit" class="primary">+ Spawn ke Guild Hall</button>
           </form>
         </div>
       </aside>
@@ -472,7 +518,6 @@
   </div>
 
   <script>
-    // --- Control Plane Data (mirrors registry.json) ---
     const MODES = [
       { id: 'all', label: 'Semua', tokens: 1800, mcps: ['github'] },
       { id: 'blender', label: 'Mode Blender', tokens: 950, mcps: ['blender-mcp', 'filesystem'] },
@@ -481,111 +526,75 @@
       { id: 'agentic-ai', label: 'Mode Agentic AI', tokens: 1100, mcps: ['github', 'custom-mcp'] }
     ];
 
-    const THEMES = {
-      torchlight: {
-        name: 'Torchlight',
-        bgTop: '#130d0a', bgBot: '#09070a',
-        tileA: '#3b3532', tileB: '#332d2b', tileEdge: '#1c1817',
-        wallTop: '#4c433e', wallLeft: '#2b2523', wallRight: '#211c1a',
-        glow: 'rgba(245, 158, 11, 0.34)', portal: '#f59e0b', portalCore: '#fef08a',
-        accent: '#f59e0b'
-      },
-      arcane: {
-        name: 'Arcane Cyan',
-        bgTop: '#07131e', bgBot: '#050912',
-        tileA: '#243447', tileB: '#1e2c3d', tileEdge: '#0f172a',
-        wallTop: '#334155', wallLeft: '#1e293b', wallRight: '#151e2e',
-        glow: 'rgba(34, 211, 238, 0.32)', portal: '#06b6d4', portalCore: '#cffafe',
-        accent: '#22d3ee'
-      },
-      obsidian: {
-        name: 'Obsidian',
-        bgTop: '#140b1c', bgBot: '#07050c',
-        tileA: '#2b2338', tileB: '#231c2e', tileEdge: '#120d1a',
-        wallTop: '#3e3252', wallLeft: '#221a30', wallRight: '#181224',
-        glow: 'rgba(168, 85, 247, 0.34)', portal: '#a855f7', portalCore: '#f3e8ff',
-        accent: '#c084fc'
-      }
-    };
-
     let hunters = [
       {
-        id: 'guild-master', name: 'Guild Master', role: 'Analysis, PRD & Routing',
-        skill: 'guild-master', mode: 'all', color: '#f59e0b', cloak: '#b45309',
-        station: { gx: 4.5, gy: 4.2, label: 'War Table' },
-        gx: 4.5, gy: 4.6, tx: 4.5, ty: 4.6, paused: false,
-        folder: '~/my-ai-guild (Control Plane)',
-        mcps: ['github'],
+        id: 'guild-master', name: 'Guild Master', role: 'Analysis, PRD & 1-to-1 Routing',
+        skill: 'guild-master', mode: 'all', color: '#f59e0b',
+        zone: 'Carved Lion Bar & Quest Board',
+        home: { x: 24, y: 48 }, war: { x: 47, y: 47 }, pos: { x: 24, y: 48 }, paused: false,
+        folder: '~/my-ai-guild (Control Plane)', mcps: ['github'],
         refs: ['prd-framework.md', 'task-breakdown-routing.md'],
-        linesActive: ['Routing 1-ke-1 aktif', 'Cek STATE.md...', 'Zero overlap!'],
-        linesStandby: ['Standby · 0 tok']
+        linesActive: ['Pantau Quest Board', 'Routing 1-ke-1 OK', 'Cek STATE.md'],
+        linesStandby: ['Standby · 0 tok'],
+        svg: `<svg viewBox="0 0 36 36" width="34" height="34"><circle cx="18" cy="18" r="16" fill="#451a03"/><path d="M9 28c1.5-6 4.5-8 9-8s7.5 2 9 8" fill="#b45309"/><circle cx="18" cy="14" r="5" fill="#fde68a"/><path d="M11 12l7-6 7 6-2.5 2h-9z" fill="#dc2626" stroke="#fbbf24" stroke-width="1.2"/></svg>`
       },
       {
-        id: 'hunter-blender', name: 'Hunter Blender', role: '3D MCP & 24fps DAW Handoff',
-        skill: 'hunter-blender', mode: 'blender', color: '#fb923c', cloak: '#c2410c',
-        station: { gx: 2.0, gy: 2.4, label: '3D Forge' },
-        gx: 2.2, gy: 2.9, tx: 2.2, ty: 2.9, paused: false,
-        folder: '~/dungeons/blender-shorts',
-        mcps: ['blender-mcp', 'filesystem'],
+        id: 'hunter-blender', name: 'Hunter Blender', role: '3D MCP, 24fps AgX & DAW Handoff',
+        skill: 'hunter-blender', mode: 'blender', color: '#fb923c',
+        zone: 'Roaring Hearth Studio',
+        home: { x: 74, y: 36 }, war: { x: 63, y: 44 }, pos: { x: 74, y: 36 }, paused: false,
+        folder: '~/dungeons/blender-shorts', mcps: ['blender-mcp', 'filesystem'],
         refs: ['modeling-retopo.md', 'npr-shader-lighting.md', 'animation-camera.md', 'sound-handoff.md'],
-        linesActive: ['24fps AgX terkunci', 'Export Reaper CSV', 'Cek siluet NPR'],
-        linesStandby: ['Forge idle · 0 tok']
+        linesActive: ['24fps AgX terkunci', 'Export Reaper CSV', 'Shader NPR siap'],
+        linesStandby: ['Hearth idle · 0 tok'],
+        svg: `<svg viewBox="0 0 36 36" width="34" height="34"><circle cx="18" cy="18" r="16" fill="#431407"/><path d="M9 28c1.5-6 4.5-8 9-8s7.5 2 9 8" fill="#c2410c"/><circle cx="18" cy="14" r="5" fill="#ffedd5"/><rect x="12" y="10" width="12" height="3.5" rx="1.5" fill="#fb923c"/></svg>`
       },
       {
-        id: 'hunter-game-xr', name: 'Hunter Game-XR', role: 'Game Jam, Unity & OpenXR/WebXR',
-        skill: 'hunter-game-xr', mode: 'game-xr', color: '#fb7185', cloak: '#be123c',
-        station: { gx: 7.0, gy: 2.4, label: 'XR Arena' },
-        gx: 6.8, gy: 2.9, tx: 6.8, ty: 2.9, paused: false,
-        folder: '~/dungeons/game-xr',
-        mcps: ['unity-mcp', 'github'],
+        id: 'hunter-game-xr', name: 'Hunter Game-XR', role: 'Game Jam, Unity C# & OpenXR/WebXR',
+        skill: 'hunter-game-xr', mode: 'game-xr', color: '#fb7185',
+        zone: 'Crimson Banner Mezzanine',
+        home: { x: 45, y: 29 }, war: { x: 54, y: 40 }, pos: { x: 45, y: 29 }, paused: false,
+        folder: '~/dungeons/game-xr', mcps: ['unity-mcp', 'github'],
         refs: ['gamejam-rapid-loop.md', 'unity-architecture.md', 'xr-spatial-comfort.md', 'spatial-audio-map.md'],
-        linesActive: ['90 FPS comfort OK', 'Greybox core loop', 'Pisah mono HRTF'],
-        linesStandby: ['XR standby · 0 tok']
+        linesActive: ['90 FPS comfort OK', 'Greybox core loop', 'Mono HRTF + FOA'],
+        linesStandby: ['Arena idle · 0 tok'],
+        svg: `<svg viewBox="0 0 36 36" width="34" height="34"><circle cx="18" cy="18" r="16" fill="#4c0519"/><path d="M9 28c1.5-6 4.5-8 9-8s7.5 2 9 8" fill="#be123c"/><rect x="12.5" y="9.5" width="11" height="9" rx="3" fill="#e2e8f0"/><path d="M14 14h8" stroke="#0f172a" stroke-width="2.2"/></svg>`
       },
       {
-        id: 'hunter-web-uiux', name: 'Hunter Web-UIUX', role: 'Double Diamond, WCAG & MVP',
-        skill: 'hunter-web-uiux', mode: 'web-uiux', color: '#22d3ee', cloak: '#0e7490',
-        station: { gx: 2.1, gy: 6.4, label: 'Blueprint Desk' },
-        gx: 2.5, gy: 6.0, tx: 2.5, ty: 6.0, paused: false,
-        folder: '~/dungeons/web-uiux',
-        mcps: ['playwright', 'github'],
+        id: 'hunter-web-uiux', name: 'Hunter Web-UIUX', role: 'Double Diamond, WCAG AA & MVP',
+        skill: 'hunter-web-uiux', mode: 'web-uiux', color: '#22d3ee',
+        zone: 'Central Crystal War Table',
+        home: { x: 57, y: 55 }, war: { x: 57, y: 54 }, pos: { x: 57, y: 55 }, paused: false,
+        folder: '~/dungeons/web-uiux', mcps: ['playwright', 'github'],
         refs: ['ux-research-double-diamond.md', 'design-tokens-wcag.md', 'hackathon-to-prod.md'],
         linesActive: ['Sync brand_tokens', '4 UI states siap', 'WCAG AA >= 4.5:1'],
-        linesStandby: ['UI idle · 0 tok']
+        linesStandby: ['Desk idle · 0 tok'],
+        svg: `<svg viewBox="0 0 36 36" width="34" height="34"><circle cx="18" cy="18" r="16" fill="#083344"/><path d="M9 28c1.5-6 4.5-8 9-8s7.5 2 9 8" fill="#0e7490"/><circle cx="18" cy="14" r="5" fill="#cffafe"/><circle cx="16" cy="14" r="1.1" fill="#083344"/><circle cx="20" cy="14" r="1.1" fill="#083344"/></svg>`
       },
       {
-        id: 'hunter-agentic-ai', name: 'Hunter Agentic AI', role: 'Agent Loops, MCP & Embodied AI',
-        skill: 'hunter-agentic-ai', mode: 'agentic-ai', color: '#c084fc', cloak: '#7e22ce',
-        station: { gx: 6.9, gy: 6.4, label: 'MCP Spire' },
-        gx: 6.4, gy: 6.0, tx: 6.4, ty: 6.0, paused: false,
-        folder: '~/dungeons/agentic-ai',
-        mcps: ['github', 'custom-mcp'],
+        id: 'hunter-agentic-ai', name: 'Hunter Agentic AI', role: 'Agent Loops, Custom MCP & Embodied AI',
+        skill: 'hunter-agentic-ai', mode: 'agentic-ai', color: '#c084fc',
+        zone: 'Cozy Velvet Lounge',
+        home: { x: 83, y: 72 }, war: { x: 63, y: 57 }, pos: { x: 83, y: 72 }, paused: false,
+        folder: '~/dungeons/agentic-ai', mcps: ['github', 'custom-mcp'],
         refs: ['agent-loop-patterns.md', 'mcp-and-tools.md'],
-        linesActive: ['Deterministic first', 'Bounded loop <= 8', 'Async XR companion'],
-        linesStandby: ['MCP sleep · 0 tok']
+        linesActive: ['Deterministic first', 'Bounded loop <= 8', 'Async XR AI'],
+        linesStandby: ['Lounge idle · 0 tok'],
+        svg: `<svg viewBox="0 0 36 36" width="34" height="34"><circle cx="18" cy="18" r="16" fill="#2e1065"/><path d="M9 28c1.5-6 4.5-8 9-8s7.5 2 9 8" fill="#7e22ce"/><circle cx="18" cy="14" r="5" fill="#f3e8ff"/><rect x="12" y="12" width="12" height="4" rx="2" fill="#22d3ee"/></svg>`
       }
     ];
 
-    // Movable / addable dungeon props
     let props = [
-      { id: 'p1', type: 'torch', gx: 1.2, gy: 1.2 },
-      { id: 'p2', type: 'torch', gx: 7.8, gy: 1.2 },
-      { id: 'p3', type: 'crystal', gx: 4.5, gy: 4.2 },
-      { id: 'p4', type: 'torch', gx: 1.2, gy: 7.6 }
+      { id: 'pr1', type: 'torch', x: 35, y: 58 },
+      { id: 'pr2', type: 'crystal', x: 67, y: 48 }
     ];
 
     let activeMode = 'all';
     let activeTheme = 'torchlight';
     let selectedId = 'guild-master';
+    let gathered = false;
     let placeMode = false;
-    let selectedPropIndex = -1;
-    let time = 0;
-
-    const canvas = document.getElementById('guildCanvas');
-    const ctx = canvas.getContext('2d');
-    const GRID = 9;
-    let tileW = 68, tileH = 34, originX = 400, originY = 95;
-    let hitTargets = [];
+    let tickStep = 0;
 
     function isHunterActive(h) {
       if (h.paused) return false;
@@ -593,333 +602,68 @@
       return h.mode === activeMode || h.id === 'guild-master';
     }
 
-    function iso(gx, gy, gz = 0) {
-      const sx = originX + (gx - gy) * (tileW / 2);
-      const sy = originY + (gx + gy) * (tileH / 2) - gz * 22;
-      return { x: sx, y: sy };
-    }
-
-    function screenToGrid(px, py) {
-      const dx = px - originX;
-      const dy = py - originY;
-      const gx = (dx / (tileW / 2) + dy / (tileH / 2)) / 2;
-      const gy = (dy / (tileH / 2) - dx / (tileW / 2)) / 2;
-      return { gx, gy };
-    }
-
-    function resizeCanvas() {
-      const rect = canvas.parentElement.getBoundingClientRect();
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
-      canvas.width = Math.max(320, Math.floor(rect.width * dpr));
-      canvas.height = Math.max(240, Math.floor(rect.height * dpr));
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      const w = rect.width;
-      const h = rect.height;
-      tileW = Math.min(w / 10.6, h / 6.1);
-      tileH = tileW * 0.5;
-      originX = w * 0.5;
-      originY = h * 0.25;
-    }
-
-    // Draw extruded isometric block (3D voxel primitive)
-    function drawBox(gx, gy, gz, sx, sy, sz, cTop, cLeft, cRight) {
-      const p0 = iso(gx, gy, gz + sz);
-      const p1 = iso(gx + sx, gy, gz + sz);
-      const p2 = iso(gx + sx, gy + sy, gz + sz);
-      const p3 = iso(gx, gy + sy, gz + sz);
-      const b1 = iso(gx + sx, gy, gz);
-      const b2 = iso(gx + sx, gy + sy, gz);
-      const b3 = iso(gx, gy + sy, gz);
-
-      // Left face
-      ctx.fillStyle = cLeft;
-      ctx.beginPath();
-      ctx.moveTo(p3.x, p3.y); ctx.lineTo(p2.x, p2.y); ctx.lineTo(b2.x, b2.y); ctx.lineTo(b3.x, b3.y);
-      ctx.closePath(); ctx.fill();
-
-      // Right face
-      ctx.fillStyle = cRight;
-      ctx.beginPath();
-      ctx.moveTo(p1.x, p1.y); ctx.lineTo(p2.x, p2.y); ctx.lineTo(b2.x, b2.y); ctx.lineTo(b1.x, b1.y);
-      ctx.closePath(); ctx.fill();
-
-      // Top face
-      ctx.fillStyle = cTop;
-      ctx.beginPath();
-      ctx.moveTo(p0.x, p0.y); ctx.lineTo(p1.x, p1.y); ctx.lineTo(p2.x, p2.y); ctx.lineTo(p3.x, p3.y);
-      ctx.closePath(); ctx.fill();
-    }
-
-    function drawDungeonBase(theme) {
-      const w = canvas.parentElement.clientWidth;
-      const h = canvas.parentElement.clientHeight;
-      const grad = ctx.createLinearGradient(0, 0, 0, h);
-      grad.addColorStop(0, theme.bgTop);
-      grad.addColorStop(1, theme.bgBot);
-      ctx.fillStyle = grad;
-      ctx.fillRect(0, 0, w, h);
-
-      // Back Dungeon Walls (North-West & North-East)
-      for (let i = 0; i < GRID; i++) {
-        drawBox(i, -0.35, 0, 1, 0.35, 1.85, theme.wallTop, theme.wallLeft, theme.wallRight);
-        drawBox(-0.35, i, 0, 0.35, 1, 1.85, theme.wallTop, theme.wallLeft, theme.wallRight);
-      }
-
-      // Dungeon Gate Portal at North-West center (gx: 3.7..5.3, gy: 0)
-      const portalCenter = iso(4.5, -0.02, 1.05);
-      const pulse = 0.85 + Math.sin(time * 3.2) * 0.15;
-      const pGrad = ctx.createRadialGradient(portalCenter.x, portalCenter.y, 4, portalCenter.x, portalCenter.y, tileW * 0.9 * pulse);
-      pGrad.addColorStop(0, theme.portalCore);
-      pGrad.addColorStop(0.45, theme.portal);
-      pGrad.addColorStop(1, 'rgba(0,0,0,0)');
-      ctx.fillStyle = pGrad;
-      ctx.beginPath();
-      ctx.ellipse(portalCenter.x, portalCenter.y, tileW * 0.72, tileW * 0.56, -0.18, 0, Math.PI * 2);
-      ctx.fill();
-
-      // Portal Stone Arch Frame
-      ctx.strokeStyle = '#64748b';
-      ctx.lineWidth = 3;
-      ctx.beginPath();
-      ctx.ellipse(portalCenter.x, portalCenter.y + 4, tileW * 0.42, tileW * 0.44, -0.18, Math.PI * 0.9, Math.PI * 2.1);
-      ctx.stroke();
-
-      // Isometric Stone Floor Tiles
-      for (let gx = 0; gx < GRID; gx++) {
-        for (let gy = 0; gy < GRID; gy++) {
-          const isCarpet = (gx === 4 && gy <= 7) || (gy === 4 && gx >= 2 && gx <= 6);
-          const checker = (gx + gy) % 2 === 0;
-          const topCol = isCarpet ? (checker ? '#5b1f29' : '#4e1922') : (checker ? theme.tileA : theme.tileB);
-          drawBox(gx, gy, -0.22, 0.97, 0.97, 0.22, topCol, theme.tileEdge, '#0c0e14');
-        }
-      }
-    }
-
-    function drawSoundAltar(theme) {
-      // Dedicated Boss Manual DAW Sound Booth at bottom-center-right (gx: 4.2, gy: 7.4)
-      const gx = 3.9, gy = 7.25;
-      drawBox(gx, gy, 0, 1.45, 0.75, 0.55, '#47362b', '#2c2019', '#1f1611');
-      // Mixing console surface
-      drawBox(gx + 0.12, gy + 0.1, 0.55, 1.2, 0.55, 0.12, '#1e293b', '#0f172a', '#090d16');
-      // Twin Studio Monitors
-      drawBox(gx + 0.05, gy + 0.05, 0.67, 0.26, 0.26, 0.34, '#334155', '#1e293b', '#0f172a');
-      drawBox(gx + 1.12, gy + 0.05, 0.67, 0.26, 0.26, 0.34, '#334155', '#1e293b', '#0f172a');
-
-      // Live Animated Audio Waveform Visualizer floating above the DAW Booth
-      const c = iso(gx + 0.72, gy + 0.35, 1.45);
-      const bars = 9;
-      ctx.save();
-      ctx.fillStyle = 'rgba(9, 11, 18, 0.78)';
-      ctx.strokeStyle = 'rgba(245, 158, 11, 0.65)';
-      ctx.lineWidth = 1;
-      const bw = 64, bh = 22;
-      ctx.beginPath();
-      ctx.roundRect(c.x - bw / 2, c.y - bh / 2, bw, bh, 5);
-      ctx.fill(); ctx.stroke();
-
-      for (let i = 0; i < bars; i++) {
-        const amp = 4 + Math.abs(Math.sin(time * 4.5 + i * 0.75)) * 12;
-        ctx.fillStyle = i % 2 === 0 ? '#fbbf24' : '#22d3ee';
-        ctx.fillRect(c.x - bw / 2 + 7 + i * 6, c.y + 7 - amp, 3.5, amp);
-      }
-      ctx.fillStyle = '#fde68a';
-      ctx.font = '600 10px Inter, sans-serif';
-      ctx.textAlign = 'center';
-      ctx.fillText('MANUAL DAW ALTAR', c.x, c.y - bh / 2 - 4);
-      ctx.restore();
-    }
-
-    function drawWorkstation(h) {
-      const { gx, gy, label } = h.station;
-      const active = isHunterActive(h);
-      const glowAlpha = active ? 0.35 : 0.08;
-      const p = iso(gx + 0.45, gy + 0.45, 0.05);
-
-      // Floor rune glow
-      const g = ctx.createRadialGradient(p.x, p.y, 2, p.x, p.y, tileW * 0.7);
-      g.addColorStop(0, h.color + (active ? '55' : '18'));
-      g.addColorStop(1, 'rgba(0,0,0,0)');
-      ctx.fillStyle = g;
-      ctx.beginPath();
-      ctx.ellipse(p.x, p.y, tileW * 0.65, tileH * 0.65, 0, 0, Math.PI * 2);
-      ctx.fill();
-
-      // Desk / Pedestal
-      drawBox(gx, gy, 0, 0.9, 0.7, 0.45, '#524339', '#342922', '#261d18');
-      // Glowing Crystal / Hologram Top
-      const bob = active ? Math.sin(time * 3 + gx) * 0.08 : 0;
-      drawBox(gx + 0.32, gy + 0.22, 0.55 + bob, 0.24, 0.24, 0.32, h.color, h.cloak, '#0f172a');
-
-      // Label
-      const lp = iso(gx + 0.45, gy + 0.45, 0);
-      ctx.fillStyle = `rgba(226, 232, 240, ${active ? 0.85 : 0.4})`;
-      ctx.font = '600 10px Inter, sans-serif';
-      ctx.textAlign = 'center';
-      ctx.fillText(label, lp.x, lp.y + tileH * 0.62);
-    }
-
-    function drawProp(prop, theme, idx) {
-      const p = iso(prop.gx + 0.25, prop.gy + 0.25, 0.85);
-      if (prop.type === 'torch') {
-        drawBox(prop.gx, prop.gy, 0, 0.26, 0.26, 0.78, '#57534e', '#44403c', '#292524');
-        const flicker = Math.sin(time * 11 + idx * 2) * 2.5;
-        const grad = ctx.createRadialGradient(p.x, p.y - 4, 2, p.x, p.y - 4, tileW * 0.7 + flicker);
-        grad.addColorStop(0, '#fef08a');
-        grad.addColorStop(0.35, theme.glow);
-        grad.addColorStop(1, 'rgba(0,0,0,0)');
-        ctx.fillStyle = grad;
-        ctx.beginPath();
-        ctx.arc(p.x, p.y - 4, tileW * 0.7 + flicker, 0, Math.PI * 2);
-        ctx.fill();
-        ctx.fillStyle = '#fb923c';
-        ctx.beginPath();
-        ctx.arc(p.x, p.y - 4, 4.5 + flicker * 0.2, 0, Math.PI * 2);
-        ctx.fill();
-      } else {
-        const bob = Math.sin(time * 3.5 + idx) * 0.1;
-        drawBox(prop.gx, prop.gy, 0, 0.32, 0.32, 0.28, '#475569', '#334155', '#1e293b');
-        drawBox(prop.gx + 0.06, prop.gy + 0.06, 0.34 + bob, 0.2, 0.2, 0.42, theme.portalCore, theme.portal, '#0f172a');
-      }
-      if (placeMode && idx === selectedPropIndex) {
-        const base = iso(prop.gx + 0.15, prop.gy + 0.15, 0.05);
-        ctx.strokeStyle = '#22d3ee';
-        ctx.lineWidth = 2;
-        ctx.beginPath();
-        ctx.ellipse(base.x, base.y, 16, 8, 0, 0, Math.PI * 2);
-        ctx.stroke();
-      }
-    }
-
-    function drawChibiHunter(h, idx) {
-      const active = isHunterActive(h);
-      const isSel = h.id === selectedId;
-      const bob = active ? Math.abs(Math.sin(time * 4.2 + idx)) * 0.1 : 0;
-      const foot = iso(h.gx + 0.2, h.gy + 0.2, 0);
-
-      // Shadow
-      ctx.fillStyle = 'rgba(0,0,0,0.45)';
-      ctx.beginPath();
-      ctx.ellipse(foot.x, foot.y + 2, 13, 6.5, 0, 0, Math.PI * 2);
-      ctx.fill();
-
-      // Selection ring
-      if (isSel) {
-        ctx.strokeStyle = h.color;
-        ctx.lineWidth = 2.2;
-        ctx.beginPath();
-        ctx.ellipse(foot.x, foot.y + 2, 18, 9.5, 0, 0, Math.PI * 2);
-        ctx.stroke();
-      }
-
-      // Chibi Voxel Body + Head
-      const bodyCol = active ? h.cloak : '#334155';
-      const trimCol = active ? h.color : '#64748b';
-      drawBox(h.gx, h.gy, 0.05 + bob, 0.38, 0.38, 0.52, trimCol, bodyCol, '#0f172a');
-      drawBox(h.gx + 0.03, h.gy + 0.03, 0.58 + bob, 0.32, 0.32, 0.34, '#fde68a', '#f5d0a9', '#d6b28d');
-      // Hood / Visor Cap
-      drawBox(h.gx + 0.01, h.gy + 0.01, 0.85 + bob, 0.36, 0.36, 0.14, trimCol, bodyCol, '#0f172a');
-
-      // Speech Bubble (cycles every ~4s locally — 0 token!)
-      const pool = active ? h.linesActive : h.linesStandby;
-      const line = pool[Math.floor((time * 0.28 + idx) % pool.length)];
-      const headTop = iso(h.gx + 0.19, h.gy + 0.19, 1.38 + bob);
-
-      ctx.save();
-      ctx.font = '600 11px Inter, sans-serif';
-      const tw = ctx.measureText(line).width + 14;
-      const bx = headTop.x - tw / 2;
-      const by = headTop.y - 22;
-      ctx.fillStyle = isSel ? 'rgba(15, 23, 42, 0.96)' : 'rgba(9, 11, 18, 0.84)';
-      ctx.strokeStyle = isSel ? h.color : 'rgba(148, 163, 184, 0.35)';
-      ctx.lineWidth = 1.2;
-      ctx.beginPath();
-      ctx.roundRect(bx, by, tw, 20, 6);
-      ctx.fill(); ctx.stroke();
-
-      ctx.fillStyle = active ? '#f8fafc' : '#94a3b8';
-      ctx.textAlign = 'center';
-      ctx.fillText(line, headTop.x, by + 13.5);
-
-      // Nameplate
-      ctx.fillStyle = isSel ? '#fcd34d' : '#e2e8f0';
-      ctx.font = '700 10.5px Inter, sans-serif';
-      ctx.fillText(h.name, foot.x, foot.y + 15);
-      ctx.restore();
-
-      hitTargets.push({ type: 'hunter', id: h.id, x: foot.x, y: foot.y - 16, r: 26 });
-    }
-
-    function tickMovement(dt) {
-      hunters.forEach((h, idx) => {
-        const active = isHunterActive(h);
-        // Gentle roaming around station when active
-        if (active && Math.hypot(h.tx - h.gx, h.ty - h.gy) < 0.05 && Math.random() < 0.008) {
-          h.tx = Math.max(0.8, Math.min(GRID - 1.4, h.station.gx + (Math.random() - 0.5) * 1.4));
-          h.ty = Math.max(0.8, Math.min(GRID - 1.8, h.station.gy + 0.4 + (Math.random() - 0.5) * 1.1));
-        } else if (!active) {
-          h.tx = h.station.gx;
-          h.ty = h.station.gy + 0.55;
-        }
-        const dx = h.tx - h.gx;
-        const dy = h.ty - h.gy;
-        const dist = Math.hypot(dx, dy);
-        if (dist > 0.02) {
-          const speed = 1.15 * dt;
-          h.gx += (dx / dist) * Math.min(speed, dist);
-          h.gy += (dy / dist) * Math.min(speed, dist);
-        }
-      });
-    }
-
-    let lastTs = 0;
-    function render(ts) {
-      const dt = Math.min(0.05, (ts - lastTs) / 1000 || 0.016);
-      lastTs = ts;
-      time += dt;
-      tickMovement(dt);
-
-      const theme = THEMES[activeTheme];
-      hitTargets = [];
-      drawDungeonBase(theme);
-
-      // Painter's depth-sorted draw queue (gx + gy)
-      const drawables = [];
-      hunters.forEach((h, i) => {
-        drawables.push({ depth: h.station.gx + h.station.gy, fn: () => drawWorkstation(h) });
-        drawables.push({ depth: h.gx + h.gy + 0.25, fn: () => drawChibiHunter(h, i) });
-      });
-      props.forEach((p, i) => {
-        drawables.push({ depth: p.gx + p.gy + 0.1, fn: () => drawProp(p, theme, i) });
-      });
-      drawables.push({ depth: 3.9 + 7.25 + 0.3, fn: () => drawSoundAltar(theme) });
-
-      drawables.sort((a, b) => a.depth - b.depth);
-      drawables.forEach(d => d.fn());
-
-      requestAnimationFrame(render);
-    }
-
-    // --- UI Rendering ---
     function renderModeBar() {
       const wrap = document.getElementById('modeSwitcher');
       wrap.innerHTML = MODES.map(m => `
-        <button type="button" data-mode="${m.id}" class="${m.id === activeMode ? 'active' : ''}">
-          ${m.label}
-        </button>
+        <button type="button" data-mode="${m.id}" class="${m.id === activeMode ? 'active' : ''}">${m.label}</button>
       `).join('');
       wrap.querySelectorAll('[data-mode]').forEach(btn => {
         btn.addEventListener('click', () => {
           activeMode = btn.dataset.mode;
-          syncAllUI();
+          syncAll();
         });
       });
 
-      const modeObj = MODES.find(m => m.id === activeMode);
-      document.getElementById('hudModeLabel').textContent = modeObj.label;
-      document.getElementById('hudTokenEst').textContent = `~${modeObj.tokens.toLocaleString()} tok/boot`;
-      document.getElementById('hudMcpList').textContent = `MCP: ${modeObj.mcps.join(', ')}`;
-      document.getElementById('statTokens').textContent = `${(modeObj.tokens / 1000).toFixed(2)}k`;
+      const mObj = MODES.find(m => m.id === activeMode);
+      document.getElementById('hudModeLabel').textContent = mObj.label;
+      document.getElementById('hudTokenEst').textContent = `~${mObj.tokens.toLocaleString()} tok/boot`;
+      document.getElementById('hudMcpList').textContent = `MCP: ${mObj.mcps.join(', ')}`;
+      document.getElementById('statTokens').textContent = `${(mObj.tokens / 1000).toFixed(2)}k`;
       document.getElementById('statActive').textContent = `${hunters.filter(isHunterActive).length}/${hunters.length}`;
+    }
+
+    function renderHunters() {
+      const layer = document.getElementById('huntersLayer');
+      layer.innerHTML = hunters.map((h, i) => {
+        const active = isHunterActive(h);
+        const isSel = h.id === selectedId;
+        const pool = active ? h.linesActive : h.linesStandby;
+        const line = pool[(tickStep + i) % pool.length];
+        return `
+          <button
+            type="button"
+            data-hunter="${h.id}"
+            aria-label="Pilih ${h.name}"
+            class="hunter-node ${active ? 'is-active' : 'is-standby'} ${isSel ? 'is-selected' : ''}"
+            style="left:${h.pos.x}%;top:${h.pos.y}%;--h-color:${h.color};"
+          >
+            <div class="bubble">${line}</div>
+            <div class="avatar-ring">
+              ${h.svg}
+              <span class="status-dot" style="background:${active ? '#34d399' : '#64748b'};"></span>
+            </div>
+            <div class="nameplate">${h.name}</div>
+          </button>
+        `;
+      }).join('');
+
+      layer.querySelectorAll('[data-hunter]').forEach(btn => {
+        btn.addEventListener('click', e => {
+          e.stopPropagation();
+          selectedId = btn.dataset.hunter;
+          syncAll();
+        });
+      });
+    }
+
+    function renderProps() {
+      const layer = document.getElementById('propsLayer');
+      layer.innerHTML = props.map(p => {
+        const svg = p.type === 'torch'
+          ? `<svg width="26" height="32" viewBox="0 0 26 32"><rect x="11" y="14" width="4" height="16" rx="1.5" fill="#573a25"/><circle cx="13" cy="11" r="7" fill="rgba(251,146,60,0.45)"/><path d="M13 3c3 4 4.5 6.5 4.5 9a4.5 4.5 0 1 1-9 0c0-2.5 1.5-5 4.5-9z" fill="#fb923c"/><circle cx="13" cy="12" r="2.3" fill="#fef08a"/></svg>`
+          : `<svg width="26" height="32" viewBox="0 0 26 32"><polygon points="13,2 21,14 13,28 5,14" fill="#22d3ee" stroke="#cffafe" stroke-width="1.3"/><polygon points="13,2 17,14 13,28" fill="rgba(8,145,178,0.55)"/></svg>`;
+        return `<div class="prop-node" style="left:${p.x}%;top:${p.y}%;">${svg}</div>`;
+      }).join('');
     }
 
     function renderInspector() {
@@ -928,25 +672,28 @@
       const active = isHunterActive(h);
       document.getElementById('inspectorCard').innerHTML = `
         <div class="row">
-          <div style="display:flex;align-items:center;gap:8px;min-width:0;">
-            <span class="swatch" style="background:${h.color};width:12px;height:12px;"></span>
-            <div>
-              <div style="font-weight:700;font-size:14px;">${h.name}</div>
+          <div style="display:flex;align-items:center;gap:9px;min-width:0;">
+            <div style="width:36px;height:36px;border-radius:50%;border:2px solid ${h.color};display:grid;place-items:center;background:#140e0b;flex-shrink:0;">
+              ${h.svg}
+            </div>
+            <div style="min-width:0;">
+              <div style="font-weight:700;font-size:14px;color:var(--text);">${h.name}</div>
               <div class="muted" style="font-size:12px;">${h.role}</div>
             </div>
           </div>
           <span class="tag ${active ? 'accent' : ''}">${h.paused ? 'PAUSED' : (active ? 'AKTIF' : 'STANDBY')}</span>
         </div>
         <div style="margin-top:8px;font-size:12px;">
-          <div class="muted">Skill: <span class="mono" style="color:var(--text);">skills/${h.skill}/SKILL.md</span></div>
-          <div class="muted" style="margin-top:3px;">Dungeon: <span class="mono" style="color:var(--text);">${h.folder}</span></div>
+          <div class="muted">Pos Hall: <strong style="color:var(--text-body);">${h.zone}</strong></div>
+          <div class="muted" style="margin-top:3px;">Skill: <span class="mono" style="color:#fde68a;">skills/${h.skill}/SKILL.md</span></div>
+          <div class="muted" style="margin-top:3px;">Dungeon: <span class="mono" style="color:var(--text-body);">${h.folder}</span></div>
         </div>
         <div style="margin-top:8px;">
-          <div class="muted" style="font-size:12px;">Progressive Disclosure (references/):</div>
+          <div class="muted" style="font-size:11.5px;">Progressive Disclosure (references/):</div>
           <div class="tags">${h.refs.map(r => `<span class="tag">${r}</span>`).join('')}</div>
         </div>
         <div style="margin-top:8px;">
-          <div class="muted" style="font-size:12px;">MCP Aktif:</div>
+          <div class="muted" style="font-size:11.5px;">MCP Aktif:</div>
           <div class="tags">${h.mcps.map(m => `<span class="tag cyan">${m}</span>`).join('')}</div>
         </div>
       `;
@@ -979,7 +726,7 @@
           <div style="display:flex;align-items:center;gap:8px;min-width:0;cursor:pointer;" data-pick="${h.id}">
             <span class="swatch" style="background:${h.color};"></span>
             <div style="min-width:0;">
-              <div style="font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${h.name}</div>
+              <div style="font-weight:600;color:var(--text);">${h.name}</div>
               <div class="muted mono" style="font-size:11px;">${h.skill} · ${h.paused ? 'paused' : (isHunterActive(h) ? 'aktif' : 'standby')}</div>
             </div>
           </div>
@@ -991,81 +738,141 @@
       `).join('');
 
       list.querySelectorAll('[data-pick]').forEach(el => {
-        el.addEventListener('click', () => { selectedId = el.dataset.pick; syncAllUI(); });
+        el.addEventListener('click', () => { selectedId = el.dataset.pick; syncAll(); });
       });
       list.querySelectorAll('[data-toggle]').forEach(btn => {
         btn.addEventListener('click', () => {
           const h = hunters.find(x => x.id === btn.dataset.toggle);
-          if (h) { h.paused = !h.paused; syncAllUI(); }
+          if (h) { h.paused = !h.paused; syncAll(); }
         });
       });
       list.querySelectorAll('[data-del]').forEach(btn => {
         btn.addEventListener('click', () => {
           hunters = hunters.filter(x => x.id !== btn.dataset.del);
           if (selectedId === btn.dataset.del) selectedId = hunters[0]?.id || '';
-          syncAllUI();
+          syncAll();
         });
       });
     }
 
-    function syncAllUI() {
+    function syncAll() {
       renderModeBar();
+      renderHunters();
+      renderProps();
       renderInspector();
       renderContractPanel();
       renderRoster();
     }
 
-    // --- Event Listeners ---
-    canvas.addEventListener('click', e => {
-      const rect = canvas.getBoundingClientRect();
-      const px = e.clientX - rect.left;
-      const py = e.clientY - rect.top;
-
-      if (placeMode) {
-        const g = screenToGrid(px, py);
-        const gx = Math.max(0.4, Math.min(GRID - 0.8, g.gx));
-        const gy = Math.max(0.4, Math.min(GRID - 0.8, g.gy));
-        if (selectedPropIndex < 0) selectedPropIndex = props.length - 1;
-        if (props[selectedPropIndex]) {
-          props[selectedPropIndex].gx = gx;
-          props[selectedPropIndex].gy = gy;
-        }
-        return;
+    // Subtle 0-token ambient speech bubble & gentle patrolling
+    setInterval(() => {
+      tickStep++;
+      if (!gathered) {
+        hunters.forEach(h => {
+          if (isHunterActive(h) && Math.random() < 0.35) {
+            h.pos = {
+              x: Math.max(12, Math.min(88, h.home.x + (Math.random() - 0.5) * 6)),
+              y: Math.max(22, Math.min(80, h.home.y + (Math.random() - 0.5) * 5))
+            };
+          }
+        });
       }
+      renderHunters();
+    }, 3600);
 
-      // Check hunter hit targets (reverse order for front-most)
-      for (let i = hitTargets.length - 1; i >= 0; i--) {
-        const t = hitTargets[i];
-        if (Math.hypot(px - t.x, py - t.y) <= t.r) {
-          selectedId = t.id;
-          syncAllUI();
-          return;
-        }
+    // Lightweight floating ember / arcane dust particles on transparent FX canvas
+    const fxCanvas = document.getElementById('fxCanvas');
+    const fxCtx = fxCanvas.getContext('2d');
+    const embers = Array.from({ length: 26 }, () => ({
+      x: Math.random(), y: Math.random(),
+      r: 1.2 + Math.random() * 2.2,
+      vy: 0.0004 + Math.random() * 0.0009,
+      phase: Math.random() * Math.PI * 2
+    }));
+
+    function drawEmbers(ts) {
+      const rect = fxCanvas.parentElement.getBoundingClientRect();
+      if (fxCanvas.width !== Math.floor(rect.width) || fxCanvas.height !== Math.floor(rect.height)) {
+        fxCanvas.width = Math.max(300, Math.floor(rect.width));
+        fxCanvas.height = Math.max(225, Math.floor(rect.height));
       }
-    });
+      fxCtx.clearRect(0, 0, fxCanvas.width, fxCanvas.height);
+      const col = activeTheme === 'arcane' ? '34,211,238' : (activeTheme === 'obsidian' ? '192,132,252' : '251,191,36');
+      embers.forEach(e => {
+        e.y -= e.vy;
+        if (e.y < 0.05) { e.y = 0.96; e.x = Math.random(); }
+        const sway = Math.sin(ts * 0.0015 + e.phase) * 0.008;
+        const alpha = 0.25 + 0.55 * Math.abs(Math.sin(ts * 0.002 + e.phase));
+        fxCtx.fillStyle = `rgba(${col},${alpha.toFixed(2)})`;
+        fxCtx.beginPath();
+        fxCtx.arc((e.x + sway) * fxCanvas.width, e.y * fxCanvas.height, e.r, 0, Math.PI * 2);
+        fxCtx.fill();
+      });
+      requestAnimationFrame(drawEmbers);
+    }
 
+    // Event bindings
     document.querySelectorAll('.theme-btn').forEach(btn => {
       btn.addEventListener('click', () => {
         activeTheme = btn.dataset.theme;
+        const st = document.getElementById('guildStage');
+        st.classList.remove('theme-torchlight', 'theme-arcane', 'theme-obsidian');
+        st.classList.add('theme-' + activeTheme);
         document.querySelectorAll('.theme-btn').forEach(b => b.classList.toggle('active', b === btn));
       });
     });
 
     document.getElementById('btnAddTorch').addEventListener('click', () => {
-      props.push({ id: 'p' + Date.now(), type: 'torch', gx: 1.5 + Math.random() * 6, gy: 1.5 + Math.random() * 5.5 });
-      selectedPropIndex = props.length - 1;
+      props.push({ id: 'pr' + Date.now(), type: 'torch', x: 25 + Math.random() * 52, y: 35 + Math.random() * 40 });
+      renderProps();
     });
 
     document.getElementById('btnAddCrystal').addEventListener('click', () => {
-      props.push({ id: 'p' + Date.now(), type: 'crystal', gx: 1.5 + Math.random() * 6, gy: 1.5 + Math.random() * 5.5 });
-      selectedPropIndex = props.length - 1;
+      props.push({ id: 'pr' + Date.now(), type: 'crystal', x: 25 + Math.random() * 52, y: 35 + Math.random() * 40 });
+      renderProps();
     });
 
     document.getElementById('btnPlaceMode').addEventListener('click', e => {
       placeMode = !placeMode;
-      selectedPropIndex = props.length - 1;
       e.target.textContent = `Pindah Properti: ${placeMode ? 'ON (Klik Lantai)' : 'OFF'}`;
       e.target.classList.toggle('active', placeMode);
+    });
+
+    document.getElementById('guildStage').addEventListener('click', e => {
+      if (!placeMode || props.length === 0) return;
+      const rect = e.currentTarget.getBoundingClientRect();
+      const x = ((e.clientX - rect.left) / rect.width) * 100;
+      const y = ((e.clientY - rect.top) / rect.height) * 100;
+      props[props.length - 1].x = Math.max(8, Math.min(92, x));
+      props[props.length - 1].y = Math.max(16, Math.min(88, y));
+      renderProps();
+    });
+
+    document.getElementById('btnGatherWar').addEventListener('click', e => {
+      gathered = !gathered;
+      e.target.textContent = gathered ? 'Kembali ke Pos' : 'Kumpul War Table';
+      e.target.classList.toggle('active', gathered);
+      hunters.forEach(h => { h.pos = gathered ? { ...h.war } : { ...h.home }; });
+      renderHunters();
+    });
+
+    document.getElementById('dawAltarBtn').addEventListener('click', e => {
+      e.stopPropagation();
+      document.getElementById('inspectorCard').innerHTML = `
+        <div class="row">
+          <strong style="color:#fde68a;font-size:14px;">Altar Sound Engineering Manual (Bos)</strong>
+          <span class="tag accent">DAW ONLY</span>
+        </div>
+        <p class="muted" style="margin:6px 0 0;font-size:12px;">
+          Ranah manual Bos di DAW. <strong>Dilarang keras</strong> mengganti SFX, Foley, BGM, Ambisonics, atau mastering final dengan audio AI.
+        </p>
+        <div class="tags">
+          <span class="tag">48kHz / 24-bit WAV</span>
+          <span class="tag">-14 LUFS Web</span>
+          <span class="tag">-23 LUFS Festival</span>
+          <span class="tag cyan">reaper_markers.csv</span>
+        </div>
+      `;
     });
 
     document.querySelectorAll('.tab-btn').forEach(btn => {
@@ -1092,7 +899,7 @@
       const fb = document.getElementById('copyFeedback');
       try {
         await navigator.clipboard.writeText(txt);
-        fb.textContent = 'Kontrak Misi disalin! Tinggal paste ke Antigravity atau Hermes.';
+        fb.textContent = 'Kontrak Misi 3 Baris disalin! Paste ke Antigravity atau Hermes.';
       } catch {
         fb.textContent = 'Clipboard diblokir browser — blok teks di atas lalu Ctrl+C.';
       }
@@ -1103,12 +910,11 @@
       const h = hunters.find(x => x.skill === skill);
       if (h) {
         h.paused = false;
-        h.tx = 4.5;
-        h.ty = 1.1; // Walk toward the Dungeon Gate Portal!
+        h.pos = { x: 20, y: 74 }; // Walk right to the Dungeon Gate Portal!
         h.linesActive[0] = 'Menuju Dungeon Gate!';
         selectedId = h.id;
-        syncAllUI();
-        document.getElementById('copyFeedback').textContent = `${h.name} bergerak menuju Dungeon Gate Portal!`;
+        syncAll();
+        document.getElementById('copyFeedback').textContent = `${h.name} menuju Dungeon Gate Portal!`;
       }
     });
 
@@ -1120,26 +926,25 @@
       const mcp = document.getElementById('newMcp').value.trim() || 'github';
       const palette = ['#34d399', '#38bdf8', '#f472b6', '#facc15', '#a78bfa'];
       const color = palette[hunters.length % palette.length];
-      const gx = 1.6 + (hunters.length % 4) * 1.8;
-      const gy = 3.5 + Math.floor(hunters.length / 4) * 1.6;
+      const hx = 28 + (hunters.length % 4) * 14;
+      const hy = 44 + Math.floor(hunters.length / 4) * 14;
       const id = 'h-' + Date.now();
       hunters.push({
-        id, name, role: 'Custom Guild Hunter', skill, mode, color, cloak: '#334155',
-        station: { gx, gy, label: name.slice(0, 14) },
-        gx, gy: gy + 0.4, tx: gx, ty: gy + 0.4, paused: false,
+        id, name, role: 'Custom Guild Hunter', skill, mode, color,
+        zone: 'Main Tavern Hall',
+        home: { x: hx, y: hy }, war: { x: 52, y: 50 }, pos: { x: hx, y: hy }, paused: false,
         folder: `~/dungeons/${skill}`, mcps: [mcp], refs: ['SKILL.md'],
         linesActive: ['Siap menerima misi!', `${skill} aktif`],
-        linesStandby: ['Standby · 0 tok']
+        linesStandby: ['Standby · 0 tok'],
+        svg: `<svg viewBox="0 0 36 36" width="34" height="34"><circle cx="18" cy="18" r="16" fill="#1e293b"/><path d="M9 28c1.5-6 4.5-8 9-8s7.5 2 9 8" fill="${color}"/><circle cx="18" cy="14" r="5" fill="#fde68a"/></svg>`
       });
       selectedId = id;
       e.target.reset();
-      syncAllUI();
+      syncAll();
     });
 
-    window.addEventListener('resize', resizeCanvas);
-    resizeCanvas();
-    syncAllUI();
-    requestAnimationFrame(render);
+    syncAll();
+    requestAnimationFrame(drawEmbers);
   </script>
 </body>
 </html>

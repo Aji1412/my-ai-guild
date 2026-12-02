@@ -28,8 +28,8 @@
 - [x] 5 Modular Skills + `references/` + `ponytail` & `caveman` tersinkronisasi global
 - [x] Pembersihan 5 skill lama yang tumpang tindih
 - [x] Template terpusat (`templates/`) & shared SSOT (`shared/brand_tokens.json`, `shared/lore_hub.md`)
-- [x] Script Blender DAW handoff (`scripts/blender/export_sound_handoff.py`, `master_mux_audio.sh`)
-- [x] Dashboard 3D Isometric Fantasy Dungeon (`dashboard/guild-hall-3d.html`)
+- [x] Script Blender DAW handoff (`scripts/blender/export_sound_handoff.py`, `master_mux_audio.sh`) + 3D Guild Hall builder (`scripts/blender/build_guild_hall_scene.py`)
+- [x] Dashboard Hand-Painted 3D Isometric Fantasy Guild Hall (`dashboard/guild-hall-3d.html` + `dashboard/assets/guild-hall-bg.jpg`)
 
 ## Next Actions
 1. Isi path repo Dungeon aktif di `registry.json`.
