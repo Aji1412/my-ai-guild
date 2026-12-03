@@ -1,10 +1,46 @@
 {
-  "version": "3.0.0",
+  "version": "3.1.0",
   "guildName": "Fairy Tail",
   "controlPlane": {
     "repo": "Aji1412/my-ai-guild",
     "localPath": "~/fairy-tail-guild",
-    "tokenPolicy": "progressive-disclosure + ponytail + caveman"
+    "tokenPolicy": "progressive-disclosure + ponytail + caveman",
+    "blueprints": {
+      "skill": "templates/SKILL_BLUEPRINT.md",
+      "mcp": "templates/MCP_BLUEPRINT.md"
+    }
+  },
+  "mcpAccessPolicy": {
+    "github": {
+      "allowedMembers": ["malkov", "erza", "jellal", "wendy", "gray", "juvia"],
+      "mode": "all",
+      "purpose": "Repo sync, PR, issues, and CI"
+    },
+    "blender-mcp": {
+      "allowedMembers": ["gray"],
+      "mode": "blender",
+      "purpose": "Direct 3D scene manipulation and 24fps animation in local Blender"
+    },
+    "unity-mcp": {
+      "allowedMembers": ["jellal"],
+      "mode": "code",
+      "purpose": "Inspect Unity scene hierarchy, prefabs, and Console logs on local PC"
+    },
+    "playwright": {
+      "allowedMembers": ["erza", "jellal"],
+      "mode": "design",
+      "purpose": "Visual UI/UX QA, responsive desktop/mobile audit, and console checks"
+    },
+    "gcalendar": {
+      "allowedMembers": ["juvia"],
+      "mode": "assistant",
+      "purpose": "Competition deadline sync and automatic H-1 reminders"
+    },
+    "custom-mcp": {
+      "allowedMembers": ["jellal"],
+      "mode": "code",
+      "purpose": "Blueprint-backed custom MCP servers (Rust/Python/TS) built inside Dungeon repos"
+    }
   },
   "modes": {
     "all": {
@@ -18,7 +54,7 @@
       "activeMcps": ["playwright", "github"]
     },
     "code": {
-      "label": "Mode Jellal (Code/Game/Unity)",
+      "label": "Mode Jellal (Code/Rust/Unity)",
       "estimatedBootTokens": 1050,
       "activeMcps": ["unity-mcp", "github", "custom-mcp"]
     },
@@ -42,7 +78,7 @@
     {
       "id": "malkov",
       "name": "Malkov",
-      "role": "Ketua Guild — Analisis, SOP Routing, PRD, ASD-STE100",
+      "role": "Ketua Guild — Analisis, SOP Routing, Skill/MCP Architect, PRD, ASD-STE100",
       "skill": "malkov",
       "mode": "all",
       "dungeons": [{ "name": "Fairy Tail Control Plane", "local": "~/fairy-tail-guild", "cloud": "Aji1412/my-ai-guild" }],
@@ -60,10 +96,10 @@
     {
       "id": "jellal",
       "name": "Jellal",
-      "role": "Programmer — Web, Backend, Java, Game, Unity, XR, MCP",
+      "role": "Programmer — Web, Backend, Java, Rust, Game, Unity, XR & Custom MCP",
       "skill": "jellal",
       "mode": "code",
-      "dungeons": [{ "name": "Code, Java & Game-XR", "local": "~/dungeons/code-game", "cloud": "Aji1412/dungeon-code-game" }],
+      "dungeons": [{ "name": "Code, Java, Rust & Game-XR", "local": "~/dungeons/code-game", "cloud": "Aji1412/dungeon-code-game" }],
       "mcps": ["unity-mcp", "github", "custom-mcp"],
       "manualBoundary": "Spatial Audio Mono 3D + Ambisonics WAV"
     },

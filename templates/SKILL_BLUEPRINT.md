@@ -1,0 +1,35 @@
+# Skill Creation Blueprint (`SKILL_BLUEPRINT.md`)
+
+> **Wajib diisi oleh `malkov` sebelum membuat skill baru.** Dilarang membuat `SKILL.md` tanpa landasan jelas dan cek anti-overlap.
+
+## 1. Landasan (Foundation & Justification)
+- **Skill Name:** `<nama-skill-kebab-case>`
+- **Pemilik / Anggota Fairy Tail:** `<malkov | erza | jellal | wendy | gray | juvia>`
+- **Masalah Nyata yang Diselesaikan:** `<Kenapa skill/reference yang sudah ada belum cukup?>`
+- **Cek Anti-Overlap (Wajib):**
+  - [ ] Sudah cek `list_skills` & `skills/*/SKILL.md` — tidak duplikat dengan skill aktif.
+  - [ ] Apakah cukup jadi file baru di `skills/<anggota>/references/<topik>.md`? *(Jika YA -> JANGAN buat skill global baru agar pajak token tetap 0!)*
+- **Target Anggaran Token:** `SKILL.md` maksimal `< 80` baris; detail mendalam dipindah ke `references/*.md`.
+
+## 2. Placeholder Kontrak `SKILL.md`
+```markdown
+---
+name: <nama-skill>
+description: <Ringkasan 1 kalimat>. Use when <kondisi pemicu spesifik>. Not for <domain yang dilarang/milik anggota lain>.
+---
+# <Judul Skill>
+
+## Core Rules
+1. **<Aturan 1>:** <Instruksi konkret & dapat diverifikasi>
+2. **<Aturan 2>:** <Batas keamanan / kualitas / manual craft>
+3. **<Aturan 3>:** <Format output atau handoff ke anggota lain>
+
+## Progressive Disclosure References
+- `references/<file-1>.md` — <Kapan file ini perlu dibuka>
+- `references/<file-2>.md` — <Kapan file ini perlu dibuka>
+```
+
+## 3. Verifikasi & Pendaftaran
+- [ ] File `SKILL.md` < 80 baris & memiliki `Use when...` + `Not for...`.
+- [ ] Disinkronkan via `save_skill` (hanya jika benar-benar skill global baru).
+- [ ] `registry.json`, `AGENTS.md`, dan `STATE.md` diperbarui.
