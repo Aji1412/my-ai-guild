@@ -32,6 +32,7 @@
 - [x] Proteksi keamanan anti-bocor secret (`.gitleaks.toml`, `scripts/security/secret_scan.sh`) & stack referensi AI Dungeon di `skills/jellal/references/agentic-mcp.md`
 - [x] Blueprint & placeholder wajib (`templates/SKILL_BLUEPRINT.md`, `templates/MCP_BLUEPRINT.md`, `scripts/malkov/scaffold_blueprint.py`, `registry.json` `mcpAccessPolicy`)
 - [x] Dukungan **Rust** untuk **Jellal** (`skills/jellal/references/rust-systems-mcp.md`, Cargo QA gate, Rust stdio MCP pattern)
+- [x] Upgrade **Wendy** (`Mundane Anchor` + `templates/STORY_BREAKDOWN.md`) & **Gray** (`6-Layer Art-Style -> Blender MCP` + `templates/ARTSTYLE_BLENDER_PLAN.md`)
 - [x] Dashboard Hand-Painted 3D Fairy Tail Guild Hall (`dashboard/guild-hall-3d.html`)
 
 ## Next Actions
