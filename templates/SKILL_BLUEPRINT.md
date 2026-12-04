@@ -29,7 +29,13 @@ description: <Ringkasan 1 kalimat>. Use when <kondisi pemicu spesifik>. Not for 
 - `references/<file-2>.md` — <Kapan file ini perlu dibuka>
 ```
 
-## 3. Verifikasi & Pendaftaran
-- [ ] File `SKILL.md` < 80 baris & memiliki `Use when...` + `Not for...`.
+## 3. Eval & Trigger Test Cases (Standar Anthropic `skill-creator`)
+- **Positive Trigger #1:** `<Prompt nyata yang HARUS memicu skill ini>` -> Expected: `<hasil terukur>`
+- **Positive Trigger #2:** `<Variasi prompt lain yang HARUS memicu skill ini>` -> Expected: `<hasil terukur>`
+- **Negative / Edge Trigger:** `<Prompt domain lain yang DILARANG memicu skill ini>` -> Expected: `<ditolak / di-route ke anggota lain>`
+
+## 4. Verifikasi & Pendaftaran
+- [ ] File `SKILL.md` < 80 baris & memiliki `Use when...` + `Not for...` teroptimasi.
+- [ ] Lulus 2 positive eval + 1 negative trigger test.
 - [ ] Disinkronkan via `save_skill` (hanya jika benar-benar skill global baru).
 - [ ] `registry.json`, `AGENTS.md`, dan `STATE.md` diperbarui.

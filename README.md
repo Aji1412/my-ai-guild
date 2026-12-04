@@ -39,3 +39,8 @@ Murni menyimpan **otak, skill, SOP, template, jadwal lomba, script, dan dashboar
   blender -b shot.blend -P scripts/blender/export_sound_handoff.py -- --out ./handoff --playblast
   ```
 - **Panduan Kontrol HP:** lihat [`MOBILE_CONTROL_GUIDE.md`](MOBILE_CONTROL_GUIDE.md).
+
+## Akselerator Hemat Token PC Lokal (Opsional)
+Khusus saat menjalankan Fairy Tail di PC lokal (Desktop/CLI/Hermes):
+- **RTK (`rtk-ai/rtk`):** Single binary Rust CLI proxy untuk memangkas token output terminal dev (`git`, `cargo`, `npm`) hingga **60–90%**.
+- **agy-fast (`INK-Q/agy-fast`):** Plugin MCP lokal non-invasif khusus Google Antigravity Desktop/CLI untuk memangkas turn (`-34%`) & kuota token (`-31%`).

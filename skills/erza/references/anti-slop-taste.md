@@ -1,7 +1,19 @@
-# Erza Anti-Slop UI/UX Checklist
+# Erza — Anti-Slop UI/UX & Product-Context Design Discipline
 
-- **Typography:** Strong scale contrast, tight display tracking, readable line length (`55–70ch`).
-- **Color Discipline:** 1 dominant canvas + 1 crisp accent + intentional semantic neutrals (`shared/brand_tokens.json`).
-- **Iconography:** Use crisp SVG vector icons with consistent stroke weight — never raw emojis as UI controls.
-- **Depth & Restraint:** Prefer crisp 1px borders, purposeful negative space, and subtle motion (`prefers-reduced-motion` safe).
-- **Custom Bos Taste Slot:** Append personal UI/UX principles or reference links below whenever Bos adds new design skills.
+Synthesized from `mocasus/unprompted` (anti-slop filter & WCAG archetypes) and `ryuxdsgn/design-intelligence` (product-context critique).
+
+## 1. Understand Context Before Drawing (RYUX Gate)
+- Clarify **product goal, target user, and real data** before generating screens.
+- **Zero Fabricated Facts:** Never invent fake pricing, policies, testimonials, or vanity metrics unless explicitly marked as placeholder.
+- Justify every major layout, color, and hierarchy choice in 1 concise line.
+
+## 2. Anti-Slop Visual & Copy Rules (`unprompted` Filter)
+- **Direction Resolution:** Obey existing `shared/brand_tokens.json` / `DESIGN.md` strictly. On greenfield projects without a design system, choose 1 deliberate visual archetype instead of generic purple SaaS gradients:
+  - `atelier` (warm editorial craft) | `ledger` (high-trust dense data/finance) | `press` (sharp typographic publication) | `instrument` (precision dark tool/IDE) | `nordic` (calm airy minimalism) | `brutalist` (high-contrast raw grid).
+- **Honest Copywriting:** Plain, concrete microcopy and actionable error messages. Ban AI buzzwords ("revolutionary", "unleash", "seamless"), fake urgency, and raw emojis used as UI icons (use crisp inline SVG icons).
+- **Typography & Color:** Strong scale contrast, tight display tracking, readable `55–70ch` line length, 1 dominant canvas + 1 crisp accent, minimum WCAG 2.2 AA contrast (`4.5:1` normal text, `3:1` UI controls).
+
+## 3. Mandatory Resilience States & QA Gate
+- Every real screen covers **`happy`**, **`empty`**, **`loading`**, **`error`**, and **`offline`** (when network-backed) states.
+- Verify keyboard tab order, visible `:focus-visible`, responsive `360px+` mobile layout without overflow, and `prefers-reduced-motion`.
+- **Custom Bos Taste Slot:** Append personal UI/UX principles or reference rules below whenever Bos adds new taste notes.
