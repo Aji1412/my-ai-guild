@@ -349,7 +349,7 @@
             <h1>Fairy Tail · Markas Guild HQ</h1>
             <span class="pill"><span class="dot"></span>0 Token Idle · 6 Anggota Aktif</span>
           </div>
-          <p>Malkov · Erza · Jellal · Wendy · Gray · Juvia · Control Plane &amp; Blender 3D Pipeline</p>
+          <p>Makarov · Erza · Jellal · Wendy · Gray · Juvia · Control Plane &amp; Blender 3D Pipeline</p>
         </div>
       </div>
 
@@ -530,12 +530,12 @@
 
     let hunters = [
       {
-        id: 'malkov', name: 'Malkov', role: 'Ketua Guild · Analisis, PRD & ASD-STE100',
-        skill: 'malkov', mode: 'all', color: '#f59e0b',
+        id: 'makarov', name: 'Makarov', role: 'Ketua Guild · Analisis, PRD & ASD-STE100',
+        skill: 'makarov', mode: 'all', color: '#f59e0b',
         zone: 'Carved Lion Bar & Quest Board',
         home: { x: 24, y: 47 }, war: { x: 47, y: 46 }, pos: { x: 24, y: 47 }, paused: false,
         folder: '~/fairy-tail-guild (Control Plane)', mcps: ['github'],
-        refs: ['realistic-analysis.md', 'routing-sop.md', 'skill-architect.md', 'asd-ste100.md', 'prd-framework.md'],
+        refs: ['realistic-analysis.md', 'icm-architect.md', 'routing-sop.md', 'skill-architect.md', 'asd-ste100.md', 'prd-framework.md'],
         linesActive: ['Analisis realistis!', 'SOP Routing 1-ke-1', 'Jawab ASD-STE100'],
         linesStandby: ['Standby · 0 tok'],
         svg: `<svg viewBox="0 0 36 36" width="34" height="34"><circle cx="18" cy="18" r="16" fill="#451a03"/><path d="M9 28c1.5-6 4.5-8 9-8s7.5 2 9 8" fill="#b45309"/><circle cx="18" cy="14" r="5" fill="#fde68a"/><path d="M11 12l7-6 7 6-2.5 2h-9z" fill="#dc2626" stroke="#fbbf24" stroke-width="1.2"/></svg>`
@@ -604,7 +604,7 @@
 
     let activeMode = 'all';
     let activeTheme = 'torchlight';
-    let selectedId = 'malkov';
+    let selectedId = 'makarov';
     let gathered = false;
     let placeMode = false;
     let tickStep = 0;
@@ -612,7 +612,7 @@
     function isHunterActive(h) {
       if (h.paused) return false;
       if (activeMode === 'all') return true;
-      return h.mode === activeMode || h.id === 'malkov';
+      return h.mode === activeMode || h.id === 'makarov';
     }
 
     function renderModeBar() {
@@ -745,7 +745,7 @@
           </div>
           <div style="display:flex;gap:4px;flex-shrink:0;">
             <button type="button" data-toggle="${h.id}">${h.paused ? 'Resume' : 'Pause'}</button>
-            ${h.id !== 'malkov' ? `<button type="button" class="danger" data-del="${h.id}">Hapus</button>` : ''}
+            ${h.id !== 'makarov' ? `<button type="button" class="danger" data-del="${h.id}">Hapus</button>` : ''}
           </div>
         </div>
       `).join('');

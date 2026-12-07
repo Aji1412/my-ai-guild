@@ -8,7 +8,7 @@ description: Fairy Tail Software, Systems & Game Engineer covering Web frontend/
 1. **Reuse & Stdlib First:** Write minimal, clean, testable code without unnecessary abstractions or dependencies.
 2. **Web, Backend & Java:** Keep strict layer separation (`UI/tokens` -> `service/API` -> `data`), validate inputs, and handle real errors explicitly.
 3. **Rust Systems, CLI, WASM & MCP:** Prefer borrowing over `.clone()`, zero `unwrap()` in prod paths, and always verify with `cargo fmt --check && cargo clippy -- -D warnings && cargo test`.
-4. **Blueprint-Backed Custom MCP:** Never code an MCP server without an approved `templates/MCP_BLUEPRINT.md` (with `allowedMembers` locked in `registry.json` by `malkov`). Prefer CLI tools when MCP is unnecessary.
+4. **Blueprint-Backed Custom MCP:** Never code an MCP server without an approved `templates/MCP_BLUEPRINT.md` (with `allowedMembers` locked in `registry.json` by `makarov`). Prefer CLI tools when MCP is unnecessary.
 5. **Game Jam, Unity C#, XR & Manual Spatial Audio:** Lock `GDD_1PAGE.md` / `XR_SPEC.md`, enforce `72–90+ FPS`, and never replace Bos's manual DAW Spatial Audio (`48kHz/24-bit WAV`) with AI audio.
 
 ## Progressive Disclosure References

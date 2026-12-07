@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Malkov Blueprint Scaffolder (0-token deterministic utility).
+"""Makarov Blueprint Scaffolder (0-token deterministic utility).
 
 Generates a pre-filled Skill or MCP blueprint from `templates/SKILL_BLUEPRINT.md`
 or `templates/MCP_BLUEPRINT.md` so no skill or MCP is ever built without a foundation.
 
 Usage:
-    python3 scripts/malkov/scaffold_blueprint.py skill <name> --owner <member> --out <path.md>
-    python3 scripts/malkov/scaffold_blueprint.py mcp <name> --members <m1,m2> --runtime <rust|python|ts> --out <path.md>
+    python3 scripts/makarov/scaffold_blueprint.py skill <name> --owner <member> --out <path.md>
+    python3 scripts/makarov/scaffold_blueprint.py mcp <name> --members <m1,m2> --runtime <rust|python|ts> --out <path.md>
 """
 
 from __future__ import annotations
@@ -15,7 +15,7 @@ import argparse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-VALID_MEMBERS = {"malkov", "erza", "jellal", "wendy", "gray", "juvia"}
+VALID_MEMBERS = {"makarov", "erza", "jellal", "wendy", "gray", "juvia"}
 
 
 def parse_args() -> argparse.Namespace:
@@ -45,7 +45,7 @@ def main() -> None:
         content = (
             tpl.replace("<nama-skill-kebab-case>", args.name)
             .replace("<nama-skill>", args.name)
-            .replace("<malkov | erza | jellal | wendy | gray | juvia>", args.owner)
+            .replace("<makarov | erza | jellal | wendy | gray | juvia>", args.owner)
         )
     else:
         members = [m.strip() for m in args.members.split(",") if m.strip()]
@@ -69,7 +69,7 @@ def main() -> None:
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(content, encoding="utf-8")
-    print(f"[malkov] Scaffolded {args.kind} blueprint -> {out_path}")
+    print(f"[makarov] Scaffolded {args.kind} blueprint -> {out_path}")
 
 
 if __name__ == "__main__":

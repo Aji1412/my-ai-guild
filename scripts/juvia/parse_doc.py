@@ -2,7 +2,7 @@
 """Juvia Document-to-Markdown Converter powered by Microsoft MarkItDown (0-token CLI).
 
 Converts competition guidebooks, briefs, and schedules (PDF, DOCX, XLSX, PPTX, HTML)
-into clean Markdown so Juvia or Malkov can read them without wasting tokens.
+into clean Markdown so Juvia or Makarov can read them without wasting tokens.
 
 Install dependency once (local/VM):
     pip install 'markitdown[all]'

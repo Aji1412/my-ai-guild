@@ -12,15 +12,15 @@ Pilih **tepat satu** anggota Fairy Tail utama per misi:
 
 | Domain / Jobdesk | Anggota Wajib | Output / Kontrak | Handoff Ke |
 | :--- | :--- | :--- | :--- |
-| Analisis, bagi jobdesk, PRD, blueprint Skill/MCP, **ASD-STE100** | `malkov` | `PRD_TEMPLATE.md`, `SKILL_BLUEPRINT.md`, `MCP_BLUEPRINT.md` | Anggota target |
+| Analisis, bagi jobdesk, PRD, blueprint Skill/MCP, **ASD-STE100** | `makarov` | `PRD_TEMPLATE.md`, `SKILL_BLUEPRINT.md`, `MCP_BLUEPRINT.md` | Anggota target |
 | UI/UX Design, taste anti-slop, Design System WCAG AA | `erza` | `shared/brand_tokens.json` + UI spec/HTML | `jellal` |
 | Programming Web, Backend, Java, **Rust**, Game, Unity, XR, MCP | `jellal` | Kode bersih (YAGNI) + `cargo test`/unit test | Repo Dungeon |
 | Penulisan cerita, lore, emotional beat, prompt video AI | `wendy` | `shared/lore_hub.md` + `SHOT_LIST_TEMPLATE.csv` | `gray` / Video AI |
 | 3D Blender MCP, modeling, NPR AgX, 24fps, DAW handoff | `gray` | `.glb`/`.blend` (Dungeon) + `reaper_markers.csv` | Bos (DAW) / `jellal` |
-| Asisten pribadi, auto-update lomba, **reminder H-1**, harian | `juvia` | `schedule/competitions.json` + `.ics` / reminder | Bos / `malkov` |
+| Asisten pribadi, auto-update lomba, **reminder H-1**, harian | `juvia` | `schedule/competitions.json` + `.ics` / reminder | Bos / `makarov` |
 
-## 3. Protokol Penjelasan Malkov (ASD-STE100)
-Saat Bos mengajukan pertanyaan ke **Malkov**:
+## 3. Protokol Penjelasan Makarov (ASD-STE100)
+Saat Bos mengajukan pertanyaan ke **Makarov**:
 - Gunakan kalimat pendek & aktif (maksimal ~20 kata).
 - Tulis 1 fakta atau 1 instruksi per kalimat.
 - Gunakan 1 istilah konsisten untuk 1 konsep.

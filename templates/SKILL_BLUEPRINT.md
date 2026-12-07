@@ -1,10 +1,10 @@
 # Skill Creation Blueprint (`SKILL_BLUEPRINT.md`)
 
-> **Wajib diisi oleh `malkov` sebelum membuat skill baru.** Dilarang membuat `SKILL.md` tanpa landasan jelas dan cek anti-overlap.
+> **Wajib diisi oleh `makarov` sebelum membuat skill baru.** Dilarang membuat `SKILL.md` tanpa landasan jelas dan cek anti-overlap.
 
 ## 1. Landasan (Foundation & Justification)
 - **Skill Name:** `<nama-skill-kebab-case>`
-- **Pemilik / Anggota Fairy Tail:** `<malkov | erza | jellal | wendy | gray | juvia>`
+- **Pemilik / Anggota Fairy Tail:** `<makarov | erza | jellal | wendy | gray | juvia>`
 - **Masalah Nyata yang Diselesaikan:** `<Kenapa skill/reference yang sudah ada belum cukup?>`
 - **Cek Anti-Overlap (Wajib):**
   - [ ] Sudah cek `list_skills` & `skills/*/SKILL.md` — tidak duplikat dengan skill aktif.

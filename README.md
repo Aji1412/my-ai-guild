@@ -12,7 +12,7 @@ Murni menyimpan **otak, skill, SOP, template, jadwal lomba, script, dan dashboar
 ## Roster Anggota Fairy Tail (6 Spesialis)
 | Anggota | Peran Utama | Skill |
 | :--- | :--- | :--- |
-| **Malkov** | Ketua Guild — Analisis, SOP Routing, PRD, Penjelasan **ASD-STE100** | `skills/malkov/` |
+| **Makarov** | Ketua Guild — Analisis, SOP Routing, PRD, Penjelasan **ASD-STE100** | `skills/makarov/` |
 | **Erza** | Designer UI/UX Anti-Slop (siap ekspansi skill UI/UX Bos) | `skills/erza/` |
 | **Jellal** | Programmer — Website, Backend, Java, Game, Unity, XR, Agentic AI | `skills/jellal/` |
 | **Wendy** | Storyteller — Penulis cerita, lore, beat emosional, prompt video AI | `skills/wendy/` |
@@ -22,7 +22,7 @@ Murni menyimpan **otak, skill, SOP, template, jadwal lomba, script, dan dashboar
 ## Kontrak Misi 3 Baris (Copy-Paste ke Agent)
 ```text
 [MISI]     <Tujuan konkret dalam 1 kalimat>
-[HUNTER]   <malkov | erza | jellal | wendy | gray | juvia>
+[HUNTER]   <makarov | erza | jellal | wendy | gray | juvia>
 [TARGET]   <Repo/folder Dungeon + file/output spesifik>
 [DILARANG] <Batas scope / aset yang tidak boleh disentuh>
 ```

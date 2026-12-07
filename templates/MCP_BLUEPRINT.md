@@ -1,6 +1,6 @@
 # MCP Server Creation Blueprint (`MCP_BLUEPRINT.md`)
 
-> **Wajib diisi bersama `malkov` (desain & izin akses) sebelum `jellal` menulis kode server MCP.**
+> **Wajib diisi bersama `makarov` (desain & izin akses) sebelum `jellal` menulis kode server MCP.**
 
 ## 1. Landasan (CLI-First Gate)
 - **MCP Name:** `<nama-mcp>` (mis. `fairy-tail-router-mcp`, `unity-mcp`)

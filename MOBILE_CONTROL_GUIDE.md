@@ -11,7 +11,7 @@ Panduan cepat mengendalikan markas **Fairy Tail** dari HP via Antigravity Cloud 
    [TARGET]   schedule/competitions.json + export .ics
    [DILARANG] Jangan hapus jadwal lomba yang sudah ada
    ```
-3. Jika bingung memilih siapa atau ingin penjelasan super jelas, panggil **`malkov`** (otomatis menjawab dengan struktur **ASD-STE100**).
+3. Jika bingung memilih siapa atau ingin penjelasan super jelas, panggil **`makarov`** (otomatis menjawab dengan struktur **ASD-STE100**).
 
 ## 2. Reminder H-1 Otomatis dari HP (Juvia)
 - Jalankan cron harian di PC lokal (Hermes) atau manual cek:
@@ -22,5 +22,5 @@ Panduan cepat mengendalikan markas **Fairy Tail** dari HP via Antigravity Cloud 
 - Alternatif 0-plugin: import `schedule/fairy_tail_events.ics` sekali klik ke Google Calendar / Apple Calendar di HP.
 
 ## 3. Aturan Emas Mobile Ops
-- **Satu misi, satu anggota Fairy Tail:** `malkov`, `erza`, `jellal`, `wendy`, `gray`, atau `juvia`.
+- **Satu misi, satu anggota Fairy Tail:** `makarov`, `erza`, `jellal`, `wendy`, `gray`, atau `juvia`.
 - **Tutup sesi:** Akhiri dengan `"Update STATE.md dan push ke main"`.

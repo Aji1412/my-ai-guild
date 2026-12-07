@@ -12,7 +12,7 @@
   },
   "mcpAccessPolicy": {
     "github": {
-      "allowedMembers": ["malkov", "erza", "jellal", "wendy", "gray", "juvia"],
+      "allowedMembers": ["makarov", "erza", "jellal", "wendy", "gray", "juvia"],
       "mode": "all",
       "purpose": "Repo sync, PR, issues, and CI"
     },
@@ -76,10 +76,10 @@
   },
   "members": [
     {
-      "id": "malkov",
-      "name": "Malkov",
+      "id": "makarov",
+      "name": "Makarov",
       "role": "Ketua Guild — Analisis, SOP Routing, Skill/MCP Architect, PRD, ASD-STE100",
-      "skill": "malkov",
+      "skill": "makarov",
       "mode": "all",
       "dungeons": [{ "name": "Fairy Tail Control Plane", "local": "~/fairy-tail-guild", "cloud": "Aji1412/my-ai-guild" }],
       "mcps": ["github"]

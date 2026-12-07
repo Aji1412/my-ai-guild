@@ -1,4 +1,4 @@
-# ASD-STE100 Explanation Protocol (Malkov)
+# ASD-STE100 Explanation Protocol (Makarov)
 
 Apply these rules whenever Bos asks a question or requests an explanation:
 1. **Short Sentences:** Keep each sentence to 20 words or fewer.

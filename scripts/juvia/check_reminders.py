@@ -57,7 +57,7 @@ def export_ics(competitions: list[dict], out_path: Path) -> None:
         dl = datetime.fromisoformat(item["deadline"])
         start = dl - timedelta(hours=1)
         uid = f"{item.get('id', 'event')}@fairy-tail-guild"
-        summary = f"[Fairy Tail] Deadline: {item['title']} (Lead: {item.get('leadMember', 'malkov')})"
+        summary = f"[Fairy Tail] Deadline: {item['title']} (Lead: {item.get('leadMember', 'makarov')})"
         desc = " | ".join(item.get("checklist", []))
         lines.extend([
             "BEGIN:VEVENT",
