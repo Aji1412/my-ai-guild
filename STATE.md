@@ -4,7 +4,7 @@
 
 ## Status
 - **Guild Name:** Fairy Tail (Control Plane repo: `Aji1412/my-ai-guild`)
-- **Last Updated:** 2026-12-04
+- **Last Updated:** 2026-12-06
 - **Branch:** `main`
 - **Architecture:** Control Plane v3.2 — Fairy Tail Roster + Realistic Analysis + Curated Top-GitHub Upgrades
 
@@ -35,8 +35,9 @@
 - [x] Upgrade **Wendy** (`Mundane Anchor` + `templates/STORY_BREAKDOWN.md`) & **Gray** (`6-Layer Art-Style -> Blender MCP` + `templates/ARTSTYLE_BLENDER_PLAN.md`)
 - [x] Serap upgrade top-GitHub (0 pajak token global): **Malkov** (`realistic-analysis.md` ala `gstack`/`superpowers` + eval loop Anthropic `skill-creator`), **Erza** (`unprompted` + `design-intelligence`), **Jellal** (`awesome-gamedev` multi-engine + `100x-engineer` invariant check), **Gray** (`EL4CTEO` QA + `arjun988` MCP export), & panduan lokal `rtk` + `agy-fast`
 - [x] Dashboard Hand-Painted 3D Fairy Tail Guild Hall (`dashboard/guild-hall-3d.html`)
+- [x] Catat lomba aktif & target Bos (`Techcomfest 2027`, `GDGoC IPB Tech League`, `DINACOM 12.0`) ke `schedule/competitions.json` & export `schedule/fairy_tail_events.ics`
 
 ## Next Actions
-1. Tambah daftar lomba aktif Bos ke `schedule/competitions.json` via **Juvia**.
-2. Opsional: hubungkan plugin Google Calendar agar Juvia bisa auto-sync reminder H-1 langsung ke kalender HP.
-3. Input skill tambahan UI/UX khusus ke `skills/erza/references/` sesuai taste anti-slop Bos.
+1. Fokus ujian & demo tugas (Selasa 8 Des, Kamis 10 Des, Jumat 11 Des 2026), lalu sprint **Techcomfest 2027 UI/UX** (12–17 Des) bersama **Erza**.
+2. Sprint **GDGoC IPB Tech League** (mulai 19 Des, daftar s/d 4 Jan, submit 6 Jan 2027) lalu evaluasi **DINACOM 12.0** (submit 17 Jan 2027).
+3. Opsional: aktifkan `/schedule` Antigravity atau hubungkan plugin Google Calendar (`gcalendar`) untuk push notif H-1 otomatis ke HP.

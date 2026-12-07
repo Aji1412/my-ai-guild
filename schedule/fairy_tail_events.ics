@@ -3,16 +3,42 @@ VERSION:2.0
 PRODID:-//Fairy Tail Guild//Juvia Reminder//ID
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:comp-sample-01@fairy-tail-guild
-DTSTAMP:20261202T180439
-DTSTART:20261210T225900
-DTEND:20261210T235900
-SUMMARY:[Fairy Tail] Deadline: Contoh: Game Jam 48 Jam (Lead: jellal)
-DESCRIPTION:Kunci GDD_1PAGE.md (10% waktu) | Greybox core loop & Juice | Build WebGL T-2 jam sebelum deadline
+UID:techcomfest-2027-uiux@fairy-tail-guild
+DTSTAMP:20261206T155449
+DTSTART:20261218T225900
+DTEND:20261218T235900
+SUMMARY:[Fairy Tail] Deadline: Techcomfest 2027 — UI/UX Design Competition (Lead: erza)
+DESCRIPTION:Pastikan administrasi pendaftaran beres sebelum 17 Des 2026 | Kunci problem statement & user flow (Sabtu 12 Des pasca ujian/demo) | Susun UI/UX System WCAG AA & interactive prototype bersama Erza | Submit karya final sebelum 18 Des 2026 (H-0 Freeze 17 Des malam)
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:Reminder H-1 Juvia: Contoh: Game Jam 48 Jam
+DESCRIPTION:Reminder H-1 Juvia: Techcomfest 2027 — UI/UX Design Competition
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tech-league-gdgoc-ipb-2026@fairy-tail-guild
+DTSTAMP:20261206T155449
+DTSTART:20270106T225900
+DTEND:20270106T235900
+SUMMARY:[Fairy Tail] Deadline: Tech League 2026/27 — GDGoC IPB (Lead: jellal)
+DESCRIPTION:Bentuk tim 2–4 orang & pilih cabang (UI/UX, Software Dev AI Agents, atau Business Plan) | Daftar & bayar HTM Rp69.000/tim sebelum 4 Jan 2027 23:59 WIB | Sprint karya (19 Des – 5 Jan) bersama Erza (UI/UX) atau Jellal (SoftDev) | Submit karya final sebelum 6 Jan 2027
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Reminder H-1 Juvia: Tech League 2026/27 — GDGoC IPB
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dinacom-12-udinus@fairy-tail-guild
+DTSTAMP:20261206T155449
+DTSTART:20270117T225900
+DTEND:20270117T235900
+SUMMARY:[Fairy Tail] Deadline: DINACOM 12.0 — DNCC UDINUS (Lead: jellal)
+DESCRIPTION:Download & baca Guidebook DINACOM 12.0 (pastikan jadwal tidak bentrok Final Techcomfest 27 Jan) | Daftar Batch 1 (7–27 Des, HTM Rp60.019) atau Batch 2 (28 Des–17 Jan, HTM Rp80.019) | Submit dokumen/karya sebelum 17 Jan 2027
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Reminder H-1 Juvia: DINACOM 12.0 — DNCC UDINUS
 END:VALARM
 END:VEVENT
 END:VCALENDAR

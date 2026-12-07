@@ -4,18 +4,48 @@
   "defaultReminderDaysBefore": [3, 1, 0],
   "competitions": [
     {
-      "id": "comp-sample-01",
-      "title": "Contoh: Game Jam 48 Jam",
-      "category": "game-jam",
-      "leadMember": "jellal",
-      "deadline": "2026-12-10T23:59:00",
+      "id": "techcomfest-2027-uiux",
+      "title": "Techcomfest 2027 — UI/UX Design Competition",
+      "category": "ui-ux",
+      "leadMember": "erza",
+      "deadline": "2026-12-18T23:59:00",
       "status": "registered",
       "checklist": [
-        "Kunci GDD_1PAGE.md (10% waktu)",
-        "Greybox core loop & Juice",
-        "Build WebGL T-2 jam sebelum deadline"
+        "Pastikan administrasi pendaftaran beres sebelum 17 Des 2026",
+        "Kunci problem statement & user flow (Sabtu 12 Des pasca ujian/demo)",
+        "Susun UI/UX System WCAG AA & interactive prototype bersama Erza",
+        "Submit karya final sebelum 18 Des 2026 (H-0 Freeze 17 Des malam)"
       ],
-      "notes": "Ganti atau tambah data lomba nyata lewat Juvia."
+      "notes": "Pendaftaran tutup 17 Des; Pengumpulan 18 Des; Penyisihan 19 Des–2 Jan; Pengumuman Finalis 6 Jan; Final Offline 27 Jan 2027 @ Politeknik Negeri Semarang."
+    },
+    {
+      "id": "tech-league-gdgoc-ipb-2026",
+      "title": "Tech League 2026/27 — GDGoC IPB",
+      "category": "ui-ux / software-dev / business-plan",
+      "leadMember": "jellal",
+      "deadline": "2027-01-06T23:59:00",
+      "status": "planned",
+      "checklist": [
+        "Bentuk tim 2–4 orang & pilih cabang (UI/UX, Software Dev AI Agents, atau Business Plan)",
+        "Daftar & bayar HTM Rp69.000/tim sebelum 4 Jan 2027 23:59 WIB",
+        "Sprint karya (19 Des – 5 Jan) bersama Erza (UI/UX) atau Jellal (SoftDev)",
+        "Submit karya final sebelum 6 Jan 2027"
+      ],
+      "notes": "Registrasi 7 Des 2026–4 Jan 2027; Pengumpulan karya 6 Jan; Seleksi 7 Jan; Final daring 17 Jan; Awarding luring 30 Jan 2027."
+    },
+    {
+      "id": "dinacom-12-udinus",
+      "title": "DINACOM 12.0 — DNCC UDINUS",
+      "category": "hackathon",
+      "leadMember": "jellal",
+      "deadline": "2027-01-17T23:59:00",
+      "status": "planned",
+      "checklist": [
+        "Download & baca Guidebook DINACOM 12.0 (pastikan jadwal tidak bentrok Final Techcomfest 27 Jan)",
+        "Daftar Batch 1 (7–27 Des, HTM Rp60.019) atau Batch 2 (28 Des–17 Jan, HTM Rp80.019)",
+        "Submit dokumen/karya sebelum 17 Jan 2027"
+      ],
+      "notes": "Registrasi 7 Des 2026–17 Jan 2027; Document Submission 17 Jan; Finalis 24 Jan; Technical Meeting 25 Jan; Final Day 31 Jan–1 Feb 2027."
     }
   ],
   "dailyRoutines": [
