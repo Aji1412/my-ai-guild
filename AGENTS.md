@@ -18,6 +18,7 @@ Pilih **tepat satu** anggota Fairy Tail utama per misi:
 | Penulisan cerita, lore, emotional beat, prompt video AI | `wendy` | `shared/lore_hub.md` + `SHOT_LIST_TEMPLATE.csv` | `gray` / Video AI |
 | 3D Blender MCP, modeling, NPR AgX, 24fps, DAW handoff | `gray` | `.glb`/`.blend` (Dungeon) + `reaper_markers.csv` | Bos (DAW) / `jellal` |
 | Asisten pribadi, auto-update lomba, **reminder H-1**, harian | `juvia` | `schedule/competitions.json` + `.ics` / reminder | Bos / `makarov` |
+| Reverse-engineering (REA), web scraping (`crawl4ai`), breakdown pipeline | `freed` | Markdown/JSON spec (`01_capture/` -> `02_breakdown/`) | `erza` / `jellal` / `gray` |
 
 ## 3. Protokol Penjelasan Makarov (ASD-STE100)
 Saat Bos mengajukan pertanyaan ke **Makarov**:

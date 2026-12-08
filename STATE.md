@@ -17,6 +17,7 @@
 | **Wendy** | `wendy` | Storyteller (Mundane Anchor, Story Breakdown & Prompt Video AI) | Ready |
 | **Gray** | `gray` | 3D Blender (Art-Style -> MCP, UV/Bake/Rig QA, 24fps AgX, DAW Handoff) | Ready |
 | **Juvia** | `juvia` | Asisten Pribadi (Auto-Update Lomba, Reminder H-1, MarkItDown, Harian) | Ready |
+| **Freed** | `freed` | Reverse Engineering (`rea`), Scraping (`crawl4ai`), Pipeline Breakdown | Ready |
 
 ## Locked Decisions
 1. **Control Plane Only:** Repo Fairy Tail bebas file proyek berat (`.blend`, `.mp4`, `.wav`, `node_modules`, `target/`).
@@ -27,13 +28,14 @@
 
 ## Completed
 - [x] Rebrand penuh ke **Fairy Tail** (`README.md`, `AGENTS.md`, `STATE.md`, `registry.json`, `MOBILE_CONTROL_GUIDE.md`)
-- [x] 6 Skill Fairy Tail (`makarov`, `erza`, `jellal`, `wendy`, `gray`, `juvia`) tersinkronisasi global + pembersihan skill lama
+- [x] 7 Skill Fairy Tail (`makarov`, `erza`, `jellal`, `wendy`, `gray`, `juvia`, `freed`) tersinkronisasi global + pembersihan skill lama
 - [x] Sistem Asisten Pribadi Juvia (`schedule/competitions.json`, `templates/COMPETITION_TRACKER.md`, `scripts/juvia/check_reminders.py`, `scripts/juvia/parse_doc.py`)
 - [x] Proteksi keamanan anti-bocor secret (`.gitleaks.toml`, `scripts/security/secret_scan.sh`) & stack referensi AI Dungeon di `skills/jellal/references/agentic-mcp.md`
 - [x] Blueprint & placeholder wajib (`templates/SKILL_BLUEPRINT.md`, `templates/MCP_BLUEPRINT.md`, `scripts/makarov/scaffold_blueprint.py`, `registry.json` `mcpAccessPolicy`)
 - [x] Dukungan **Rust** untuk **Jellal** (`skills/jellal/references/rust-systems-mcp.md`, Cargo QA gate, Rust stdio MCP pattern)
 - [x] Upgrade **Wendy** (`Mundane Anchor` + `templates/STORY_BREAKDOWN.md`) & **Gray** (`6-Layer Art-Style -> Blender MCP` + `templates/ARTSTYLE_BLENDER_PLAN.md`)
 - [x] Serap upgrade top-GitHub (0 pajak token global): **Makarov** (`realistic-analysis.md` + `icm-architect.md` + `templates/ICM_CONTEXT.md` + Curator/Cohesion Gate), **Erza** (`unprompted` + `design-intelligence`), **Jellal** (`awesome-gamedev` + `100x-engineer`), **Gray** (`EL4CTEO` + `arjun988`), & panduan lokal `rtk` + `agy-fast`
+- [x] Tambah anggota ke-7 **Freed** (`morluto/rea`, `crawl4ai`, `playwright`, `langextract` breakdown pipeline) + isolasi `rea-mcp` di `registry.json`
 - [x] Dashboard Hand-Painted 3D Fairy Tail Guild Hall (`dashboard/guild-hall-3d.html`)
 - [x] Catat lomba aktif & target Bos (`Techcomfest 2027`, `GDGoC IPB Tech League`, `DINACOM 12.0`) ke `schedule/competitions.json` & export `schedule/fairy_tail_events.ics`
 

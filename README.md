@@ -18,11 +18,12 @@ Murni menyimpan **otak, skill, SOP, template, jadwal lomba, script, dan dashboar
 | **Wendy** | Storyteller — Penulis cerita, lore, beat emosional, prompt video AI | `skills/wendy/` |
 | **Gray** | 3D Blender — Modeling/retopo, NPR AgX, 24fps, DAW Handoff | `skills/gray/` |
 | **Juvia** | Asisten Pribadi — Auto-update lomba, **Reminder H-1**, jadwal harian | `skills/juvia/` |
+| **Freed** | Reverse Engineering (`rea`), Scraping (`crawl4ai`), Pipeline Breakdown | `skills/freed/` |
 
 ## Kontrak Misi 3 Baris (Copy-Paste ke Agent)
 ```text
 [MISI]     <Tujuan konkret dalam 1 kalimat>
-[HUNTER]   <makarov | erza | jellal | wendy | gray | juvia>
+[HUNTER]   <makarov | erza | jellal | wendy | gray | juvia | freed>
 [TARGET]   <Repo/folder Dungeon + file/output spesifik>
 [DILARANG] <Batas scope / aset yang tidak boleh disentuh>
 ```

@@ -347,9 +347,9 @@
         <div>
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
             <h1>Fairy Tail · Markas Guild HQ</h1>
-            <span class="pill"><span class="dot"></span>0 Token Idle · 6 Anggota Aktif</span>
+            <span class="pill"><span class="dot"></span>0 Token Idle · 7 Anggota Aktif</span>
           </div>
-          <p>Makarov · Erza · Jellal · Wendy · Gray · Juvia · Control Plane &amp; Blender 3D Pipeline</p>
+          <p>Makarov · Erza · Jellal · Wendy · Gray · Juvia · Freed · Control Plane &amp; Blender 3D Pipeline</p>
         </div>
       </div>
 
@@ -508,6 +508,7 @@
                 <option value="story">Mode Wendy (Story/Video)</option>
                 <option value="blender">Mode Gray (Blender 3D)</option>
                 <option value="assistant">Mode Juvia (Lomba/H-1)</option>
+                <option value="research">Mode Freed (RE &amp; Scraping)</option>
               </select>
               <input id="newMcp" type="text" placeholder="MCP (github)" value="github" />
             </div>
@@ -525,7 +526,8 @@
       { id: 'code', label: 'Jellal · Code', tokens: 1050, mcps: ['unity-mcp', 'github'] },
       { id: 'story', label: 'Wendy · Story', tokens: 800, mcps: ['github'] },
       { id: 'blender', label: 'Gray · 3D', tokens: 950, mcps: ['blender-mcp', 'filesystem'] },
-      { id: 'assistant', label: 'Juvia · H-1', tokens: 780, mcps: ['gcalendar', 'github'] }
+      { id: 'assistant', label: 'Juvia · H-1', tokens: 780, mcps: ['gcalendar', 'github'] },
+      { id: 'research', label: 'Freed · RE/Scrape', tokens: 980, mcps: ['rea-mcp', 'playwright'] }
     ];
 
     let hunters = [
@@ -594,6 +596,17 @@
         linesActive: ['Cek reminder H-1!', 'Auto-update lomba', 'Sync jadwal harian'],
         linesStandby: ['Pantau kalender · 0 tok'],
         svg: `<svg viewBox="0 0 36 36" width="34" height="34"><circle cx="18" cy="18" r="16" fill="#172554"/><path d="M9 28c1.5-6 4.5-8 9-8s7.5 2 9 8" fill="#2563eb"/><circle cx="18" cy="14" r="5" fill="#dbeafe"/><path d="M11 13c2-5 12-5 14 0z" fill="#3b82f6"/></svg>`
+      },
+      {
+        id: 'freed', name: 'Freed', role: 'Reverse Engineering (REA), Scraping & Breakdown',
+        skill: 'freed', mode: 'research', color: '#22c55e',
+        zone: 'Upper Balcony Archive',
+        home: { x: 64, y: 26 }, war: { x: 42, y: 50 }, pos: { x: 64, y: 26 }, paused: false,
+        folder: '~/dungeons/re-scraping', mcps: ['rea-mcp', 'playwright', 'github'],
+        refs: ['rea-reverse-engineering.md', 'web-scraping-pipeline.md'],
+        linesActive: ['Bongkar sistem!', 'Crawl4AI + REA OK', 'Pipeline rapi siap'],
+        linesStandby: ['Archive idle · 0 tok'],
+        svg: `<svg viewBox="0 0 36 36" width="34" height="34"><circle cx="18" cy="18" r="16" fill="#450a0a"/><path d="M9 28c1.5-6 4.5-8 9-8s7.5 2 9 8" fill="#991b1b"/><circle cx="18" cy="14" r="5" fill="#fde68a"/><path d="M11 14c1-6 13-6 14 0l-2-3-5 1-5-1z" fill="#22c55e"/></svg>`
       }
     ];
 

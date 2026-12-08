@@ -1,5 +1,5 @@
 {
-  "version": "3.1.0",
+  "version": "3.4.0",
   "guildName": "Fairy Tail",
   "controlPlane": {
     "repo": "Aji1412/my-ai-guild",
@@ -12,77 +12,137 @@
   },
   "mcpAccessPolicy": {
     "github": {
-      "allowedMembers": ["makarov", "erza", "jellal", "wendy", "gray", "juvia"],
+      "allowedMembers": [
+        "makarov",
+        "erza",
+        "jellal",
+        "wendy",
+        "gray",
+        "juvia"
+      ],
       "mode": "all",
       "purpose": "Repo sync, PR, issues, and CI"
     },
     "blender-mcp": {
-      "allowedMembers": ["gray"],
+      "allowedMembers": [
+        "gray"
+      ],
       "mode": "blender",
       "purpose": "Direct 3D scene manipulation and 24fps animation in local Blender"
     },
     "unity-mcp": {
-      "allowedMembers": ["jellal"],
+      "allowedMembers": [
+        "jellal"
+      ],
       "mode": "code",
       "purpose": "Inspect Unity scene hierarchy, prefabs, and Console logs on local PC"
     },
     "playwright": {
-      "allowedMembers": ["erza", "jellal"],
+      "allowedMembers": [
+        "erza",
+        "jellal",
+        "freed"
+      ],
       "mode": "design",
       "purpose": "Visual UI/UX QA, responsive desktop/mobile audit, and console checks"
     },
     "gcalendar": {
-      "allowedMembers": ["juvia"],
+      "allowedMembers": [
+        "juvia"
+      ],
       "mode": "assistant",
       "purpose": "Competition deadline sync and automatic H-1 reminders"
     },
     "custom-mcp": {
-      "allowedMembers": ["jellal"],
+      "allowedMembers": [
+        "jellal"
+      ],
       "mode": "code",
       "purpose": "Blueprint-backed custom MCP servers (Rust/Python/TS) built inside Dungeon repos"
+    },
+    "rea-mcp": {
+      "allowedMembers": [
+        "freed"
+      ],
+      "mode": "research",
+      "purpose": "Authorized reverse engineering (JS/Electron/HAR/binaries) via morluto/rea"
     }
   },
   "modes": {
     "all": {
       "label": "Semua Anggota (Fairy Tail)",
       "estimatedBootTokens": 1850,
-      "activeMcps": ["github"]
+      "activeMcps": [
+        "github"
+      ]
     },
     "design": {
       "label": "Mode Erza (UI/UX)",
       "estimatedBootTokens": 850,
-      "activeMcps": ["playwright", "github"]
+      "activeMcps": [
+        "playwright",
+        "github"
+      ]
     },
     "code": {
       "label": "Mode Jellal (Code/Rust/Unity)",
       "estimatedBootTokens": 1050,
-      "activeMcps": ["unity-mcp", "github", "custom-mcp"]
+      "activeMcps": [
+        "unity-mcp",
+        "github",
+        "custom-mcp"
+      ]
     },
     "story": {
       "label": "Mode Wendy (Story & Video AI)",
       "estimatedBootTokens": 800,
-      "activeMcps": ["github"]
+      "activeMcps": [
+        "github"
+      ]
     },
     "blender": {
       "label": "Mode Gray (3D Blender)",
       "estimatedBootTokens": 950,
-      "activeMcps": ["blender-mcp", "filesystem"]
+      "activeMcps": [
+        "blender-mcp",
+        "filesystem"
+      ]
     },
     "assistant": {
       "label": "Mode Juvia (Lomba & Harian)",
       "estimatedBootTokens": 780,
-      "activeMcps": ["gcalendar", "github"]
+      "activeMcps": [
+        "gcalendar",
+        "github"
+      ]
+    },
+    "research": {
+      "label": "Mode Freed (RE & Scraping)",
+      "estimatedBootTokens": 980,
+      "activeMcps": [
+        "rea-mcp",
+        "playwright",
+        "github"
+      ]
     }
   },
   "members": [
     {
       "id": "makarov",
       "name": "Makarov",
-      "role": "Ketua Guild — Analisis, SOP Routing, Skill/MCP Architect, PRD, ASD-STE100",
+      "role": "Ketua Guild \u2014 Analisis, SOP Routing, Skill/MCP Architect, PRD, ASD-STE100",
       "skill": "makarov",
       "mode": "all",
-      "dungeons": [{ "name": "Fairy Tail Control Plane", "local": "~/fairy-tail-guild", "cloud": "Aji1412/my-ai-guild" }],
-      "mcps": ["github"]
+      "dungeons": [
+        {
+          "name": "Fairy Tail Control Plane",
+          "local": "~/fairy-tail-guild",
+          "cloud": "Aji1412/my-ai-guild"
+        }
+      ],
+      "mcps": [
+        "github"
+      ]
     },
     {
       "id": "erza",
@@ -90,46 +150,110 @@
       "role": "Designer UI/UX Anti-Slop",
       "skill": "erza",
       "mode": "design",
-      "dungeons": [{ "name": "UI/UX & Web Design", "local": "~/dungeons/web-uiux", "cloud": "Aji1412/dungeon-web-uiux" }],
-      "mcps": ["playwright", "github"]
+      "dungeons": [
+        {
+          "name": "UI/UX & Web Design",
+          "local": "~/dungeons/web-uiux",
+          "cloud": "Aji1412/dungeon-web-uiux"
+        }
+      ],
+      "mcps": [
+        "playwright",
+        "github"
+      ]
     },
     {
       "id": "jellal",
       "name": "Jellal",
-      "role": "Programmer — Web, Backend, Java, Rust, Game, Unity, XR & Custom MCP",
+      "role": "Programmer \u2014 Web, Backend, Java, Rust, Game, Unity, XR & Custom MCP",
       "skill": "jellal",
       "mode": "code",
-      "dungeons": [{ "name": "Code, Java, Rust & Game-XR", "local": "~/dungeons/code-game", "cloud": "Aji1412/dungeon-code-game" }],
-      "mcps": ["unity-mcp", "github", "custom-mcp"],
+      "dungeons": [
+        {
+          "name": "Code, Java, Rust & Game-XR",
+          "local": "~/dungeons/code-game",
+          "cloud": "Aji1412/dungeon-code-game"
+        }
+      ],
+      "mcps": [
+        "unity-mcp",
+        "github",
+        "custom-mcp"
+      ],
       "manualBoundary": "Spatial Audio Mono 3D + Ambisonics WAV"
     },
     {
       "id": "wendy",
       "name": "Wendy",
-      "role": "Storyteller — Cerita, Lore & Prompt Video AI",
+      "role": "Storyteller \u2014 Cerita, Lore & Prompt Video AI",
       "skill": "wendy",
       "mode": "story",
-      "dungeons": [{ "name": "Story & AI Video Pre-Prod", "local": "~/dungeons/story-video", "cloud": "Aji1412/dungeon-story-video" }],
-      "mcps": ["github"]
+      "dungeons": [
+        {
+          "name": "Story & AI Video Pre-Prod",
+          "local": "~/dungeons/story-video",
+          "cloud": "Aji1412/dungeon-story-video"
+        }
+      ],
+      "mcps": [
+        "github"
+      ]
     },
     {
       "id": "gray",
       "name": "Gray",
-      "role": "3D Blender — Modeling, NPR AgX, 24fps & DAW Handoff",
+      "role": "3D Blender \u2014 Modeling, NPR AgX, 24fps & DAW Handoff",
       "skill": "gray",
       "mode": "blender",
-      "dungeons": [{ "name": "Blender 3D & Animation", "local": "~/dungeons/blender-shorts", "cloud": "Aji1412/dungeon-blender-shorts" }],
-      "mcps": ["blender-mcp", "filesystem"],
+      "dungeons": [
+        {
+          "name": "Blender 3D & Animation",
+          "local": "~/dungeons/blender-shorts",
+          "cloud": "Aji1412/dungeon-blender-shorts"
+        }
+      ],
+      "mcps": [
+        "blender-mcp",
+        "filesystem"
+      ],
       "manualBoundary": "DAW Mastering 48kHz/24-bit WAV"
     },
     {
       "id": "juvia",
       "name": "Juvia",
-      "role": "Asisten Pribadi — Auto-Update Lomba, Reminder H-1 & Harian",
+      "role": "Asisten Pribadi \u2014 Auto-Update Lomba, Reminder H-1 & Harian",
       "skill": "juvia",
       "mode": "assistant",
-      "dungeons": [{ "name": "Schedule & Competitions", "local": "~/fairy-tail-guild/schedule", "cloud": "Aji1412/my-ai-guild" }],
-      "mcps": ["gcalendar", "github"]
+      "dungeons": [
+        {
+          "name": "Schedule & Competitions",
+          "local": "~/fairy-tail-guild/schedule",
+          "cloud": "Aji1412/my-ai-guild"
+        }
+      ],
+      "mcps": [
+        "gcalendar",
+        "github"
+      ]
+    },
+    {
+      "id": "freed",
+      "name": "Freed",
+      "role": "Reverse Engineering (REA), Web Scraping & Pipeline Breakdown",
+      "skill": "freed",
+      "mode": "research",
+      "dungeons": [
+        {
+          "name": "Reverse Engineering & Scraping",
+          "local": "~/dungeons/re-scraping",
+          "cloud": "Aji1412/dungeon-re-scraping"
+        }
+      ],
+      "mcps": [
+        "rea-mcp",
+        "playwright",
+        "github"
+      ]
     }
   ]
 }

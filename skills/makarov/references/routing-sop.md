@@ -6,6 +6,7 @@
 - **Storytelling, Lore, Emotional Beat, AI Video Prompts** -> `wendy` -> handoff to `gray` via `shared/lore_hub.md` + `SHOT_LIST_TEMPLATE.csv`.
 - **3D Blender, NPR AgX, 24fps, DAW Handoff** -> `gray` -> handoff `.glb` to `jellal` or `reaper_markers.csv` to **Bos (Manual DAW)**.
 - **Competition Tracking, H-1 Reminders, Daily Assistant** -> `juvia` -> update `schedule/competitions.json` + `.ics` / calendar.
+- **Reverse Engineering (REA), Web Scraping, Pipeline Breakdown** -> `freed` -> handoff structured spec to `erza` / `jellal` / `gray`.
 
 ## Handoff Rule
 Never pass raw long chat logs between members. Always pass a structured contract file (`PRD`, `brand_tokens.json`, `lore_hub.md`, `SHOT_LIST_TEMPLATE.csv`, or `STATE.md`).
