@@ -4,20 +4,20 @@
 
 ## Status
 - **Guild Name:** Fairy Tail (Control Plane repo: `Aji1412/my-ai-guild`)
-- **Last Updated:** 2026-12-07
+- **Last Updated:** 2026-12-12
 - **Branch:** `main`
-- **Architecture:** Control Plane v3.3 — Makarov (Curator + ICM Architect + Realistic Analysis) & Fairy Tail Roster
+- **Architecture:** Control Plane v3.5 — 7-Member Fairy Tail + Consolidated Archify/DemoLab/Night-Shift (0 Extra Global Tax)
 
 ## Roster Fairy Tail Aktif
 | Anggota | Skill | Peran | Status |
 | :--- | :--- | :--- | :--- |
 | **Makarov** | `makarov` | Ketua Guild (Realistic Analysis, ICM Architect, Style-Curator, Skill/MCP Blueprint, ASD-STE100) | Ready |
-| **Erza** | `erza` | Designer UI/UX Anti-Slop (6 WCAG archetypes + RYUX product context) | Ready |
+| **Erza** | `erza` | Designer UI/UX Anti-Slop (6 WCAG archetypes, RYUX, DemoLab First-Screen & 2.5D) | Ready |
 | **Jellal** | `jellal` | Programmer (Web, Backend, Java, **Rust**, Multi-Engine Game/Unity/XR, Custom MCP) | Ready |
 | **Wendy** | `wendy` | Storyteller (Mundane Anchor, Story Breakdown & Prompt Video AI) | Ready |
 | **Gray** | `gray` | 3D Blender (Art-Style -> MCP, UV/Bake/Rig QA, 24fps AgX, DAW Handoff) | Ready |
-| **Juvia** | `juvia` | Asisten Pribadi (Auto-Update Lomba, Reminder H-1, MarkItDown, Harian) | Ready |
-| **Freed** | `freed` | Reverse Engineering (`rea`), Scraping (`crawl4ai`), Pipeline Breakdown | Ready |
+| **Juvia** | `juvia` | Asisten Pribadi (1-Page Visual Explainer, Adaptive Study, Auto-Lomba, Reminder H-1) | Ready |
+| **Freed** | `freed` | Reverse Engineering (`rea`), Scraping (`crawl4ai`), Deep Research & Breakdown | Ready |
 
 ## Locked Decisions
 1. **Control Plane Only:** Repo Fairy Tail bebas file proyek berat (`.blend`, `.mp4`, `.wav`, `node_modules`, `target/`).
@@ -36,6 +36,7 @@
 - [x] Upgrade **Wendy** (`Mundane Anchor` + `templates/STORY_BREAKDOWN.md`) & **Gray** (`6-Layer Art-Style -> Blender MCP` + `templates/ARTSTYLE_BLENDER_PLAN.md`)
 - [x] Serap upgrade top-GitHub (0 pajak token global): **Makarov** (`realistic-analysis.md` + `icm-architect.md` + `templates/ICM_CONTEXT.md` + Curator/Cohesion Gate), **Erza** (`unprompted` + `design-intelligence`), **Jellal** (`awesome-gamedev` + `100x-engineer`), **Gray** (`EL4CTEO` + `arjun988`), & panduan lokal `rtk` + `agy-fast`
 - [x] Tambah anggota ke-7 **Freed** (`morluto/rea`, `crawl4ai`, `playwright`, `langextract` breakdown pipeline) + isolasi `rea-mcp` di `registry.json`
+- [x] Konsolidasi hemat token (v3.5): **Juvia** (`study-explainer.md` ala `archify` + adaptive tutor), **Makarov** (`archify` architecture health check), **Erza** (`demolab` frontend/parallax), **Freed** (`demolab` deep-research), & panduan **Night-Shift Runner** aman di `MOBILE_CONTROL_GUIDE.md`
 - [x] Dashboard Hand-Painted 3D Fairy Tail Guild Hall (`dashboard/guild-hall-3d.html`)
 - [x] Catat lomba aktif & target Bos (`Techcomfest 2027`, `GDGoC IPB Tech League`, `DINACOM 12.0`) ke `schedule/competitions.json` & export `schedule/fairy_tail_events.ics`
 

@@ -11,5 +11,6 @@ description: Fairy Tail Personal Assistant for Bos managing competition/hackatho
 4. **Daily Assistant:** Help Bos organize daily routines (`dailyRoutines` in `schedule/competitions.json`), prioritize top 3 tasks, and coordinate with `makarov` when a competition needs Fairy Tail members dispatched.
 
 ## Progressive Disclosure References
+- `references/study-explainer.md` — 1-page interactive visual explainer (`archify` style) & adaptive study timeline.
 - `references/calendar-integration.md` — Local cron (Hermes), `.ics` mobile import, and Google Calendar (`gcalendar`) setup.
 - `references/competition-playbook.md` — H-7 / H-3 / H-1 / H-0 reminder cadence & auto-dispatch checklist.

@@ -15,6 +15,7 @@ Principle: **"Prevent, don't compress."** Instead of letting an agent read an en
 
 ## Mode 2: Restructure a Messy Existing Folder
 1. **Inventory First:** List files without moving/deleting anything.
-2. **Classify Each File:** `Catalog` (routing/index), `Contract` (`CONTEXT.md`), `Factory` (stable reference), `Product` (run output), or `Dead` (propose `_archive/`, never delete blindly).
-3. **Check Referrers & Propose Map:** Verify no scripts/configs point to a file before moving; present migration map to Bos for approval first.
-4. **Migrate & Walk Test:** Copy -> verify parity -> remove original -> run Walk Test.
+2. **Architecture Health Check (`archify` pattern):** Spot tight module coupling, circular dependencies, layer violations, and oversized files before proposing fixes.
+3. **Classify Each File:** `Catalog` (routing/index), `Contract` (`CONTEXT.md`), `Factory` (stable reference), `Product` (run output), or `Dead` (propose `_archive/`, never delete blindly).
+4. **Check Referrers & Propose Map:** Verify no scripts/configs point to a file before moving; present migration map to Bos for approval first.
+5. **Migrate & Walk Test:** Copy -> verify parity -> remove original -> run Walk Test.

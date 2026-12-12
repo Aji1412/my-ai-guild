@@ -11,6 +11,7 @@ Synthesized from `mocasus/unprompted` (anti-slop filter & WCAG archetypes) and `
 - **Direction Resolution:** Obey existing `shared/brand_tokens.json` / `DESIGN.md` strictly. On greenfield projects without a design system, choose 1 deliberate visual archetype instead of generic purple SaaS gradients:
   - `atelier` (warm editorial craft) | `ledger` (high-trust dense data/finance) | `press` (sharp typographic publication) | `instrument` (precision dark tool/IDE) | `nordic` (calm airy minimalism) | `brutalist` (high-contrast raw grid).
 - **Honest Copywriting:** Plain, concrete microcopy and actionable error messages. Ban AI buzzwords ("revolutionary", "unleash", "seamless"), fake urgency, and raw emojis used as UI icons (use crisp inline SVG icons).
+- **First-Screen Focus & Chrome Restraint (`demolab`):** Commit to 1 unmistakable visual point of view, open the first screen directly with the product's core purpose, and let typography/proportion/imagery carry the UI instead of decorative borders/cards. For narrative/competition microsites, consider scroll-driven multi-plane 2.5D parallax (`nano-banana-parallax` style).
 - **Typography & Color:** Strong scale contrast, tight display tracking, readable `55–70ch` line length, 1 dominant canvas + 1 crisp accent, minimum WCAG 2.2 AA contrast (`4.5:1` normal text, `3:1` UI controls).
 
 ## 3. Mandatory Resilience States & QA Gate

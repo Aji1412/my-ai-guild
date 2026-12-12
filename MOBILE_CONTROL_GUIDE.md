@@ -21,6 +21,10 @@ Panduan cepat mengendalikan markas **Fairy Tail** dari HP via Antigravity Cloud 
 - Jika plugin **Google Calendar** (`gcalendar`) diaktifkan di Antigravity, Juvia bisa langsung membuat event + alarm **H-1 (24 jam sebelum deadline)** ke kalender HP Bos.
 - Alternatif 0-plugin: import `schedule/fairy_tail_events.ics` sekali klik ke Google Calendar / Apple Calendar di HP.
 
-## 3. Aturan Emas Mobile Ops
-- **Satu misi, satu anggota Fairy Tail:** `makarov`, `erza`, `jellal`, `wendy`, `gray`, atau `juvia`.
+## 3. Night-Shift Automation (Overnight Ideas, Scripts & 3D Prep)
+- **Jalur Cloud Resmi:** Gunakan fitur **`Automations`** atau **`/goal`** bawaan Antigravity untuk tugas malam yang terukur.
+- **Jalur PC Lokal (`sleepytoken`):** Boleh dijalankan di PC lokal untuk menyuruh **`wendy`** (kumpulkan ide & shot list), **`gray`** (tulis script `bpy` prosedural), atau **`jellal`** (side-project) memakai **model lokal (Ollama) atau API key resmi** milikmu. **Dilarang** mengekstrak OAuth token Antigravity di luar runtime resmi.
+
+## 4. Aturan Emas Mobile Ops
+- **Satu misi, satu anggota Fairy Tail:** `makarov`, `erza`, `jellal`, `wendy`, `gray`, `juvia`, atau `freed`.
 - **Tutup sesi:** Akhiri dengan `"Update STATE.md dan push ke main"`.

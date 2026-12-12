@@ -16,3 +16,9 @@
    - Code / API / Game rebuild -> **`jellal`**
    - 3D shader/asset findings -> **`gray`**
    - Competition rules/deadlines -> **`juvia`**
+
+## 3. Parallel Deep-Research Track (`demolab/deep-research` Pattern)
+For broad technical or market investigations:
+1. Run 1 quick orientation search to map the landscape.
+2. Decompose into **3–5 non-overlapping sub-questions** and dispatch concurrent `research` subagents (cap at 8–12 searches per track).
+3. Synthesize findings into `02_breakdown/` with exact URLs/sources and zero speculation.
