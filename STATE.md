@@ -39,6 +39,7 @@
 - [x] Konsolidasi hemat token (v3.5): **Juvia** (`study-explainer.md` ala `archify` + adaptive tutor), **Makarov** (`archify` architecture health check), **Erza** (`demolab` frontend/parallax), **Freed** (`demolab` deep-research), & panduan **Night-Shift Runner** aman di `MOBILE_CONTROL_GUIDE.md`
 - [x] Serap protokol ide anti-klise **`mankidev/antialgorithm`** ke **Makarov** (`skills/makarov/references/antialgorithm-ideation.md` + `scripts/makarov/idea_seed.py`)
 - [x] Protokol animasi rig MCP & **AI Video Mocap** untuk **Gray** (`skills/gray/references/ai-mocap-retarget.md` + `templates/MOCAP_RETARGET_SPEC.md`, guard Blender 5.x Slotted Actions, lisensi tool, opsi `baku`)
+- [x] Pipeline modular **5-Gerbang** lintas anggota (`templates/PIPELINE_PROTOCOL.md` + tautan di `skills/makarov/references/routing-sop.md`)
 - [x] Dashboard Hand-Painted 3D Fairy Tail Guild Hall (`dashboard/guild-hall-3d.html`)
 - [x] Catat lomba aktif & target Bos (`Techcomfest 2027`, `GDGoC IPB Tech League`, `DINACOM 12.0`) ke `schedule/competitions.json` & export `schedule/fairy_tail_events.ics`
 

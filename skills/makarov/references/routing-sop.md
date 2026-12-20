@@ -9,4 +9,4 @@
 - **Reverse Engineering (REA), Web Scraping, Pipeline Breakdown** -> `freed` -> handoff structured spec to `erza` / `jellal` / `gray`.
 
 ## Handoff Rule
-Never pass raw long chat logs between members. Always pass a structured contract file (`PRD`, `brand_tokens.json`, `lore_hub.md`, `SHOT_LIST_TEMPLATE.csv`, or `STATE.md`).
+Never pass raw long chat logs between members. Always pass a structured contract file (`PRD`, `brand_tokens.json`, `lore_hub.md`, `SHOT_LIST_TEMPLATE.csv`, `MOCAP_RETARGET_SPEC.md`, `templates/PIPELINE_PROTOCOL.md` 5-gate `CONTEXT.md`, or `STATE.md`).
