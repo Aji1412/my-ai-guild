@@ -6,7 +6,7 @@
 - **Guild Name:** Fairy Tail (Control Plane repo: `Aji1412/my-ai-guild`)
 - **Last Updated:** 2026-12-19
 - **Branch:** `main`
-- **Architecture:** Control Plane v3.6 — 7-Member Fairy Tail + Anti-Algorithm Ideation Protocol
+- **Architecture:** Control Plane v3.7 — 7-Member Fairy Tail + Anti-Algorithm Ideation + Gray Mocap/Rig MCP Protocol
 
 ## Roster Fairy Tail Aktif
 | Anggota | Skill | Peran | Status |
@@ -38,6 +38,7 @@
 - [x] Tambah anggota ke-7 **Freed** (`morluto/rea`, `crawl4ai`, `playwright`, `langextract` breakdown pipeline) + isolasi `rea-mcp` di `registry.json`
 - [x] Konsolidasi hemat token (v3.5): **Juvia** (`study-explainer.md` ala `archify` + adaptive tutor), **Makarov** (`archify` architecture health check), **Erza** (`demolab` frontend/parallax), **Freed** (`demolab` deep-research), & panduan **Night-Shift Runner** aman di `MOBILE_CONTROL_GUIDE.md`
 - [x] Serap protokol ide anti-klise **`mankidev/antialgorithm`** ke **Makarov** (`skills/makarov/references/antialgorithm-ideation.md` + `scripts/makarov/idea_seed.py`)
+- [x] Protokol animasi rig MCP & **AI Video Mocap** untuk **Gray** (`skills/gray/references/ai-mocap-retarget.md` + `templates/MOCAP_RETARGET_SPEC.md`, guard Blender 5.x Slotted Actions, lisensi tool, opsi `baku`)
 - [x] Dashboard Hand-Painted 3D Fairy Tail Guild Hall (`dashboard/guild-hall-3d.html`)
 - [x] Catat lomba aktif & target Bos (`Techcomfest 2027`, `GDGoC IPB Tech League`, `DINACOM 12.0`) ke `schedule/competitions.json` & export `schedule/fairy_tail_events.ics`
 
