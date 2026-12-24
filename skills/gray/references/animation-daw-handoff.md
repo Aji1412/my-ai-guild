@@ -1,6 +1,7 @@
 # Gray — 24fps Animation & Manual DAW Handoff
 
 - Block key poses stepped first (from Wendy's `templates/SHOT_LIST_TEMPLATE.csv`), verify silhouettes, then spline.
+- Before running export, verify timeline markers use valid `[FOLEY]`, `[SFX]`, `[AMB]`, `[BGM]`, or `[VO]` tags for the shot.
 - Export markers & optional burn-in proxy:
   ```bash
   blender -b shot.blend -P scripts/blender/export_sound_handoff.py -- --out ./handoff --expected-fps 24 --playblast

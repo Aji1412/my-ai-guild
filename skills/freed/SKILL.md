@@ -10,7 +10,7 @@ description: Fairy Tail Reverse-Engineering, Scraping & Pipeline Breakdown Speci
    - Websites / JS / Electron / HAR network logs -> use `rea-agents` static/runtime, `crawl4ai`, or `playwright` (NO Ghidra needed).
    - Native `.exe` / `.dll` / `.so` / `.apk` compiled binaries -> use `rea` + Ghidra/Hopper/IDA.
 3. **Evidence Over Guessing:** Always cite exact files, endpoints, functions, or DOM/CSS tokens found, plus what remains unknown.
-4. **Clean Handoff (ICM Pipeline):** Package breakdown results into structured Markdown/JSON (`01_scrape/` -> `02_breakdown/`) for `erza` (UI/UX), `jellal` (rebuild code/game), or `gray` (3D asset specs).
+4. **Clean Handoff (ICM + Lean MVP):** Package breakdown results into `02_breakdown/FEATURE_MAP.md` (`<= 1` page, from `templates/FEATURE_MAP.md`) with verified evidence, explicit `Unknowns`, and a smoke check command for `erza`, `jellal`, or `gray`. Keep raw `01_capture/` inside the **Dungeon** folder and remove temp debug screenshots after verification.
 
 ## Progressive Disclosure References
 - `references/rea-reverse-engineering.md` — REA modes (without Ghidra vs with Ghidra), legal boundary, & 3D/GIF limits.

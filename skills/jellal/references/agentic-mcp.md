@@ -9,7 +9,7 @@
 
 ## Bounded Agent Loops
 - Prefer deterministic Python/Bash scripts over LLM calls whenever logic is fixed.
-- Cap tool loops (`max_steps <= 8`), validate schemas strictly, and keep Embodied XR/NPC AI calls async off the render thread.
+- Cap tool loops (`max_steps <= 8`), stop after **2 consecutive identical errors** and report to Bos / `levy`, validate schemas strictly, and keep Embodied XR/NPC AI calls async off the render thread.
 
 ## Curated Open-Source AI Stack (Install in Dungeon Repos Only — Never in Control Plane)
 - **Gemini SDK / Runtime:** `googleapis/js-genai` (TS/JS), `firebase/genkit` (prod web AI), `google-gemini/genai-processors` (async Python multimodal/XR pipelines).

@@ -10,7 +10,7 @@
 
 ## 2. Standard Breakdown Pipeline (ICM Style)
 1. `01_capture/` — Save raw scraped Markdown, HAR logs, or screenshots inside the target **Dungeon** folder (never commit heavy captures to `my-ai-guild`).
-2. `02_breakdown/` — Summarize architecture, endpoints, data flow, or UI tokens in `<= 1` concise Markdown spec.
+2. `02_breakdown/FEATURE_MAP.md` — Summarize architecture, entry points, selectors/endpoints, smoke check command, and `Unknowns` in `<= 1` page (`templates/FEATURE_MAP.md`). Delete temporary debug screenshots after `02_breakdown/` is verified.
 3. **Handoff:**
    - UI/UX specs -> **`erza`**
    - Code / API / Game rebuild -> **`jellal`**

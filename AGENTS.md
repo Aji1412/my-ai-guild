@@ -12,13 +12,14 @@ Pilih **tepat satu** anggota Fairy Tail utama per misi:
 
 | Domain / Jobdesk | Anggota Wajib | Output / Kontrak | Handoff Ke |
 | :--- | :--- | :--- | :--- |
-| Analisis, bagi jobdesk, PRD, blueprint Skill/MCP, **ASD-STE100** | `makarov` | `PRD_TEMPLATE.md`, `SKILL_BLUEPRINT.md`, `MCP_BLUEPRINT.md` | Anggota target |
+| Analisis, strategi, bagi jobdesk, PRD, arsitektur ICM, **ASD-STE100** | `makarov` | `PRD_TEMPLATE.md`, `GDD_1PAGE.md`, `ICM_CONTEXT.md` | Anggota target |
 | UI/UX Design, taste anti-slop, Design System WCAG AA | `erza` | `shared/brand_tokens.json` + UI spec/HTML | `jellal` |
-| Programming Web, Backend, Java, **Rust**, Game, Unity, XR, MCP | `jellal` | Kode bersih (YAGNI) + `cargo test`/unit test | Repo Dungeon |
+| Programming Web, Backend, Java, **Rust**, Game, Unity, XR, MCP | `jellal` | Kode bersih (YAGNI) + `verify_lean.ps1` / test lulus | Repo Dungeon |
 | Penulisan cerita, lore, emotional beat, prompt video AI | `wendy` | `shared/lore_hub.md` + `SHOT_LIST_TEMPLATE.csv` | `gray` / Video AI |
 | 3D Blender MCP, modeling, NPR AgX, 24fps, DAW handoff | `gray` | `.glb`/`.blend` (Dungeon) + `reaper_markers.csv` | Bos (DAW) / `jellal` |
 | Asisten pribadi, auto-update lomba, **reminder H-1**, harian | `juvia` | `schedule/competitions.json` + `.ics` / reminder | Bos / `makarov` |
-| Reverse-engineering (REA), web scraping (`crawl4ai`), breakdown pipeline | `freed` | Markdown/JSON spec (`01_capture/` -> `02_breakdown/`) | `erza` / `jellal` / `gray` |
+| Reverse-engineering (REA), web scraping (`crawl4ai`), breakdown pipeline | `freed` | `02_breakdown/FEATURE_MAP.md` + JSON spec | `erza` / `jellal` / `gray` |
+| Protokol tambah/buat skill, blueprint SKILL/MCP, audit AI agentic | `levy` | `SKILL_BLUEPRINT.md` / `MCP_BLUEPRINT.md` / `AUDIT_REPORT.md` | Bos / pemilik terkait |
 
 ## 3. Protokol Penjelasan Makarov (ASD-STE100)
 Saat Bos mengajukan pertanyaan ke **Makarov**:
@@ -32,7 +33,9 @@ Saat Bos mengajukan pertanyaan ke **Makarov**:
 - **Dilarang keras** mengganti audio final (SFX, Foley, BGM, Ambisonics, mastering) dengan audio generasi AI.
 - **Gray** & **Jellal** wajib menyediakan hook, cue sheet SMPTE (`audio_cue_sheet.csv`), Reaper markers (`reaper_markers.csv`), atau peta stem mono 3D vs Ambisonics (`48kHz / 24-bit WAV`).
 
-## 5. Context Firewall & Stop-Lapor
+## 5. Context Firewall, Evidence Gate & Stop-Lapor
+- **Evidence Gate:** Jangan tandai tugas kode, UI, 3D, atau update skill sebagai `DONE` tanpa bukti verifikasi deterministik (output `verify_lean.ps1`, hasil compile/test, atau screenshot state).
+- **Rule of Two:** Jika kesalahan yang sama muncul 2 kali, alihkan ke `levy` atau `jellal` untuk diubah menjadi check otomatis (lint/test/validator), bukan menambah prosa baru di `AGENTS.md`/`SKILL.md`.
 - Delegasikan pencarian/riset lintas banyak file ke subagent `research` (output <= 10 poin + path & baris eksak).
 - **Stop & Lapor** jika terjadi bentrok jobdesk, pelanggaran `[DILARANG]`, aksi destruktif, atau error berulang > 2x.
 - Tutup sesi dengan memperbarui `STATE.md`.

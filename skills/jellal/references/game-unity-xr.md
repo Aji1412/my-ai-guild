@@ -3,9 +3,9 @@
 Incorporates selective multi-engine workflow practices from `gamedev-skills/awesome-gamedev-agent-skills` (load ONLY the target engine's conventions per Dungeon).
 
 ## 1. Engine Router (Pick One per Dungeon)
-- **Unity (C#):** `ScriptableObject` for tunable stats/audio IDs, zero `GC.Alloc` in `Update()`/`FixedUpdate()`, object pooling, `Action<string>` audio hooks, WebGL Brotli build.
-- **Three.js / WebGL / WebXR (`@react-three/xr`):** Instanced meshes, Draco + KTX2/WebP `.glb` from `gray`, draw calls `< 120`, async AI calls off the render loop.
-- **Bevy (Rust ECS):** Pure data components + narrow query systems, fixed timestep (`FixedUpdate`) for physics/movement, zero `unwrap()` in game loops.
+- **Unity (C#):** `ScriptableObject` for tunable stats/audio IDs, zero `GC.Alloc` in `Update()`/`FixedUpdate()`, object pooling, `Action<string>` audio hooks, WebGL Brotli build. Gate: compile bebas error CS + cek build target.
+- **Three.js / WebGL / WebXR (`@react-three/xr`):** Instanced meshes, Draco + KTX2/WebP `.glb` from `gray`, draw calls `< 120`, async AI calls off the render loop. Gate: `node --check` + smoke check Playwright bila pakai browser.
+- **Bevy (Rust ECS):** Pure data components + narrow query systems, fixed timestep (`FixedUpdate`) for physics/movement, zero `unwrap()` in game loops. Gate: Cargo QA Gate (`fmt`, `clippy -D warnings`, `test`).
 - **Godot (GDScript / C#):** Signal-driven decoupling, autoloads only for global state/audio bus, clean scene instancing.
 
 ## 2. Game Jam Rapid Loop (48h–7d)

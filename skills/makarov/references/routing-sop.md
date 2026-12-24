@@ -6,7 +6,8 @@
 - **Storytelling, Lore, Emotional Beat, AI Video Prompts** -> `wendy` -> handoff to `gray` via `shared/lore_hub.md` + `SHOT_LIST_TEMPLATE.csv`.
 - **3D Blender, NPR AgX, 24fps, DAW Handoff** -> `gray` -> handoff `.glb` to `jellal` or `reaper_markers.csv` to **Bos (Manual DAW)**.
 - **Competition Tracking, H-1 Reminders, Daily Assistant** -> `juvia` -> update `schedule/competitions.json` + `.ics` / calendar.
-- **Reverse Engineering (REA), Web Scraping, Pipeline Breakdown** -> `freed` -> handoff structured spec to `erza` / `jellal` / `gray`.
+- **Reverse Engineering (REA), Web Scraping, Pipeline Breakdown** -> `freed` -> handoff `02_breakdown/FEATURE_MAP.md` to `erza` / `jellal` / `gray`.
+- **Add/Create Skill, SKILL/MCP Blueprint, Agentic Audit (Skills, MCP, Pipeline, Workflow)** -> `levy` -> handoff `SKILL_BLUEPRINT.md`, `MCP_BLUEPRINT.md`, or `AUDIT_REPORT.md` to Bos / owner.
 
 ## Handoff Rule
-Never pass raw long chat logs between members. Always pass a structured contract file (`PRD`, `brand_tokens.json`, `lore_hub.md`, `SHOT_LIST_TEMPLATE.csv`, `MOCAP_RETARGET_SPEC.md`, `templates/PIPELINE_PROTOCOL.md` 5-gate `CONTEXT.md`, or `STATE.md`).
+Never pass raw long chat logs between members. Always pass a structured contract file (`PRD`, `FEATURE_MAP.md`, `brand_tokens.json`, `lore_hub.md`, `SHOT_LIST_TEMPLATE.csv`, `MOCAP_RETARGET_SPEC.md`, `templates/PIPELINE_PROTOCOL.md` 5-gate `CONTEXT.md`, or `STATE.md`).

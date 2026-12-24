@@ -1,5 +1,5 @@
 {
-  "version": "3.4.0",
+  "version": "3.5.0",
   "guildName": "Fairy Tail",
   "controlPlane": {
     "repo": "Aji1412/my-ai-guild",
@@ -18,7 +18,9 @@
         "jellal",
         "wendy",
         "gray",
-        "juvia"
+        "juvia",
+        "freed",
+        "levy"
       ],
       "mode": "all",
       "purpose": "Repo sync, PR, issues, and CI"
@@ -124,13 +126,20 @@
         "playwright",
         "github"
       ]
+    },
+    "audit": {
+      "label": "Mode Levy (Skill Protocol & Agentic Audit)",
+      "estimatedBootTokens": 820,
+      "activeMcps": [
+        "github"
+      ]
     }
   },
   "members": [
     {
       "id": "makarov",
       "name": "Makarov",
-      "role": "Ketua Guild \u2014 Analisis, SOP Routing, Skill/MCP Architect, PRD, ASD-STE100",
+      "role": "Ketua Guild \u2014 Analisis, SOP Routing, ICM Architect, PRD, ASD-STE100",
       "skill": "makarov",
       "mode": "all",
       "dungeons": [
@@ -252,6 +261,24 @@
       "mcps": [
         "rea-mcp",
         "playwright",
+        "github"
+      ]
+    },
+    {
+      "id": "levy",
+      "name": "Levy",
+      "role": "Skillsmith & Agentic Auditor \u2014 Protokol Skill, Blueprint SKILL/MCP & Audit Sistem",
+      "skill": "levy",
+      "mode": "audit",
+      "codeWriteAllowed": false,
+      "dungeons": [
+        {
+          "name": "Fairy Tail Control Plane",
+          "local": "~/fairy-tail-guild",
+          "cloud": "Aji1412/my-ai-guild"
+        }
+      ],
+      "mcps": [
         "github"
       ]
     }

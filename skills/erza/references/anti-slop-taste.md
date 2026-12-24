@@ -18,3 +18,13 @@ Synthesized from `mocasus/unprompted` (anti-slop filter & WCAG archetypes) and `
 - Every real screen covers **`happy`**, **`empty`**, **`loading`**, **`error`**, and **`offline`** (when network-backed) states.
 - Verify keyboard tab order, visible `:focus-visible`, responsive `360px+` mobile layout without overflow, and `prefers-reduced-motion`.
 - **Custom Bos Taste Slot:** Append personal UI/UX principles or reference rules below whenever Bos adds new taste notes.
+
+## 4. Kontrak Verifikasi Otomatis (Handoff ke `jellal` & Playwright)
+Setiap dokumen `UI_SPEC.md` wajib menyertakan **selector/role stabil** (`data-testid` atau `aria-label`) dan kriteria lulus terukur (kontras normal `>= 4.5:1`, kontrol `>= 3:1`, `0` horizontal overflow di `360px`, `:focus-visible`, `prefers-reduced-motion`):
+
+| State | Trigger / Kondisi | Elemen Wajib (`data-testid` / role) | Kriteria Lulus |
+| :--- | :--- | :--- | :--- |
+| `happy` | Data tersedia | `[data-testid="main-list"]` | Konten tampil, 0 overflow `360px` |
+| `empty` | Daftar kosong | `[data-testid="empty-state"]` | Pesan jelas + 1 tombol aksi |
+| `loading` | Request aktif | `[aria-busy="true"]` | Skeleton/indikator tampil, tombol terkunci |
+| `error` | API gagal / offline | `[role="alert"]` | Pesan error nyata + tombol coba lagi |

@@ -15,5 +15,9 @@ Incorporates production pipeline QA checks from `EL4CTEO/blender-skills` (modeli
 - View Transform `AgX` (`Medium High Contrast`).
 - NPR look via `Shader to RGB` -> `ColorRamp` (hue-shifted shadows) + warm key / cool rim silhouette separation.
 
-## 4. Pre-Export QA Gate (Handoff to Jellal)
-- Verify origin pivot at logical base (`0,0,0`), transforms applied, unused data-blocks purged, hero assets `< 15k tris` for standalone XR, and clean `.glb` (Draco/KTX2) or `.fbx` export into the Dungeon repo.
+## 4. Pre-Export QA Gate (Handoff ke Jellal — siap dicek via `qa_check.py`)
+1. Scene terkunci **`24 fps`** dan Color Management **`AgX`**.
+2. Transform `Scale` = `(1, 1, 1)` dan `Rotation` = `(0, 0, 0)` sudah di-apply.
+3. Origin pivot berada di titik dasar logis (`0, 0, 0`), data-block tak terpakai sudah di-purge.
+4. Hero asset **`< 15k tris`** untuk target standalone XR.
+5. Ekspor `.glb` (Draco/KTX2) atau `.fbx` hanya ke folder **Dungeon** + laporkan ringkasan QA (jumlah tris, status scale applied, FPS, path file).

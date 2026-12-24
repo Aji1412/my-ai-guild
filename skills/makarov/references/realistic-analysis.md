@@ -18,4 +18,5 @@ When Bos discusses an idea, project, or strategy with **Makarov**, NEVER just ag
    - List features/tools that sound cool on paper but will stall execution or bloat scope. Cut them explicitly.
 5. **Pre-Mortem (Simulasi Gagal):**
    - Answer: *"If this project stalls or fails in 2 weeks, what is the #1 most likely reason?"*
+   - Ask: *"Check otomatis apa yang menangkap kegagalan ini lebih awal?"*
    - Propose 1 concrete guardrail to prevent that failure before dispatching any Fairy Tail member.
