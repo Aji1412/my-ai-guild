@@ -4,7 +4,7 @@
 
 ## Status
 - **Guild Name:** Fairy Tail (Control Plane repo: `Aji1412/my-ai-guild`)
-- **Last Updated:** 2026-12-24
+- **Last Updated:** 2026-12-27
 - **Branch:** `main`
 - **Architecture:** Control Plane v4.0 — 8-Member Fairy Tail (+ Levy) + Opsi A Lean MVP + 5-Gate Pipeline
 
@@ -44,8 +44,10 @@
 - [x] **Opsi A (Lean MVP) + Agent ke-8 `levy`** (`skills/levy/`, `templates/FEATURE_MAP.md`, `scripts/verify_lean.ps1`, Evidence Gate & Rule of Two di `AGENTS.md`, pemisahan `makarov` vs `levy`, update `freed`/`jellal`/`erza`/`gray`, `registry.json` v3.5.0)
 - [x] Dashboard Hand-Painted 3D Fairy Tail Guild Hall (`dashboard/guild-hall-3d.html`)
 - [x] Catat lomba aktif & target Bos (`Techcomfest 2027`, `GDGoC IPB Tech League`, `DINACOM 12.0`) ke `schedule/competitions.json` & export `schedule/fairy_tail_events.ics`
+- [x] **Borderland Harvest v0.9 Scope Lock & Dungeon Repo** (`projects/borderland-harvest/GDD_v0.9.md`, `V09_MIGRATION_PLAN.md`, `CONTEXT.md`, `audio_cue_sheet.csv`, `reaper_markers.csv`, registrasi `Aji1412/borderland-harvest` di `registry.json` untuk `erza`/`jellal`/`wendy`/`gray`)
 
 ## Next Actions
 1. Fokus ujian & demo tugas (Selasa 8 Des, Kamis 10 Des, Jumat 11 Des 2026), lalu sprint **Techcomfest 2027 UI/UX** (12–17 Des) bersama **Erza**.
 2. Sprint **GDGoC IPB Tech League** (mulai 19 Des, daftar s/d 4 Jan, submit 6 Jan 2027) lalu evaluasi **DINACOM 12.0** (submit 17 Jan 2027).
-3. Opsional: aktifkan `/schedule` Antigravity atau hubungkan plugin Google Calendar (`gcalendar`) untuk push notif H-1 otomatis ke HP.
+3. **Borderland Harvest v0.9:** Clone & buka `Aji1412/borderland-harvest` di Unity Hub (**Unity 6.4**), jalankan menu Bootstrap & commit `.meta` awal, lalu mulai **Gate 02** (`erza` UI spec uGUI + `wendy` event berulang Hari 5–12) & **Gate 04 Sprint 4A** (`jellal` `.asmdef` + EditMode tests).
+4. Opsional: aktifkan `/schedule` Antigravity atau hubungkan plugin Google Calendar (`gcalendar`) untuk push notif H-1 otomatis ke HP.

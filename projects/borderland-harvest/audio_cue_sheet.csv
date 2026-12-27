@@ -1,0 +1,20 @@
+cue_id,category,mixer_bus,stem_format,loop,target_duration_sec,target_lufs,trigger_condition,code_emitter,notes
+BGM_TITLE_DIORAMA,BGM,BGM,48kHz/24-bit WAV Stereo 2D,true,60,-16,Start Screen diorama aktif (sebelum klik Mulai Baru),AudioHookBridge (v0.9 planned),Akustik petik hangat + perkusi kayu santai cozy fantasy
+BGM_COLONY_NORMAL,BGM,BGM,48kHz/24-bit WAV Stereo 2D,true,60,-16,Fase 01-03 saat iklim DIS_NORMAL (Cuaca Stabil Hari 1-4),AudioHookBridge (v0.9 planned),Melodi hangat koloni perbatasan; transisi crossfade 1.5s
+BGM_DISASTER_TENSE,BGM,BGM,48kHz/24-bit WAV Stereo 2D,true,60,-16,Fase 03 saat iklim DIS_WATERDROP atau DIS_HEATWAVE,AudioHookBridge (v0.9 planned),Tempo sedikit naik dengan bass rendah & lapisan angin kering
+BGM_NEGOTIATION_CALM,BGM,BGM,48kHz/24-bit WAV Stereo 2D,true,60,-16,Modal TradeEventModalUI terbuka (InboundVisit / OutboundBazaar),AudioHookBridge (v0.9 planned),Irama ritmis tenang untuk fokus berpikir & membaca sudut pandang
+BGM_NIGHT_COZY,BGM,BGM,48kHz/24-bit WAV Stereo 2D,true,60,-16,Fase NightSleep (21:00 -> 06:00),AudioHookBridge (v0.9 planned),Nuansa malam tenang dengan petikan lembut dan lonceng jauh
+AMB_WATER_WELL,AMB,AMB,48kHz/24-bit WAV Mono 3D,true,30,-22,Emitter spasial aktif di posisi Stone_Well saat simulasi jalan,AudioHookBridge (v0.9 planned),Gemericik air sumur pelan; redam saat DIS_WATERDROP aktif
+AMB_HEAT_WIND,AMB,AMB,48kHz/24-bit WAV Stereo 2D,true,30,-22,Aktif selama iklim DIS_HEATWAVE atau peringatan kemarau,AudioHookBridge (v0.9 planned),Desau angin panas lembut tanpa menutupi narasi atau SFX
+SFX_HYBRID_POP,SFX,SFX,48kHz/24-bit WAV Stereo 2D,false,4,-14,Hibridisasi benih berhasil di meja lab,GameManager.cs,Pop kristal ceria (hook v0.8 aktif)
+SFX_GATE_BELL,SFX,SFX,48kHz/24-bit WAV Mono 3D,false,4,-14,NPC pedagang atau pelamar kerja tiba di Gerbang Perbatasan,GameManager.cs,Lonceng gerbang pendek (hook v0.8 aktif)
+SFX_DISASTER_WARN,SFX,SFX,48kHz/24-bit WAV Stereo 2D,false,4,-14,Blok iklim bencana baru dimulai (Hari 5 / Hari 9),GameManager.cs,Dentuman rendah + angin kencang lembut (hook v0.8 aktif)
+SFX_CROP_CRITICAL,SFX,SFX,48kHz/24-bit WAV Mono 3D,false,4,-14,Air petak kebun turun kritis di bawah batas 30%,PlotController.cs,Chime peringatan lembut non-mengagetkan untuk anak SD-SMP (hook v0.8 aktif)
+SFX_DEAL_ACCEPT,SFX,SFX,48kHz/24-bit WAV Stereo 2D,false,4,-14,Tawaran dagang diterima / Trust naik / kontrak selesai,GameManager.cs,Denting koin + chord hangat naik (hook v0.8 aktif)
+SFX_DEAL_REJECT,SFX,SFX,48kHz/24-bit WAV Stereo 2D,false,4,-14,Tawaran dagang ditolak atau aksi placement tidak valid,GameManager.cs & ColonyPlacementManager.cs,Gumaman curiga / ketukan kayu tumpul (hook v0.8 aktif)
+SFX_WORKER_RESIGN,SFX,SFX,48kHz/24-bit WAV Stereo 2D,false,4,-14,Pekerja meninggalkan koloni setelah Mood=0 selama 1 siklus grace,GameManager.cs,Petikan nada rendah sendu (hook v0.8 aktif)
+SFX_UI_CLICK,SFX,SFX,48kHz/24-bit WAV Stereo 2D,false,4,-14,Klik tombol uGUI / pergantian tab Inventaris,AudioHookBridge (v0.9 planned),Klik kayu halus ramah diorama pixel-3D
+SFX_TECH_UNLOCK,SFX,SFX,48kHz/24-bit WAV Stereo 2D,false,4,-14,Teknologi manusia (Pipa Irigasi / Kanopi Peneduh) berhasil dibuka,AudioHookBridge (v0.9 planned),Fanfare pendek hangat menandai pencapaian kolaborasi
+SFX_NIGHT_DAWN_CHIME,SFX,SFX,48kHz/24-bit WAV Stereo 2D,false,4,-14,Transisi fajar 04:30 Early Riser / 06:00 pagi baru,AudioHookBridge (v0.9 planned),Lonceng pagi cerah ringan
+FOLEY_WATER_SPLASH,FOLEY,SFX,48kHz/24-bit WAV Mono 3D,false,4,-14,Pekerja menjalankan animasi menyiram petak dengan gembor,WorkerAnimationController.cs (v0.9 planned),Percikan air gembor pendek di posisi petak
+FOLEY_HARVEST_POP,FOLEY,SFX,48kHz/24-bit WAV Mono 3D,false,4,-14,Pekerja memanen tanaman matang masuk ke gudang,WorkerAI.cs (v0.9 planned),Petikan daun renyah + pop keranjang panen

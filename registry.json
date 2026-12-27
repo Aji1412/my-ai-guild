@@ -164,6 +164,11 @@
           "name": "UI/UX & Web Design",
           "local": "~/dungeons/web-uiux",
           "cloud": "Aji1412/dungeon-web-uiux"
+        },
+        {
+          "name": "Borderland Harvest (Unity 2.5D)",
+          "local": "~/dungeons/borderland-harvest",
+          "cloud": "Aji1412/borderland-harvest"
         }
       ],
       "mcps": [
@@ -182,6 +187,11 @@
           "name": "Code, Java, Rust & Game-XR",
           "local": "~/dungeons/code-game",
           "cloud": "Aji1412/dungeon-code-game"
+        },
+        {
+          "name": "Borderland Harvest (Unity 2.5D)",
+          "local": "~/dungeons/borderland-harvest",
+          "cloud": "Aji1412/borderland-harvest"
         }
       ],
       "mcps": [
@@ -202,6 +212,11 @@
           "name": "Story & AI Video Pre-Prod",
           "local": "~/dungeons/story-video",
           "cloud": "Aji1412/dungeon-story-video"
+        },
+        {
+          "name": "Borderland Harvest (Unity 2.5D)",
+          "local": "~/dungeons/borderland-harvest",
+          "cloud": "Aji1412/borderland-harvest"
         }
       ],
       "mcps": [
@@ -219,6 +234,11 @@
           "name": "Blender 3D & Animation",
           "local": "~/dungeons/blender-shorts",
           "cloud": "Aji1412/dungeon-blender-shorts"
+        },
+        {
+          "name": "Borderland Harvest (Unity 2.5D)",
+          "local": "~/dungeons/borderland-harvest",
+          "cloud": "Aji1412/borderland-harvest"
         }
       ],
       "mcps": [
