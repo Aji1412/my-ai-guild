@@ -43,6 +43,7 @@
 - [x] Pipeline modular **5-Gerbang** lintas anggota (`templates/PIPELINE_PROTOCOL.md` + tautan di `skills/makarov/references/routing-sop.md`)
 - [x] **Opsi A (Lean MVP) + Agent ke-8 `levy`** (`skills/levy/`, `templates/FEATURE_MAP.md`, `scripts/verify_lean.ps1`, Evidence Gate & Rule of Two di `AGENTS.md`, pemisahan `makarov` vs `levy`, update `freed`/`jellal`/`erza`/`gray`, `registry.json` v3.5.0)
 - [x] Dashboard Hand-Painted 3D Fairy Tail Guild Hall (`dashboard/guild-hall-3d.html`)
+- [x] Alur pemeriksaan visual otomatis OpenCV untuk **Gray** (`scripts/blender/visual_qa_cv.py`, `scripts/blender/render_qa_4views.py`, `skills/gray/references/visual-qa-loop.md`, stop-gate maks 3 putaran / 2x stagnan)
 - [x] Catat lomba aktif & target Bos (`Techcomfest 2027`, `GDGoC IPB Tech League`, `DINACOM 12.0`) ke `schedule/competitions.json` & export `schedule/fairy_tail_events.ics`
 - [x] **Borderland Harvest v0.9 Scope Lock & Dungeon Repo** (`projects/borderland-harvest/GDD_v0.9.md`, `V09_MIGRATION_PLAN.md`, `CONTEXT.md`, `audio_cue_sheet.csv`, `reaper_markers.csv`, registrasi `Aji1412/borderland-harvest` di `registry.json` untuk `erza`/`jellal`/`wendy`/`gray`)
 
